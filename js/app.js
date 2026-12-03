@@ -32,7 +32,7 @@
   }
 
   /* ---------- Tabs ---------- */
-  var TABS = ["news", "trends", "tools", "ria"];
+  var TABS = ["news", "trends", "tools"];
 
   function setTab(name, updateHash) {
     if (TABS.indexOf(name) === -1) name = "news";
@@ -240,8 +240,21 @@
     });
   }
 
+  function setRiaOpen(open) {
+    var panel = $("panel-ria");
+    panel.hidden = !open;
+    $("riaToggle").setAttribute("aria-expanded", open ? "true" : "false");
+    $("riaToggle").hidden = open;
+    if (open) $("riaInput").focus();
+  }
+
   function initRia() {
     setRiaStatus();
+    $("riaToggle").addEventListener("click", function () { setRiaOpen(true); });
+    $("riaClose").addEventListener("click", function () { setRiaOpen(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !$("panel-ria").hidden) setRiaOpen(false);
+    });
     $("riaForm").addEventListener("submit", function (e) {
       e.preventDefault();
       var input = $("riaInput");

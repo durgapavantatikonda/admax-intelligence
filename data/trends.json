@@ -1,22 +1,38 @@
 {
   "as_of": "2026-12-03",
-  "note": "Edit this file when a figure is published. Leave a cell out (or set value to null) when there is no verified figure. Never type an estimate. Q4 forecast is calculated only when you set forecast.lift_pct from a documented seasonal source.",
+  "note": "Every figure has a source and a status. 'verified' = taken from the publisher's own report. 'secondary' = taken from a summary or aggregator; check the original before presenting. 'approx' = a rough market figure from a secondary source. 'derived' = calculated from a published change. A blank cell means no published figure. Q4 forecast is calculated only when forecast.lift_pct is set from a documented source.",
   "periods": ["Q1 2026", "Q2 2026", "Q3 2026", "Q4 2026"],
   "rows": [
     {
       "id": "ctv_buyer",
       "channel": "CTV",
-      "side": "Buyer (what advertisers pay)",
+      "side": "Buyer (ANA panel)",
       "unit": "cpm",
       "cells": {
-        "Q2 2026": { "value": 19.97, "note": "Average of the ANA panel" },
-        "Q3 2026": { "value": 20.37, "note": "Average of the ANA panel" }
+        "Q2 2026": { "value": 19.97, "note": "ANA panel average" },
+        "Q3 2026": { "value": 20.37, "note": "ANA panel average" }
       },
-      "forecast": { "base_quarter": "Q3 2026", "lift_pct": null, "note": "Set lift_pct from a documented seasonal source (for example last year's Q3 to Q4 change)" },
+      "forecast": { "base_quarter": "Q3 2026", "lift_pct": null, "note": "Set lift_pct from a documented seasonal source" },
       "source": "ANA Q3 2026 panel, 102 marketers",
       "source_url": "",
       "published": "2026-12-01",
       "status": "verified"
+    },
+    {
+      "id": "ctv_market",
+      "channel": "CTV",
+      "side": "Market average (blended, all buyers)",
+      "unit": "cpm",
+      "cells": {
+        "Q1 2026": { "text": "$22–27", "note": "Small-business CTV platforms (range)" },
+        "Q2 2026": { "value": 26.00, "note": "Blended US average, approximate" }
+      },
+      "forecast": null,
+      "source": "Adwave, citing eMarketer; Adwave Q1 2026 CTV report",
+      "source_url": "",
+      "published": "2026-07-21",
+      "status": "approx",
+      "note": "Blended figure. It is higher than the ANA buyer panel because it includes premium and targeted inventory."
     },
     {
       "id": "ctv_pub",
@@ -30,7 +46,7 @@
       "source": "DataBeat, via an aggregator",
       "source_url": "",
       "published": "2026-07",
-      "status": "needs_check"
+      "status": "secondary"
     },
     {
       "id": "mobile_pub",
@@ -41,10 +57,10 @@
         "Q2 2026": { "value": 1.72, "note": "June only" }
       },
       "forecast": null,
-      "source": "DataBeat, June 2026 monthly report",
+      "source": "DataBeat, June 2026 report",
       "source_url": "",
       "published": "2026-07",
-      "status": "needs_check"
+      "status": "secondary"
     },
     {
       "id": "desktop_pub",
@@ -55,24 +71,40 @@
         "Q2 2026": { "value": 1.77, "note": "June only" }
       },
       "forecast": null,
-      "source": "DataBeat, June 2026 monthly report",
+      "source": "DataBeat, June 2026 report",
       "source_url": "",
       "published": "2026-07",
-      "status": "needs_check"
+      "status": "secondary"
     },
     {
-      "id": "in_app",
+      "id": "in_app_pub",
       "channel": "In-app",
-      "side": "Growth only, no price level published",
-      "unit": "text",
+      "side": "Publisher (what app publishers earn)",
+      "unit": "cpm",
       "cells": {
-        "Q2 2026": { "text": "+50.4%", "note": "Growth, not a CPM. Check the original report" }
+        "Q2 2026": { "value": 1.70, "note": "April to June average. Same quarter last year: $1.13" }
       },
       "forecast": null,
-      "source": "DataBeat, June 2026 (summary article)",
+      "source": "DataBeat US Programmatic Trends, July 2026 edition (via PPC Land)",
       "source_url": "",
       "published": "2026-07",
-      "status": "needs_check"
+      "status": "secondary"
+    },
+    {
+      "id": "in_app_adv",
+      "channel": "In-app",
+      "side": "Advertiser (what app marketers pay)",
+      "unit": "cpm",
+      "cells": {
+        "Q1 2026": { "value": 2.53, "note": "Derived from Singular's +13% change in Q2" },
+        "Q2 2026": { "value": 2.86, "note": "Average across mobile apps, Singular clients" }
+      },
+      "forecast": null,
+      "source": "Singular Q2 2026 quarterly trends report",
+      "source_url": "",
+      "published": "2026-08",
+      "status": "secondary",
+      "note": "Singular's summary says CPM barely moved in Q2. The +13% figure comes from a different summary of the same report. Confirm before presenting."
     },
     {
       "id": "display",
@@ -80,10 +112,10 @@
       "side": "Change vs the same period in 2025",
       "unit": "text",
       "cells": {
-        "Q3 2026": { "text": "-45.0%", "note": "July 1 to Sept 8. A change in CPM, not a level" }
+        "Q3 2026": { "text": "-45%", "note": "July 1 to Sept 8. A change in CPM, not a price level" }
       },
       "forecast": null,
-      "source": "AdRoll",
+      "source": "AdRoll Q3 2026 data (via Search Engine Land)",
       "source_url": "",
       "published": "2026-09",
       "status": "verified"
@@ -91,14 +123,16 @@
     {
       "id": "video",
       "channel": "Video",
-      "side": "CPM level",
-      "unit": "cpm",
-      "cells": {},
+      "side": "Growth only, no price level published",
+      "unit": "text",
+      "cells": {
+        "Q2 2026": { "text": "+41.3% YoY", "note": "June 2026. Growth, not a CPM" }
+      },
       "forecast": null,
-      "source": "",
+      "source": "DataBeat US Programmatic Trends, July 2026 edition",
       "source_url": "",
-      "published": "",
-      "status": "none"
+      "published": "2026-07",
+      "status": "secondary"
     }
   ],
   "revenue": {
@@ -116,12 +150,11 @@
     "status": "verified"
   },
   "gaps": [
-    "CTV Q1 2026 (buyer side)",
-    "Mobile web and desktop web, Q1, Q3 2026",
+    "Desktop and mobile web, Q1 and Q3 2026 (publisher side)",
     "CTV publisher side, Q1 and Q3 2026",
-    "In-app price levels (only a growth figure is published)",
     "Display price levels (only a change is published)",
-    "Video, all quarters",
-    "October and November 2026 actuals"
+    "Video price levels (only growth is published)",
+    "October and November 2026 actuals",
+    "Q4 2026 forecast: needs a documented seasonal lift"
   ]
 }

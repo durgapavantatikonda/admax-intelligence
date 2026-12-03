@@ -21,7 +21,6 @@
       <button role="tab" id="tab-news" aria-controls="panel-news" data-tab="news" aria-selected="true">Latest news</button>
       <button role="tab" id="tab-trends" aria-controls="panel-trends" data-tab="trends" aria-selected="false">Industry trends</button>
       <button role="tab" id="tab-tools" aria-controls="panel-tools" data-tab="tools" aria-selected="false">Tools</button>
-      <button role="tab" id="tab-ria" aria-controls="panel-ria" data-tab="ria" aria-selected="false">Ask Ria</button>
     </nav>
   </header>
 
@@ -140,8 +139,11 @@
     </section>
 
     <!-- ASK RIA -->
-    <section id="panel-ria" role="tabpanel" aria-labelledby="tab-ria" hidden>
-      <h2>Ask Ria</h2>
+    <section id="panel-ria" class="ria-widget" aria-label="Ask Ria, ad-tech assistant" hidden>
+      <div class="ria-head">
+        <h2>Ask Ria</h2>
+        <button type="button" class="btn" id="riaClose" aria-label="Close Ask Ria">✕</button>
+      </div>
       <p class="lede">Ria answers ad-tech questions only: programmatic, CTV, identity, measurement, Prebid, pricing and similar topics.</p>
       <p class="status-line" id="riaStatus" role="status"></p>
       <div class="chips" id="riaChips">
@@ -171,6 +173,8 @@
     <p class="fine">The full article is on the publisher's site. Read it there for the complete text and any updates.</p>
     <p><a id="readerOpen" class="btn primary" target="_blank" rel="noopener">Open full article at source ↗</a></p>
   </dialog>
+
+  <button type="button" class="ria-toggle" id="riaToggle" aria-controls="panel-ria" aria-expanded="false">Ask Ria</button>
 
   <footer class="site-footer wrap">
     <p>Data files: <a href="data/news.json">news</a> · <a href="data/trends.json">trends</a> · <a href="data/feeds.json">feed list</a></p>
