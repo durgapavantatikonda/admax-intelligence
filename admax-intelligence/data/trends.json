@@ -1,0 +1,84 @@
+{
+  "as_of": "2026-12-03",
+  "note": "Only values listed here are shown. A null point is a gap and is drawn as a gap, never as zero or an estimate. Update this file by hand when a new figure is published, and add its source_url.",
+  "cpm_series": [
+    {
+      "id": "ctv_buyer",
+      "channel": "CTV",
+      "side": "Buyer side (what advertisers pay)",
+      "points": { "Q1 2026": null, "Q2 2026": 19.97, "Q3 2026": 20.37, "Q4 2026": null },
+      "source": "ANA Q3 2026 panel, 102 marketers",
+      "source_url": "",
+      "published": "2026-12-01",
+      "status": "verified"
+    },
+    {
+      "id": "mobile_publisher",
+      "channel": "Mobile web",
+      "side": "Publisher side (what publishers earn)",
+      "points": { "Q1 2026": null, "Q2 2026": null, "Q3 2026": null, "Q4 2026": null, "June 2026": 1.72 },
+      "source": "DataBeat, June 2026 monthly report",
+      "source_url": "",
+      "published": "2026-07",
+      "status": "needs_check",
+      "note": "One month only. Confirm against the original report before presenting."
+    },
+    {
+      "id": "desktop_publisher",
+      "channel": "Desktop web",
+      "side": "Publisher side (what publishers earn)",
+      "points": { "Q1 2026": null, "Q2 2026": null, "Q3 2026": null, "Q4 2026": null, "June 2026": 1.77 },
+      "source": "DataBeat, June 2026 monthly report",
+      "source_url": "",
+      "published": "2026-07",
+      "status": "needs_check",
+      "note": "One month only. Confirm against the original report before presenting."
+    },
+    {
+      "id": "ctv_publisher",
+      "channel": "CTV",
+      "side": "Publisher side (what publishers earn)",
+      "points": { "Q1 2026": null, "Q2 2026": null, "Q3 2026": null, "Q4 2026": null, "April 2026": 4.68, "June 2026": 5.74 },
+      "source": "DataBeat, via an aggregator",
+      "source_url": "",
+      "published": "2026-07",
+      "status": "needs_check",
+      "note": "Secondary source. Keep separate from the buyer-side line."
+    }
+  ],
+  "revenue_series": [
+    {
+      "id": "ttd_revenue",
+      "company": "The Trade Desk",
+      "unit": "USD millions",
+      "points": { "Q1 2026": 689, "Q2 2026": 715, "Q3 2026": 736, "Q4 2026": null },
+      "yoy": { "Q1 2026": "+12%", "Q2 2026": "+3%", "Q3 2026": "-0.5%" },
+      "source": "The Trade Desk quarterly results",
+      "source_url": "",
+      "status": "verified",
+      "note": "The Trade Desk does not publish CPMs. This is revenue, shown for context only."
+    }
+  ],
+  "change_only": [
+    {
+      "id": "display_prospecting",
+      "channel": "Display (prospecting)",
+      "metric": "CPM change compared with the same period in 2025",
+      "period": "July 1 to September 8, 2026",
+      "change_pct": -45.0,
+      "source": "AdRoll",
+      "source_url": "",
+      "status": "verified",
+      "note": "This is a change in price, not a CPM level. No display CPM level is verified yet."
+    }
+  ],
+  "gaps": [
+    "CTV Q1 2026 (buyer side)",
+    "Mobile and desktop publisher-side CPMs for Q1, Q2 and Q3 2026",
+    "CTV publisher-side CPM for Q1 and Q3 2026",
+    "In-app CPM levels (only a growth figure is available)",
+    "Display CPM levels for any quarter",
+    "Video CPM levels",
+    "October and November 2026 actuals"
+  ]
+}

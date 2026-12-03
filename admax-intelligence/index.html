@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdMax Intelligence</title>
+  <meta name="description" content="Ad-tech industry news, CPM trends by channel, practical ad-tech tools, and Ria, an ad-tech assistant.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div>
+        <h1>AdMax Intelligence</h1>
+        <p class="tagline">Ad-tech news, CPM trends and daily tools in one place.</p>
+      </div>
+      <p class="updated" id="updatedLine" aria-live="polite">Loading…</p>
+    </div>
+    <nav class="tabs wrap" role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-news" aria-controls="panel-news" data-tab="news" aria-selected="true">Latest news</button>
+      <button role="tab" id="tab-trends" aria-controls="panel-trends" data-tab="trends" aria-selected="false">Industry trends</button>
+      <button role="tab" id="tab-tools" aria-controls="panel-tools" data-tab="tools" aria-selected="false">Tools</button>
+      <button role="tab" id="tab-ria" aria-controls="panel-ria" data-tab="ria" aria-selected="false">Ask Ria</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- LATEST NEWS -->
+    <section id="panel-news" role="tabpanel" aria-labelledby="tab-news">
+      <div class="toolbar">
+        <label class="field">
+          <span>Search</span>
+          <input type="search" id="newsSearch" placeholder="e.g. Prebid, CTV, cookies">
+        </label>
+        <label class="field">
+          <span>Source</span>
+          <select id="newsSource"><option value="">All sources</option></select>
+        </label>
+      </div>
+      <p class="status-line" id="newsStatus" role="status"></p>
+      <div id="newsList" class="card-list"></div>
+      <p class="fine">Summaries come from each publisher's feed. Open the original article for the full text.</p>
+    </section>
+
+    <!-- INDUSTRY TRENDS -->
+    <section id="panel-trends" role="tabpanel" aria-labelledby="tab-trends" hidden>
+      <h2>Industry trends</h2>
+      <p class="lede">Average ad prices by channel. A gap means no verified figure yet. We never fill a gap with an estimate.</p>
+
+      <div class="chart-grid">
+        <article class="chart-card">
+          <h3>CTV: what advertisers pay (CPM)</h3>
+          <p class="chart-note" id="ctvNote"></p>
+          <div class="chart-box"><canvas id="ctvChart" aria-label="CTV buyer-side CPM by quarter" role="img"></canvas></div>
+          <p class="source" id="ctvSource"></p>
+        </article>
+
+        <article class="chart-card">
+          <h3>Mobile and desktop: what publishers earn (CPM)</h3>
+          <p class="chart-note" id="pubNote"></p>
+          <div class="chart-box"><canvas id="pubChart" aria-label="Publisher-side CPM, mobile and desktop" role="img"></canvas></div>
+          <p class="source" id="pubSource"></p>
+        </article>
+
+        <article class="chart-card">
+          <h3>The Trade Desk revenue (USD millions)</h3>
+          <p class="chart-note">The Trade Desk does not publish CPMs. This is revenue, shown for context.</p>
+          <div class="chart-box"><canvas id="ttdChart" aria-label="The Trade Desk quarterly revenue" role="img"></canvas></div>
+          <p class="source" id="ttdSource"></p>
+        </article>
+
+        <article class="chart-card">
+          <h3>Display prospecting: change in CPM</h3>
+          <p class="chart-note">A change in price, not a CPM level. No display CPM level is verified yet.</p>
+          <div class="change-box" id="changeBox"></div>
+          <p class="source" id="changeSource"></p>
+        </article>
+      </div>
+
+      <div class="two-col">
+        <article class="panel-card">
+          <h3>Still missing</h3>
+          <ul id="gapList" class="plain-list"></ul>
+        </article>
+        <article class="panel-card">
+          <h3>Downloads</h3>
+          <p>Trend data as it appears on this page.</p>
+          <div class="btn-row">
+            <button type="button" class="btn" id="dlCsv">Download CSV</button>
+            <button type="button" class="btn" id="dlJson">Download JSON</button>
+          </div>
+        </article>
+      </div>
+
+      <article class="panel-card sources-card">
+        <h3>Sources</h3>
+        <ul id="trendSources" class="plain-list"></ul>
+      </article>
+    </section>
+
+    <!-- TOOLS -->
+    <section id="panel-tools" role="tabpanel" aria-labelledby="tab-tools" hidden>
+      <h2>Tools</h2>
+      <p class="lede">Quick calculators for daily ad-tech work. Each one shows its formula.</p>
+      <div class="tool-grid">
+
+        <article class="tool-card" id="tool-yield">
+          <h3>Ad revenue (yield)</h3>
+          <p class="formula">Revenue = pageviews × ad units × fill rate × CPM ÷ 1,000</p>
+          <form class="form-grid" data-tool="yield">
+            <label class="field"><span>Pageviews</span><input name="pageviews" inputmode="decimal" value="10000000"></label>
+            <label class="field"><span>Ad units per page</span><input name="units" inputmode="decimal" value="3"></label>
+            <label class="field"><span>Fill rate (%)</span><input name="fill" inputmode="decimal" value="80"></label>
+            <label class="field"><span>CPM ($)</span><input name="cpm" inputmode="decimal" value="2.50"></label>
+            <button type="submit" class="btn primary">Calculate</button>
+          </form>
+          <p class="result" aria-live="polite"></p>
+        </article>
+
+        <article class="tool-card" id="tool-floor">
+          <h3>Floor price uplift</h3>
+          <p class="formula">Projected CPM = CPM × (1 + uplift %)</p>
+          <form class="form-grid" data-tool="floor">
+            <label class="field"><span>Current CPM ($)</span><input name="cpm" inputmode="decimal" value="2.50"></label>
+            <label class="field"><span>Uplift (%)</span><input name="uplift" inputmode="decimal" value="10"></label>
+            <button type="submit" class="btn primary">Calculate</button>
+          </form>
+          <p class="result" aria-live="polite"></p>
+        </article>
+
+        <article class="tool-card" id="tool-convert">
+          <h3>CPM, CPC and CTR converter</h3>
+          <p class="formula">CPM = CPC × CTR × 1,000 · CTR = (CPM ÷ 1,000) ÷ CPC</p>
+          <form class="form-grid" data-tool="convert">
+            <label class="field"><span>CPM ($)</span><input name="cpm" inputmode="decimal" placeholder="e.g. 2.50"></label>
+            <label class="field"><span>CTR (%)</span><input name="ctr" inputmode="decimal" placeholder="e.g. 0.10"></label>
+            <label class="field"><span>CPC ($)</span><input name="cpc" inputmode="decimal" placeholder="e.g. 2.50"></label>
+            <button type="submit" class="btn primary">Calculate</button>
+          </form>
+          <p class="fine">Enter any two values. The third is calculated.</p>
+          <p class="result" aria-live="polite"></p>
+        </article>
+
+        <article class="tool-card" id="tool-pacing">
+          <h3>Budget pacing</h3>
+          <p class="formula">Needed per day = remaining budget ÷ days left</p>
+          <form class="form-grid" data-tool="pacing">
+            <label class="field"><span>Total budget ($)</span><input name="budget" inputmode="decimal" value="30000"></label>
+            <label class="field"><span>Spent so far ($)</span><input name="spent" inputmode="decimal" value="12000"></label>
+            <label class="field"><span>Days in flight</span><input name="daysTotal" inputmode="numeric" value="30"></label>
+            <label class="field"><span>Days elapsed</span><input name="daysElapsed" inputmode="numeric" value="12"></label>
+            <button type="submit" class="btn primary">Calculate</button>
+          </form>
+          <p class="result" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ASK RIA -->
+    <section id="panel-ria" role="tabpanel" aria-labelledby="tab-ria" hidden>
+      <h2>Ask Ria</h2>
+      <p class="lede">Ria answers questions about ad tech only: programmatic, CTV, identity, measurement, Prebid, pricing and similar topics.</p>
+      <p class="status-line" id="riaStatus" role="status"></p>
+      <div class="chips" id="riaChips">
+        <button type="button" class="chip">What is a CPM?</button>
+        <button type="button" class="chip">What is the difference between a DSP and an SSP?</button>
+        <button type="button" class="chip">What does header bidding do?</button>
+        <button type="button" class="chip">What changed with third-party cookies in Chrome?</button>
+      </div>
+      <div class="chat-log" id="riaLog" aria-live="polite"></div>
+      <form class="chat-form" id="riaForm">
+        <label class="sr-only" for="riaInput">Your question</label>
+        <input id="riaInput" maxlength="1000" autocomplete="off" placeholder="Ask an ad-tech question">
+        <button type="submit" class="btn primary">Send</button>
+      </form>
+      <p class="fine">Ria can make mistakes. Check important figures on the Industry trends tab or in the original source.</p>
+    </section>
+  </main>
+
+  <!-- Reader: opens inside the dashboard -->
+  <dialog id="reader" aria-labelledby="readerTitle">
+    <div class="reader-head">
+      <p class="reader-meta" id="readerMeta"></p>
+      <button type="button" class="btn" id="readerClose" aria-label="Close article">✕ Close</button>
+    </div>
+    <h2 id="readerTitle"></h2>
+    <p id="readerSummary" class="reader-summary"></p>
+    <p class="fine">The full article is on the publisher's site. Read it there for the complete text and any updates.</p>
+    <p><a id="readerOpen" class="btn primary" target="_blank" rel="noopener">Open full article at source ↗</a></p>
+  </dialog>
+
+  <footer class="site-footer wrap">
+    <p>Data files: <a href="data/news.json">news</a> · <a href="data/trends.json">trends</a> · <a href="data/feeds.json">feed list</a></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

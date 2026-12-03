@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "window_days": 30,
+  "max_items": 60,
+  "feeds": [
+    { "id": "prebid_releases", "name": "Prebid.js Releases", "url": "https://github.com/prebid/Prebid.js/releases.atom", "tier": 1, "require_keywords": false, "enabled": true },
+    { "id": "iab_tech_lab", "name": "IAB Tech Lab", "url": "https://iabtechlab.com/feed/", "tier": 1, "require_keywords": false, "enabled": true },
+    { "id": "iab", "name": "IAB", "url": "https://www.iab.com/feed/", "tier": 1, "require_keywords": true, "enabled": true },
+    { "id": "adexchanger", "name": "AdExchanger", "url": "https://www.adexchanger.com/feed/", "tier": 2, "require_keywords": false, "enabled": true },
+    { "id": "digiday", "name": "Digiday", "url": "https://digiday.com/feed/", "tier": 2, "require_keywords": true, "enabled": true },
+    { "id": "exchangewire", "name": "ExchangeWire", "url": "https://www.exchangewire.com/feed/", "tier": 2, "require_keywords": false, "enabled": true },
+    { "id": "adweek", "name": "Adweek", "url": "https://www.adweek.com/feed/", "tier": 2, "require_keywords": true, "enabled": true },
+    { "id": "ppc_land", "name": "PPC Land", "url": "https://ppc.land/rss/", "tier": 2, "require_keywords": true, "enabled": true },
+    { "id": "privacy_sandbox", "name": "Privacy Sandbox Blog", "url": "https://privacysandbox.com/rss/", "tier": 1, "require_keywords": true, "enabled": false, "note": "Feed returned errors in earlier checks. Confirm the URL before enabling." },
+    { "id": "prebid_org", "name": "Prebid.org", "url": "https://prebid.org/feed.xml", "tier": 1, "require_keywords": false, "enabled": false, "note": "Feed returned errors in earlier checks. Confirm the URL before enabling." },
+    { "id": "mediapost", "name": "MediaPost", "url": "https://www.mediapost.com/rss/", "tier": 2, "require_keywords": true, "enabled": false, "note": "Disabled until the feed URL is confirmed." },
+    { "id": "the_drum", "name": "The Drum", "url": "https://www.thedrum.com/rss", "tier": 2, "require_keywords": true, "enabled": false, "note": "Disabled until the feed URL is confirmed." }
+  ],
+  "keywords": [
+    "ad tech", "adtech", "ad-tech", "programmatic", "dsp", "ssp", "ad exchange", "rtb", "real-time bidding",
+    "header bidding", "prebid", "cpm", "ecpm", "ctv", "connected tv", "in-app", "publisher", "advertiser",
+    "ad server", "google ad manager", "gam", "the trade desk", "ttd", "amazon dsp", "magnite", "pubmatic",
+    "index exchange", "openx", "criteo", "mediamath", "cookie", "third-party", "privacy sandbox", "topics api",
+    "consent", "tcf", "identity", "measurement", "attribution", "viewability", "verification", "retail media",
+    "supply path", "first-party data", "deal id", "pmp", "private marketplace", "iab", "vast", "vpaid", "ortb",
+    "openrtb", "data clean room", "clean room", "contextual"
+  ]
+}
