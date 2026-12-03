@@ -1,84 +1,127 @@
 {
   "as_of": "2026-12-03",
-  "note": "Only values listed here are shown. A null point is a gap and is drawn as a gap, never as zero or an estimate. Update this file by hand when a new figure is published, and add its source_url.",
-  "cpm_series": [
+  "note": "Edit this file when a figure is published. Leave a cell out (or set value to null) when there is no verified figure. Never type an estimate. Q4 forecast is calculated only when you set forecast.lift_pct from a documented seasonal source.",
+  "periods": ["Q1 2026", "Q2 2026", "Q3 2026", "Q4 2026"],
+  "rows": [
     {
       "id": "ctv_buyer",
       "channel": "CTV",
-      "side": "Buyer side (what advertisers pay)",
-      "points": { "Q1 2026": null, "Q2 2026": 19.97, "Q3 2026": 20.37, "Q4 2026": null },
+      "side": "Buyer (what advertisers pay)",
+      "unit": "cpm",
+      "cells": {
+        "Q2 2026": { "value": 19.97, "note": "Average of the ANA panel" },
+        "Q3 2026": { "value": 20.37, "note": "Average of the ANA panel" }
+      },
+      "forecast": { "base_quarter": "Q3 2026", "lift_pct": null, "note": "Set lift_pct from a documented seasonal source (for example last year's Q3 to Q4 change)" },
       "source": "ANA Q3 2026 panel, 102 marketers",
       "source_url": "",
       "published": "2026-12-01",
       "status": "verified"
     },
     {
-      "id": "mobile_publisher",
-      "channel": "Mobile web",
-      "side": "Publisher side (what publishers earn)",
-      "points": { "Q1 2026": null, "Q2 2026": null, "Q3 2026": null, "Q4 2026": null, "June 2026": 1.72 },
-      "source": "DataBeat, June 2026 monthly report",
-      "source_url": "",
-      "published": "2026-07",
-      "status": "needs_check",
-      "note": "One month only. Confirm against the original report before presenting."
-    },
-    {
-      "id": "desktop_publisher",
-      "channel": "Desktop web",
-      "side": "Publisher side (what publishers earn)",
-      "points": { "Q1 2026": null, "Q2 2026": null, "Q3 2026": null, "Q4 2026": null, "June 2026": 1.77 },
-      "source": "DataBeat, June 2026 monthly report",
-      "source_url": "",
-      "published": "2026-07",
-      "status": "needs_check",
-      "note": "One month only. Confirm against the original report before presenting."
-    },
-    {
-      "id": "ctv_publisher",
+      "id": "ctv_pub",
       "channel": "CTV",
-      "side": "Publisher side (what publishers earn)",
-      "points": { "Q1 2026": null, "Q2 2026": null, "Q3 2026": null, "Q4 2026": null, "April 2026": 4.68, "June 2026": 5.74 },
+      "side": "Publisher (what publishers earn)",
+      "unit": "cpm",
+      "cells": {
+        "Q2 2026": { "value": 5.74, "note": "June only. April was $4.68" }
+      },
+      "forecast": null,
       "source": "DataBeat, via an aggregator",
       "source_url": "",
       "published": "2026-07",
-      "status": "needs_check",
-      "note": "Secondary source. Keep separate from the buyer-side line."
-    }
-  ],
-  "revenue_series": [
+      "status": "needs_check"
+    },
     {
-      "id": "ttd_revenue",
-      "company": "The Trade Desk",
-      "unit": "USD millions",
-      "points": { "Q1 2026": 689, "Q2 2026": 715, "Q3 2026": 736, "Q4 2026": null },
-      "yoy": { "Q1 2026": "+12%", "Q2 2026": "+3%", "Q3 2026": "-0.5%" },
-      "source": "The Trade Desk quarterly results",
+      "id": "mobile_pub",
+      "channel": "Mobile web",
+      "side": "Publisher (what publishers earn)",
+      "unit": "cpm",
+      "cells": {
+        "Q2 2026": { "value": 1.72, "note": "June only" }
+      },
+      "forecast": null,
+      "source": "DataBeat, June 2026 monthly report",
       "source_url": "",
-      "status": "verified",
-      "note": "The Trade Desk does not publish CPMs. This is revenue, shown for context only."
-    }
-  ],
-  "change_only": [
+      "published": "2026-07",
+      "status": "needs_check"
+    },
     {
-      "id": "display_prospecting",
+      "id": "desktop_pub",
+      "channel": "Desktop web",
+      "side": "Publisher (what publishers earn)",
+      "unit": "cpm",
+      "cells": {
+        "Q2 2026": { "value": 1.77, "note": "June only" }
+      },
+      "forecast": null,
+      "source": "DataBeat, June 2026 monthly report",
+      "source_url": "",
+      "published": "2026-07",
+      "status": "needs_check"
+    },
+    {
+      "id": "in_app",
+      "channel": "In-app",
+      "side": "Growth only, no price level published",
+      "unit": "text",
+      "cells": {
+        "Q2 2026": { "text": "+50.4%", "note": "Growth, not a CPM. Check the original report" }
+      },
+      "forecast": null,
+      "source": "DataBeat, June 2026 (summary article)",
+      "source_url": "",
+      "published": "2026-07",
+      "status": "needs_check"
+    },
+    {
+      "id": "display",
       "channel": "Display (prospecting)",
-      "metric": "CPM change compared with the same period in 2025",
-      "period": "July 1 to September 8, 2026",
-      "change_pct": -45.0,
+      "side": "Change vs the same period in 2025",
+      "unit": "text",
+      "cells": {
+        "Q3 2026": { "text": "-45.0%", "note": "July 1 to Sept 8. A change in CPM, not a level" }
+      },
+      "forecast": null,
       "source": "AdRoll",
       "source_url": "",
-      "status": "verified",
-      "note": "This is a change in price, not a CPM level. No display CPM level is verified yet."
+      "published": "2026-09",
+      "status": "verified"
+    },
+    {
+      "id": "video",
+      "channel": "Video",
+      "side": "CPM level",
+      "unit": "cpm",
+      "cells": {},
+      "forecast": null,
+      "source": "",
+      "source_url": "",
+      "published": "",
+      "status": "none"
     }
   ],
+  "revenue": {
+    "company": "The Trade Desk",
+    "unit": "USD millions",
+    "note": "The Trade Desk does not publish CPMs. Revenue is shown for context.",
+    "cells": {
+      "Q1 2026": { "value": 689, "note": "+12% year over year" },
+      "Q2 2026": { "value": 715, "note": "+3% year over year" },
+      "Q3 2026": { "value": 736, "note": "-0.5% year over year" }
+    },
+    "source": "The Trade Desk quarterly results",
+    "source_url": "",
+    "published": "2026-11",
+    "status": "verified"
+  },
   "gaps": [
     "CTV Q1 2026 (buyer side)",
-    "Mobile and desktop publisher-side CPMs for Q1, Q2 and Q3 2026",
-    "CTV publisher-side CPM for Q1 and Q3 2026",
-    "In-app CPM levels (only a growth figure is available)",
-    "Display CPM levels for any quarter",
-    "Video CPM levels",
+    "Mobile web and desktop web, Q1, Q3 2026",
+    "CTV publisher side, Q1 and Q3 2026",
+    "In-app price levels (only a growth figure is published)",
+    "Display price levels (only a change is published)",
+    "Video, all quarters",
     "October and November 2026 actuals"
   ]
 }

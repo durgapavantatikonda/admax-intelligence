@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AdMax Intelligence</title>
-  <meta name="description" content="Ad-tech industry news, CPM trends by channel, practical ad-tech tools, and Ria, an ad-tech assistant.">
+  <meta name="description" content="Ad-tech industry news, CPM trends by channel and quarter, daily ad-tech tools, and Ria, an ad-tech assistant.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/trends.css">
 </head>
 <body>
   <header class="site-header">
@@ -25,6 +26,7 @@
   </header>
 
   <main class="wrap">
+
     <!-- LATEST NEWS -->
     <section id="panel-news" role="tabpanel" aria-labelledby="tab-news">
       <div class="toolbar">
@@ -44,38 +46,18 @@
 
     <!-- INDUSTRY TRENDS -->
     <section id="panel-trends" role="tabpanel" aria-labelledby="tab-trends" hidden>
-      <h2>Industry trends</h2>
-      <p class="lede">Average ad prices by channel. A gap means no verified figure yet. We never fill a gap with an estimate.</p>
+      <h2>Industry trends, 2026</h2>
+      <p class="lede">Average price per 1,000 views (CPM) for each channel, by quarter. A blank cell means no verified figure yet. The Q4 column is a forecast and is marked as one.</p>
 
-      <div class="chart-grid">
-        <article class="chart-card">
-          <h3>CTV: what advertisers pay (CPM)</h3>
-          <p class="chart-note" id="ctvNote"></p>
-          <div class="chart-box"><canvas id="ctvChart" aria-label="CTV buyer-side CPM by quarter" role="img"></canvas></div>
-          <p class="source" id="ctvSource"></p>
-        </article>
-
-        <article class="chart-card">
-          <h3>Mobile and desktop: what publishers earn (CPM)</h3>
-          <p class="chart-note" id="pubNote"></p>
-          <div class="chart-box"><canvas id="pubChart" aria-label="Publisher-side CPM, mobile and desktop" role="img"></canvas></div>
-          <p class="source" id="pubSource"></p>
-        </article>
-
-        <article class="chart-card">
-          <h3>The Trade Desk revenue (USD millions)</h3>
-          <p class="chart-note">The Trade Desk does not publish CPMs. This is revenue, shown for context.</p>
-          <div class="chart-box"><canvas id="ttdChart" aria-label="The Trade Desk quarterly revenue" role="img"></canvas></div>
-          <p class="source" id="ttdSource"></p>
-        </article>
-
-        <article class="chart-card">
-          <h3>Display prospecting: change in CPM</h3>
-          <p class="chart-note">A change in price, not a CPM level. No display CPM level is verified yet.</p>
-          <div class="change-box" id="changeBox"></div>
-          <p class="source" id="changeSource"></p>
-        </article>
+      <div class="trend-table-wrap">
+        <table class="trend-table" id="trendTable"></table>
       </div>
+
+      <article class="chart-card wide">
+        <h3>CPM over the quarters</h3>
+        <p class="chart-note">Only verified figures are plotted. A missing quarter is left empty, not estimated.</p>
+        <div class="trend-chart"><canvas id="trendChart" role="img" aria-label="Line chart of verified CPM values by quarter"></canvas></div>
+      </article>
 
       <div class="two-col">
         <article class="panel-card">
@@ -83,8 +65,8 @@
           <ul id="gapList" class="plain-list"></ul>
         </article>
         <article class="panel-card">
-          <h3>Downloads</h3>
-          <p>Trend data as it appears on this page.</p>
+          <h3>Download the data</h3>
+          <p>The same figures as on this page.</p>
           <div class="btn-row">
             <button type="button" class="btn" id="dlCsv">Download CSV</button>
             <button type="button" class="btn" id="dlJson">Download JSON</button>
@@ -96,6 +78,7 @@
         <h3>Sources</h3>
         <ul id="trendSources" class="plain-list"></ul>
       </article>
+      <p class="trend-meta" id="trendsUpdated"></p>
     </section>
 
     <!-- TOOLS -->
@@ -159,7 +142,7 @@
     <!-- ASK RIA -->
     <section id="panel-ria" role="tabpanel" aria-labelledby="tab-ria" hidden>
       <h2>Ask Ria</h2>
-      <p class="lede">Ria answers questions about ad tech only: programmatic, CTV, identity, measurement, Prebid, pricing and similar topics.</p>
+      <p class="lede">Ria answers ad-tech questions only: programmatic, CTV, identity, measurement, Prebid, pricing and similar topics.</p>
       <p class="status-line" id="riaStatus" role="status"></p>
       <div class="chips" id="riaChips">
         <button type="button" class="chip">What is a CPM?</button>
@@ -197,5 +180,6 @@
   <script src="js/calc.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/trends.js"></script>
 </body>
 </html>

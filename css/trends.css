@@ -1,0 +1,18 @@
+/* Industry trends tab */
+.trend-table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); margin-top: 12px; }
+.trend-table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 0.95rem; }
+.trend-table caption { text-align: left; padding: 10px 14px; color: var(--muted); font-size: 0.88rem; }
+.trend-table th, .trend-table td { padding: 12px 14px; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.trend-table thead th { background: #f2f5f8; font-weight: 600; font-size: 0.9rem; border-top: 0; }
+.trend-table th.channel { font-weight: 700; white-space: nowrap; }
+.trend-table td.side { color: var(--muted); font-size: 0.9rem; min-width: 170px; }
+.trend-table .value { display: block; font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+.trend-table .note { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+.trend-table .empty { color: #8a94a0; font-style: italic; }
+.trend-table td.forecast { background: #f7fbff; }
+.trend-table td.forecast .value { color: var(--brand); }
+.trend-table .revenue-row th, .trend-table .revenue-row td { border-top: 2px solid var(--line); }
+
+.trend-chart { position: relative; height: 320px; }
+.chart-card.wide { margin-top: 14px; }
+.trend-meta { color: var(--muted); font-size: 0.88rem; margin-top: 10px; }
