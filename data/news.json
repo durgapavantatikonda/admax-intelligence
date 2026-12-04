@@ -1,8 +1,544 @@
 {
-  "generated_at": null,
+  "generated_at": "2026-12-04T13:43:22.320524Z",
   "window_days": 30,
-  "status": "not_yet_fetched",
-  "message": "The first scheduled run has not happened yet. Run the workflow 'Update ad-tech news' from the Actions tab.",
-  "feeds": [],
-  "items": []
+  "status": "ok",
+  "message": "",
+  "feeds": [
+    {
+      "id": "prebid_releases",
+      "name": "Prebid.js Releases",
+      "status": "ok",
+      "items": 8,
+      "error": ""
+    },
+    {
+      "id": "iab_tech_lab",
+      "name": "IAB Tech Lab",
+      "status": "ok",
+      "items": 5,
+      "error": ""
+    },
+    {
+      "id": "iab",
+      "name": "IAB",
+      "status": "ok",
+      "items": 3,
+      "error": ""
+    },
+    {
+      "id": "adexchanger",
+      "name": "AdExchanger",
+      "status": "ok",
+      "items": 10,
+      "error": ""
+    },
+    {
+      "id": "digiday",
+      "name": "Digiday",
+      "status": "ok",
+      "items": 4,
+      "error": ""
+    },
+    {
+      "id": "exchangewire",
+      "name": "ExchangeWire",
+      "status": "ok",
+      "items": 10,
+      "error": ""
+    },
+    {
+      "id": "adweek",
+      "name": "Adweek",
+      "status": "ok",
+      "items": 0,
+      "error": ""
+    },
+    {
+      "id": "ppc_land",
+      "name": "PPC Land",
+      "status": "ok",
+      "items": 10,
+      "error": ""
+    },
+    {
+      "id": "privacy_sandbox",
+      "name": "Privacy Sandbox Blog",
+      "status": "disabled",
+      "items": 0,
+      "error": "Feed returned errors in earlier checks. Confirm the URL before enabling."
+    },
+    {
+      "id": "prebid_org",
+      "name": "Prebid.org",
+      "status": "disabled",
+      "items": 0,
+      "error": "Feed returned errors in earlier checks. Confirm the URL before enabling."
+    },
+    {
+      "id": "mediapost",
+      "name": "MediaPost",
+      "status": "disabled",
+      "items": 0,
+      "error": "Disabled until the feed URL is confirmed."
+    },
+    {
+      "id": "the_drum",
+      "name": "The Drum",
+      "status": "disabled",
+      "items": 0,
+      "error": "Disabled until the feed URL is confirmed."
+    }
+  ],
+  "items": [
+    {
+      "title": "Tracking The Creator Economy",
+      "url": "https://www.adexchanger.com/the-big-story/tracking-the-creator-economy/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-04T12:00:20Z",
+      "summary": "Awin bought Upfluence, a deal that signals the growing opportunity in creator marketing – and the challenges faced by the open web. Then, inside Disney’s plan for its sold-out Super Bowl. The post Tracking The Creator Economy appeared first on AdExchanger ."
+    },
+    {
+      "title": "The Stack: Commerce & Accountability",
+      "url": "https://www.exchangewire.com/blog/2026/12/04/the-stack-commerce-accountability/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-04T09:00:52Z",
+      "summary": "This week’s developments show how advertisers and media businesses are adapting to an increasingly AI-driven market, while facing fresh questions around competition, transparency and commercial sustainability. The post The Stack: Commerce & Accountability appeared first on…"
+    },
+    {
+      "title": "AI Models Don’t Care About Your Brand, Your Views Or Your Production Budget",
+      "url": "https://www.adexchanger.com/streamlined/ai-models-dont-care-about-your-brand-your-views-or-your-production-budget/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-04T06:00:09Z",
+      "summary": "When someone asks Gemini about the Audi Q7, one of the videos it sometimes recommends is a more than 2-year-old clip with 12,000 views from a Tanzanian content farm. Really. And it’s not a glitch, according to Ben Jones, CEO and co-founder of Sundogs, a startup that scores video…"
+    },
+    {
+      "title": "Stagwell Buys Future’s B2B Biz; AI Brings New Challenges To Attribution",
+      "url": "https://www.adexchanger.com/daily-news-roundup/friday-04122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-04T05:03:09Z",
+      "summary": "Stagwell's latest B2B acquisition; the impact of AI discovery on attribution; and brands are advertising on TV earlier in the marketing trajectory. The post Stagwell Buys Future’s B2B Biz; AI Brings New Challenges To Attribution appeared first on AdExchanger ."
+    },
+    {
+      "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+      "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-04T05:01:00Z",
+      "summary": "Retailers are continuing to push for control in the era of agentic search and shopping. Retailers like Target, Sephora and Instacart have spent the last few months launching in-app, conversational AI shopping assistants — now that ChatGPT, Gemini, AI Overviews have overhauled…"
+    },
+    {
+      "title": "Amazon's DVA+ skips its own ad review when publishers host the ad",
+      "url": "https://ppc.land/amazons-dva-skips-its-own-ad-review-when-publishers-host-the-ad/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T21:32:01Z",
+      "summary": "Buyers of publisher-hosted PG deals in DVA+ get impressions and clicks only, with no viewability or preview. Whose count fills those numbers is left unsaid. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Zeta Global’s Shopping Spree Continues With Tealium",
+      "url": "https://www.adexchanger.com/platforms/zeta-globals-shopping-spree-continues-with-tealium/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-03T19:51:07Z",
+      "summary": "Zeta Global, a cloud marketing technology and data company, has acquired Tealium, the companies announced Wednesday. Tealium was an early ad tech startup that began as one of many tag manager platforms before pivoting into the CDP category once customer data platforms became a…"
+    },
+    {
+      "title": "AudioStack & Teads Bring Audio Personalisation to CTV, Featured in Teads’ Connected Consumer Blueprint",
+      "url": "https://www.exchangewire.com/blog/2026/12/03/audiostack-and-teads-bring-audio-personalisation-to-ctv-featured-in-teads-connected-consumer-blueprint/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-03T18:26:11Z",
+      "summary": "AudioStack, the agentic audio production platform for media and advertising, is featured in Volume 3 of Teads' flagship whitepaper series, The Connected Consumer Blueprint. The edition, The Lean In Frontier: Activating Intent in the AI Era, looks at how brands [...] The post…"
+    },
+    {
+      "title": "Holiday Shopping Intent Surges 254% in AI Apps, Opening Demand for Conversational Ads",
+      "url": "https://www.exchangewire.com/blog/2026/12/03/holiday-shopping-intent-surges-254-in-ai-apps-opening-demand-for-conversational-ads/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-03T16:00:00Z",
+      "summary": "Consumers are increasingly turning to conversational AI apps for holiday shopping advice, according to new data released today by Thrad, the leading advertising platform for AI conversations. The rate of gift-related questions across a global network of AI apps has [...] The…"
+    },
+    {
+      "title": "Is Replacing Banner Ads With Social Experiences The Future Of Publishing? Genuin Thinks So",
+      "url": "https://www.adexchanger.com/publishers/is-replacing-banner-ads-with-social-experiences-the-future-of-publishing-genuin-thinks-so/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-03T15:50:34Z",
+      "summary": "Referral traffic to websites is dwindling as AI search takes hold. So publishers are looking for new ways to keep the audiences that still do come to their properties engaged. Genuin is one of the emerging startups helping publishers boost their engagement in the AI era. It does…"
+    },
+    {
+      "title": "Nexxen and DISH Media Partner, Expanding Access to Premium TV Inventory and Audiences",
+      "url": "https://www.exchangewire.com/blog/2026/12/03/nexxen-and-dish-media-partner-expanding-access-to-premium-tv-inventory-and-audiences/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-03T14:45:27Z",
+      "summary": "Nexxen, the advertising technology platform that delivers full-funnel performance powered by unique data and media, announced today a strategic partnership with DISH Media, an indirect subsidiary of EchoStar Corporation. The collaboration brings DISH Media and Sling’s premium…"
+    },
+    {
+      "title": "What Zeta’s record Tealium deal says about its M&A strategy and martech in the era of a two-track internet",
+      "url": "https://digiday.com/marketing/what-zetas-record-tealium-deal-says-about-its-ma-strategy-and-martech-in-the-era-of-a-two-track-internet/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-03T14:30:14Z",
+      "summary": "Mergers and acquisitions activity in ad tech has trended along over the past 12 months, but dealmaking continues, with standout deals including Publicis Groupe’s purchase of LiveRamp, Walmart’s more-than-a-billion acquisition of Vibe, and Nielsen’s take-private deal with…"
+    },
+    {
+      "title": "AI Is Disrupting the Path to Purchase: 39% of Advertisers Report Losing Search Query Data, the Largest Signal Loss, New IAB Research Finds",
+      "url": "https://www.iab.com/news/iab-releases-ai-impact-on-attribution-study/",
+      "source": "IAB",
+      "source_id": "iab",
+      "tier": 1,
+      "published": "2026-12-03T13:15:04Z",
+      "summary": "New York, NY – December 3, 2026 – Shoppers are increasingly asking AI agents to compare products before they buy, and advertisers are losing the ability to understand what happens beyond the prompt. New research from IAB, conducted with Advertiser Perceptions, finds that 78% of…"
+    },
+    {
+      "title": "Agentic Buying Can Solve Streaming’s Complexity Problem If We Build It With Intention",
+      "url": "https://www.adexchanger.com/content-studio/agentic-buying-can-solve-streamings-complexity-problem-if-we-build-it-with-intention/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-03T13:00:04Z",
+      "summary": "The premise of agentic AI in premium video buying is enticing: fewer manual hand-offs, more direct connections, faster campaign activation, better optimization and quicker changes to live campaigns. But will it be better than what we have today, or will it just create another…"
+    },
+    {
+      "title": "Limelight Inc. Appoints Ad Tech Veteran Katie Blair as Global Head of Sales",
+      "url": "https://www.exchangewire.com/blog/2026/12/03/limelight-inc-appoints-ad-tech-growth-leader-katie-blair-as-global-head-of-sales/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-03T11:34:10Z",
+      "summary": "Advanced programmatic platform Limelight Inc. has appointed Katie Blair as Global Head of Sales. In her new role, Katie will lead Limelight’s global sales strategy, with a focus on scaling the business and expanding the company’s presence among ad networks [...] The post…"
+    },
+    {
+      "title": "MadTech Sketch: The Travel Media and Ad Tech Commercial Breakdown",
+      "url": "https://www.exchangewire.com/blog/2026/12/03/madtech-sketch-the-travel-media-and-ad-tech-commercial-breakdown/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-03T09:45:00Z",
+      "summary": "Ciaran O'Kane picks up his pencil and takes a look at commerce media consolidation, focussing on travel media... The post MadTech Sketch: The Travel Media and Ad Tech Commercial Breakdown appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "Digest: Zeta Global to Acquire Tealium; Google Gives Publishers Global Access to AI Search Data",
+      "url": "https://www.exchangewire.com/blog/2026/12/03/digest-google-gives-publishers-global-access-to-ai-search-data-apple-strikes-publisher-deals-to-power-siri-ai-answers/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-03T09:00:00Z",
+      "summary": "In today’s ExchangeWire News Digest, we discuss Zeta Global's latest acquisition, Google opening AI search click data to publishers worldwide through Search Console, Apple striking news deals with AP, and BBC and others to power Siri’s AI answers... The post Digest: Zeta Global…"
+    },
+    {
+      "title": "Apple's iOS 27.3 beta hides which ad tech firms Safari blocks, report says",
+      "url": "https://ppc.land/apples-ios-27-3-beta-hides-which-ad-tech-firms-safari-blocks-report-says/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T07:45:48Z",
+      "summary": "Permutive, LiveRamp, ID5, Audigent and UID2 stay blocked; sources put the list in the low hundreds. Apple has not said how vendors can check if they are on it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Walmart's shopper data gets a ticket to live sports via TripleLift",
+      "url": "https://ppc.land/walmarts-shopper-data-gets-a-ticket-to-live-sports-via-triplelift/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T07:42:33Z",
+      "summary": "Run of Network and Live Sports CTV deals now sit inside Walmart DSP for Walmart Connect buyers. No leagues, prices or sales data are named. So what changes? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Bedrock's bidder inside PubMatic wins 3x the paid impressions in test",
+      "url": "https://ppc.land/bedrocks-bidder-inside-pubmatic-wins-3x-the-paid-impressions-in-test/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T07:32:24Z",
+      "summary": "Win rate rose 74% and bid requests 21% on an inPowered AI curated deal. Missing from the release: spend, test dates, and which DSP served as the test baseline. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Meta lets Android app ads chase four weeks of in-app spending, not one",
+      "url": "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T07:25:42Z",
+      "summary": "Over 4.7% higher 28-day return on ad spend in Meta's Android test; Playrix paid 37.6% less per in-app purchase. iOS is still in testing, with no date given. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Kargo OS puts three AI tools under the hood of Kargo's ad business",
+      "url": "https://ppc.land/kargo-os-puts-three-ai-tools-under-the-hood-of-kargos-ad-business/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T07:22:37Z",
+      "summary": "Agentic buying and automated creative approval now run for enterprise and midsized brands, while MCP hookups to DSP and data partners are planned into 2027. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Check it twice: IAB Tech Lab wants CTV buyers to enforce fraud standards",
+      "url": "https://ppc.land/check-it-twice-iab-tech-lab-wants-ctv-buyers-to-enforce-fraud-standards/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T07:18:46Z",
+      "summary": "App-ads.txt has existed since 2019, yet 77% of traced Mayfly TV ads came from sellers the apps never listed. Will advertisers make DSPs prove the checks run? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Google Ads gets European visitor IP addresses from Analytics in 2027",
+      "url": "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-03T07:15:45Z",
+      "summary": "Linked Analytics properties will pass encrypted IPs of EEA, UK and Swiss visitors to Google Ads. Consent stays with site owners, so what must banners now say? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "10 Predictions For 2027, Knowing AI Could Upend Them All",
+      "url": "https://www.adexchanger.com/data-driven-thinking/10-predictions-for-2027-knowing-ai-could-upend-them-all/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-03T05:35:53Z",
+      "summary": "It’s that time again. Industry insiders are predicting next year’s ad tech trends. But this time around, it feels particularly hard to predict the future. AI models are improving fast. Anthropic says that, in 2027, AI systems could be capable of tasks that take a person weeks.…"
+    },
+    {
+      "title": "A Slice Of Cake And Tealium; Siri Is Listening",
+      "url": "https://www.adexchanger.com/daily-news-roundup/thursday-03122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-03T05:03:22Z",
+      "summary": "Zeta announced that it’s buying Tealium for $725 million in cash and stock incentives. Plus: Siri Recap, records conversations in real time. The post A Slice Of Cake And Tealium; Siri Is Listening appeared first on AdExchanger ."
+    },
+    {
+      "title": "For Geico, the ‘e’ in GEO stands for entertainment",
+      "url": "https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-03T05:01:00Z",
+      "summary": "Insurers are among the advertisers most vulnerable to changing consumer search habits in the zero-click era . Because consumers like to take their time researching and comparing different policies and providers, shifts in how and where consumers get that information threatens…"
+    },
+    {
+      "title": "11 industry groups ask EDPB to wait for Digital Omnibus on anonymity rules",
+      "url": "https://ppc.land/11-industry-groups-ask-edpb-to-wait-for-digital-omnibus-on-anonymity-rules/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-02T21:56:17Z",
+      "summary": "IAB Europe, publishers, airlines and carmakers want reassessment tied to material change and real examples. Will the final rules move before the Omnibus ends? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "One report, one stamp: Amazon spells out where its audited ad metrics live",
+      "url": "https://ppc.land/one-report-one-stamp-amazon-spells-out-where-its-audited-ad-metrics-live/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-02T20:54:54Z",
+      "summary": "DVA buyers now see MRC and IAB rules on the page of the one report Amazon calls accredited. Unified reporting lacks it, so where does it go after January 31? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "As CTV fraud continues enforcing existing standards should be a buying requirement",
+      "url": "https://iabtechlab.com/as-ctv-fraud-continues-enforcing-existing-standards-should-be-a-buying-requirement/",
+      "source": "IAB Tech Lab",
+      "source_id": "iab_tech_lab",
+      "tier": 1,
+      "published": "2026-12-02T18:24:45Z",
+      "summary": "Tech Lab's Product Leaders explain how adopting and enforcing existing standards will combat CTV Fraud for buyers and sellers The post As CTV fraud continues enforcing existing standards should be a buying requirement appeared first on IAB Tech Lab ."
+    },
+    {
+      "title": "WebKit Is Switching To A Secret Vendor Blocklist In The Latest Version Of iOS 27",
+      "url": "https://www.adexchanger.com/platforms/webkit-is-switching-to-a-secret-vendor-blocklist-in-the-latest-version-of-ios-27/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-02T17:31:13Z",
+      "summary": "Hundreds of ad tech vendors may – or may not – be on Apple’s new secret blocklist. They can’t be sure, and Apple isn’t saying. On Tuesday, Apple released the public beta iOS 27.3, which, unlike previous versions, no longer relies on a hard-coded list of names. Instead of…"
+    },
+    {
+      "title": "PubMatic, inPowered AI & Bedrock Platform Tripled Paid Impressions on Curated Inventory Through Integrated Containerisation",
+      "url": "https://www.exchangewire.com/blog/2026/12/02/pubmatic-inpowered-ai-bedrock-platform-tripled-paid-impressions-on-curated-inventory-through-integrated-containerisation/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-02T14:30:00Z",
+      "summary": "PubMatic, inPowered AI and Bedrock Platform today (2nd December, 2026) announced a collaboration that brings sell-side targeting and decisioning together inside PubMatic’s platform to improve media efficiency for advertisers. Powered by PubMatic’s Decision Fabric, the…"
+    },
+    {
+      "title": "DAIVID Launches AI Tool Showing Advertisers Which Ads to Back & How to Fix the Rest",
+      "url": "https://www.exchangewire.com/blog/2026/12/02/daivid-launches-ai-tool-showing-advertisers-which-ads-to-back-how-to-fix-the-rest/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-02T14:21:19Z",
+      "summary": "DAIVID, the intelligence engine for creative and media, today (2nd December, 2026) launched a new AI tool that compares multiple ads and turns creative performance data into quick, practical recommendations to help brands improve the effectiveness of their video and [...] The…"
+    },
+    {
+      "title": "Disney And ESPN Are Kicking Off Super Bowl Advertising Early With An Upfront-Like Event",
+      "url": "https://www.adexchanger.com/tv/disney-and-espn-are-kicking-off-super-bowl-advertising-early-with-an-upfront-like-event/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-02T14:08:51Z",
+      "summary": "Disney and ESPN hosted a Super Bowl LXI Media Day in New York City on Tuesday to announce news and marketing features for February's game. The post Disney And ESPN Are Kicking Off Super Bowl Advertising Early With An Upfront-Like Event appeared first on AdExchanger ."
+    },
+    {
+      "title": "Jingle Bells, Servers Fail, Marketers Lose their Minds…",
+      "url": "https://www.exchangewire.com/blog/2026/12/02/jingle-bells-servers-fail-marketers-lose-their-minds/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-02T13:00:00Z",
+      "summary": "In her last column of 2026, Chloe Singleton, eight&four, looks at how the systems we rely on most are the ones we notice least… The post Jingle Bells, Servers Fail, Marketers Lose their Minds… appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon",
+      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-02T05:01:00Z",
+      "summary": "This week’s Future of TV Briefing looks at the IAB’s decision to drop plans to issue measurement currency guidelines for brand-creator deals and instead focusing on defining a view. Creator economics FIFA’s shrinking World Cup bidder pool, TV’s olden age, ABC’s FCC license fight…"
+    },
+    {
+      "title": "Prebid 11.55.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.55.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-12-01T22:13:12Z",
+      "summary": "In This Release 🏛 Core PRs Core: Optimize AuctionIndex performance ( #16393 ) Core: Simplify getConfig method to improve performance ( #16374 ) Core: don't settle a disabled consent handler's promise, and make gvlidRegistry prototype-safe ( #16372 ) Lotame Panorama ID System…"
+    },
+    {
+      "title": "Streaming Is Growing Up and becoming more than just CTV",
+      "url": "https://iabtechlab.com/streaming-is-growing-up-and-becoming-more-than-just-ctv/",
+      "source": "IAB Tech Lab",
+      "source_id": "iab_tech_lab",
+      "tier": 1,
+      "published": "2026-12-01T19:19:23Z",
+      "summary": "IAB Tech Lab's VP of Product Jill Wittkopp reviews a day of standards working together to create value at I Want my CTV 2026 The post Streaming Is Growing Up and becoming more than just CTV appeared first on IAB Tech Lab ."
+    },
+    {
+      "title": "Prebid 11.54.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.54.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-11-30T15:47:50Z",
+      "summary": "In This Release 🏛 Core PRs userId: re-evaluate storage access on every refresh instead of latching the first result ( #16326 ) Core: keep pending consent readers connected across resets ( #16330 ) Core: fix FPD keyword enrichment on Chrome 50 (NodeList.forEach) ( #16340 ) Bid…"
+    },
+    {
+      "title": "Agentic Advertising in practice at Tech Lab’s International Summit",
+      "url": "https://iabtechlab.com/agentic-advertising-in-practice-at-our-international-summit/",
+      "source": "IAB Tech Lab",
+      "source_id": "iab_tech_lab",
+      "tier": 1,
+      "published": "2026-11-20T21:54:12Z",
+      "summary": "On November 5 on London, there were fireworks at International Summit in London as we discussed agentic advertising. CTV, and taking ad tech server-side The post Agentic Advertising in practice at Tech Lab’s International Summit appeared first on IAB Tech Lab ."
+    },
+    {
+      "title": "Prebid 11.53.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.53.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-11-20T14:20:29Z",
+      "summary": "In This Release 🏛 Core PRs Core: replaceExpiredBid auction config option ( #16105 ) Core: fix visibility and clipping in DOM viewability measurements ( #16278 ) Core: Improve generateUUID performance ( #16279 ) percentInView: treat detached elements as not in view and not…"
+    },
+    {
+      "title": "Updating the Supply Chain Object. Finally.",
+      "url": "https://iabtechlab.com/updating-the-supply-chain-object-finally/",
+      "source": "IAB Tech Lab",
+      "source_id": "iab_tech_lab",
+      "tier": 1,
+      "published": "2026-11-19T18:34:44Z",
+      "summary": "Supply Chain v1.1 is now live in OpenRTB after reviewing many public comments on the original release. Now the ecosystem starts adopting. The post Updating the Supply Chain Object. Finally. appeared first on IAB Tech Lab ."
+    },
+    {
+      "title": "Prebid 11.52.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.52.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-11-18T22:39:00Z",
+      "summary": "In This Release 🏛 Core PRs UserID: note where submodule.handle is set ( #16268 ) Docs: add GPT registerRequestHook example and update best-practices skill ( #16142 ) Core: validate provider and bidder configuration types ( #16122 ) Creative: wait for DOMContentLoaded before…"
+    },
+    {
+      "title": "Prebid 11.51.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.51.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-11-17T01:19:54Z",
+      "summary": "In This Release 🏛 Core PRs Core: signal whether bidder-provided renderers will be used via bidRequest.rendererSupport ( #16138 ) safeRendering: initial release ( #15896 ) SharedId: read the pixel-set cookie on the next task in the getId callback ( #16190 ) Uid2: fix for 1 code…"
+    },
+    {
+      "title": "Prebid 11.50.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.50.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-11-13T00:25:35Z",
+      "summary": "In This Release 🏛 Core PRs Analytics: opt-in sending of queued events when the page is hidden ( #16160 ) ESLint: suggest optional chaining over deepAccess ( #16077 ) New module: Track banner and native creative clicks; add click event to core ( #15891 ) 🚀 New Features Geniee…"
+    },
+    {
+      "title": "IAB Releases AI-Era Attribution Blueprint, Giving the Industry a Shared Way to Account for AI’s Role in Purchases",
+      "url": "https://www.iab.com/news/iab-releases-ai-era-attribution-blueprint/",
+      "source": "IAB",
+      "source_id": "iab",
+      "tier": 1,
+      "published": "2026-11-12T13:30:00Z",
+      "summary": "New York, NY – November 12, 2026 – The Interactive Advertising Bureau (IAB) , the leading trade organization for the digital advertising industry, today released the AI-Era Attribution Blueprint, a new framework that gives the industry a shared way to classify AI’s role in a…"
+    },
+    {
+      "title": "Prebid 11.49.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.49.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-11-11T18:01:05Z",
+      "summary": "In This Release 🏛 Core PRs Types: declare configuration types for fpdModule, allowActivities, gppControl_usnat and sizeMappingV2 ( #16125 ) sharedIdSystem: update storage disclosure file ( #16156 ) Core: fix video impression tracking and share VAST tracker rendering ( #16101 )…"
+    },
+    {
+      "title": "Agentic AI in advertising: why connectivity, standards, and control matter",
+      "url": "https://iabtechlab.com/agentic-ai-in-advertising-why-connectivity-standards-and-control-matter/",
+      "source": "IAB Tech Lab",
+      "source_id": "iab_tech_lab",
+      "tier": 1,
+      "published": "2026-11-11T13:44:16Z",
+      "summary": "Alexandra Balashoiu from OneTag explains why successful agentic advertising needs both innovation and a shared language from standards The post Agentic AI in advertising: why connectivity, standards, and control matter appeared first on IAB Tech Lab ."
+    },
+    {
+      "title": "IAB Launches Trusted Creator Brand Deal Initiative to Build the Infrastructure Behind the Creator Economy’s Next Phase of Growth",
+      "url": "https://www.iab.com/news/iab-launches-trusted-creator-brand-deal-initiative/",
+      "source": "IAB",
+      "source_id": "iab",
+      "tier": 1,
+      "published": "2026-11-10T13:30:50Z",
+      "summary": "New York, NY – November 10, 2026 – Creator media budgets are expected to reach $44 billion this year , but the systems for measuring, contracting, and paying creators have not kept pace. Today, the Interactive Advertising Bureau (IAB), the leading trade organization for the…"
+    },
+    {
+      "title": "Prebid 11.48.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.48.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-11-09T22:58:47Z",
+      "summary": "In This Release 🏛 Core PRs Web bundler: let the browser cache the manifest; load metadata checksums only when needed ( #16115 ) ESLint: flag synchronous layout reads in modules ( #16078 ) Core: add bidderSettings.disableGzipCompression ( #16107 ) Expose timed out requests in…"
+    }
+  ]
 }
