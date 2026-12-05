@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:43:22.320524Z",
+  "generated_at": "2026-12-05T10:57:06.991283Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -50,14 +50,14 @@
       "id": "adweek",
       "name": "Adweek",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 10,
+      "items": 9,
       "error": ""
     },
     {
@@ -90,6 +90,96 @@
     }
   ],
   "items": [
+    {
+      "title": "Amazon drops A&E from the publisher list for its streaming TV ads",
+      "url": "https://ppc.land/amazon-drops-a-e-from-the-publisher-list-for-its-streaming-tv-ads/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T21:57:43Z",
+      "summary": "Bell Media's Crave joins the 39-name list as the fourth Canadian broadcaster on it. Amazon gives no reason for the A&E exit. What does the list promise buyers? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "IAB Tech Lab drops 'I Want My CTV' as streaming outgrows the CTV label",
+      "url": "https://ppc.land/iab-tech-lab-drops-i-want-my-ctv-as-streaming-outgrows-the-ctv-label/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T21:10:38Z",
+      "summary": "Buyers don't question walled garden inventory, The Trade Desk's Rob Hazan told IAB Tech Lab's New York event. Can paired standards help open CTV clear that bar? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Munchkin loses bid to end lactation cookie suit built on 176-mother trial",
+      "url": "https://ppc.land/munchkin-loses-bid-to-end-lactation-cookie-suit-built-on-176-mother-trial/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T19:19:59Z",
+      "summary": "Mothers who ate Famous Amos cookies gained 5.8 mL of milk an hour; Munchkin's group gained 5.5. A judge kept most claims alive - which state's law now applies? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Consent no longer unlocks health data under Ibero-American privacy model",
+      "url": "https://ppc.land/consent-no-longer-unlocks-health-data-under-ibero-american-privacy-model/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T19:11:07Z",
+      "summary": "Companies relying on legitimate interest face a 3-part test and an unconditional AI objection right. Which Ibero-American lawmakers will put it into their laws? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "IAB Australia: A$19.8bn ad market grew 14% as local media owners lagged",
+      "url": "https://ppc.land/iab-australia-a-19-8bn-ad-market-grew-14-as-local-media-owners-lagged/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T19:09:37Z",
+      "summary": "Social video jumped 29.5% to A$2.4bn and CTV took 60% of publisher video spend. Next up: AI agents trading ads and a decision on audience measurement past 2027. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "EU credit for privacy tech could be five years away, IAB Europe panel warns",
+      "url": "https://ppc.land/eu-credit-for-privacy-tech-could-be-five-years-away-iab-europe-panel-warns/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T18:45:59Z",
+      "summary": "Google, Criteo, FEDMA and Osborne Clarke speakers want privacy tech to lower fines and earn cookie consent exemptions. Will the Omnibus act, or order a report? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "39% of advertisers lose search query data as AI chat spreads, IAB finds",
+      "url": "https://ppc.land/39-of-advertisers-lose-search-query-data-as-ai-chat-spreads-iab-finds/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T18:43:55Z",
+      "summary": "Paid search ranks most at risk at 56% among 350 US measurement leads, while 19% see conversion data decline. Who gets credit when AI shapes the shopping trip? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Spain's data watchdog says a badge alone doesn't rule out fingerprint entry",
+      "url": "https://ppc.land/spains-data-watchdog-says-a-badge-alone-doesnt-rule-out-fingerprint-entry/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-04T18:26:46Z",
+      "summary": "Worker consent counts only with a real, penalty-free alternative, under a 35-page guide replacing one a court voided in June. An EU reform could rewrite it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Blis secures exclusive Vodafone partnership, taking exclusive UK telco reach to 52.8 million connections",
+      "url": "https://www.exchangewire.com/blog/2026/12/04/blis-secures-exclusive-vodafone-partnership-taking-exclusive-uk-telco-reach-to-52-8-million-connections/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-04T17:30:49Z",
+      "summary": "Blis’s telco partnerships now span networks reaching 99% of the UK population London, 3rd December 2026 – Blis, T-Mobile’s omnichannel advertising platform, has secured exclusive access to anonymised Vodafone app usage data. This makes Blis the only UK Demand-Side Platform (DSP)…"
+    },
+    {
+      "title": "Former IAS DEI Head Sues, Alleging She Was Fired After Flagging Data on Black Employee Attrition",
+      "url": "https://www.adweek.com/media/former-ias-dei-head-sues-alleging-she-was-fired-after-flagging-data-on-black-employee-attrition/",
+      "source": "Adweek",
+      "source_id": "adweek",
+      "tier": 2,
+      "published": "2026-12-04T16:18:28Z",
+      "summary": "A former IAS DEI and talent leader is suing the adtech company, alleging it ignored her warnings about anti-Black bias and fired her for raising them."
+    },
     {
       "title": "Tracking The Creator Economy",
       "url": "https://www.adexchanger.com/the-big-story/tracking-the-creator-economy/",
@@ -244,69 +334,6 @@
       "summary": "In today’s ExchangeWire News Digest, we discuss Zeta Global's latest acquisition, Google opening AI search click data to publishers worldwide through Search Console, Apple striking news deals with AP, and BBC and others to power Siri’s AI answers... The post Digest: Zeta Global…"
     },
     {
-      "title": "Apple's iOS 27.3 beta hides which ad tech firms Safari blocks, report says",
-      "url": "https://ppc.land/apples-ios-27-3-beta-hides-which-ad-tech-firms-safari-blocks-report-says/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T07:45:48Z",
-      "summary": "Permutive, LiveRamp, ID5, Audigent and UID2 stay blocked; sources put the list in the low hundreds. Apple has not said how vendors can check if they are on it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Walmart's shopper data gets a ticket to live sports via TripleLift",
-      "url": "https://ppc.land/walmarts-shopper-data-gets-a-ticket-to-live-sports-via-triplelift/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T07:42:33Z",
-      "summary": "Run of Network and Live Sports CTV deals now sit inside Walmart DSP for Walmart Connect buyers. No leagues, prices or sales data are named. So what changes? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Bedrock's bidder inside PubMatic wins 3x the paid impressions in test",
-      "url": "https://ppc.land/bedrocks-bidder-inside-pubmatic-wins-3x-the-paid-impressions-in-test/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T07:32:24Z",
-      "summary": "Win rate rose 74% and bid requests 21% on an inPowered AI curated deal. Missing from the release: spend, test dates, and which DSP served as the test baseline. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Meta lets Android app ads chase four weeks of in-app spending, not one",
-      "url": "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T07:25:42Z",
-      "summary": "Over 4.7% higher 28-day return on ad spend in Meta's Android test; Playrix paid 37.6% less per in-app purchase. iOS is still in testing, with no date given. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Kargo OS puts three AI tools under the hood of Kargo's ad business",
-      "url": "https://ppc.land/kargo-os-puts-three-ai-tools-under-the-hood-of-kargos-ad-business/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T07:22:37Z",
-      "summary": "Agentic buying and automated creative approval now run for enterprise and midsized brands, while MCP hookups to DSP and data partners are planned into 2027. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Check it twice: IAB Tech Lab wants CTV buyers to enforce fraud standards",
-      "url": "https://ppc.land/check-it-twice-iab-tech-lab-wants-ctv-buyers-to-enforce-fraud-standards/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T07:18:46Z",
-      "summary": "App-ads.txt has existed since 2019, yet 77% of traced Mayfly TV ads came from sellers the apps never listed. Will advertisers make DSPs prove the checks run? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Google Ads gets European visitor IP addresses from Analytics in 2027",
-      "url": "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T07:15:45Z",
-      "summary": "Linked Analytics properties will pass encrypted IPs of EEA, UK and Swiss visitors to Google Ads. Consent stays with site owners, so what must banners now say? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "10 Predictions For 2027, Knowing AI Could Upend Them All",
       "url": "https://www.adexchanger.com/data-driven-thinking/10-predictions-for-2027-knowing-ai-could-upend-them-all/",
       "source": "AdExchanger",
@@ -332,24 +359,6 @@
       "tier": 2,
       "published": "2026-12-03T05:01:00Z",
       "summary": "Insurers are among the advertisers most vulnerable to changing consumer search habits in the zero-click era . Because consumers like to take their time researching and comparing different policies and providers, shifts in how and where consumers get that information threatens…"
-    },
-    {
-      "title": "11 industry groups ask EDPB to wait for Digital Omnibus on anonymity rules",
-      "url": "https://ppc.land/11-industry-groups-ask-edpb-to-wait-for-digital-omnibus-on-anonymity-rules/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-02T21:56:17Z",
-      "summary": "IAB Europe, publishers, airlines and carmakers want reassessment tied to material change and real examples. Will the final rules move before the Omnibus ends? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "One report, one stamp: Amazon spells out where its audited ad metrics live",
-      "url": "https://ppc.land/one-report-one-stamp-amazon-spells-out-where-its-audited-ad-metrics-live/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-02T20:54:54Z",
-      "summary": "DVA buyers now see MRC and IAB rules on the page of the one report Amazon calls accredited. Unified reporting lacks it, so where does it go after January 31? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "As CTV fraud continues enforcing existing standards should be a buying requirement",
@@ -395,15 +404,6 @@
       "tier": 2,
       "published": "2026-12-02T14:08:51Z",
       "summary": "Disney and ESPN hosted a Super Bowl LXI Media Day in New York City on Tuesday to announce news and marketing features for February's game. The post Disney And ESPN Are Kicking Off Super Bowl Advertising Early With An Upfront-Like Event appeared first on AdExchanger ."
-    },
-    {
-      "title": "Jingle Bells, Servers Fail, Marketers Lose their Minds…",
-      "url": "https://www.exchangewire.com/blog/2026/12/02/jingle-bells-servers-fail-marketers-lose-their-minds/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-02T13:00:00Z",
-      "summary": "In her last column of 2026, Chloe Singleton, eight&four, looks at how the systems we rely on most are the ones we notice least… The post Jingle Bells, Servers Fail, Marketers Lose their Minds… appeared first on ExchangeWire.com ."
     },
     {
       "title": "Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon",
