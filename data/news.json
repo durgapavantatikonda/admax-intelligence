@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:57:06.991283Z",
+  "generated_at": "2026-12-06T10:37:52.769110Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 9,
+      "items": 11,
       "error": ""
     },
     {
@@ -91,6 +91,87 @@
   ],
   "items": [
     {
+      "title": "Canada's privacy chief tells MPs AI's harms to women are a design choice",
+      "url": "https://ppc.land/canadas-privacy-chief-tells-mps-ais-harms-to-women-are-a-design-choice/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-06T09:38:21Z",
+      "summary": "Biased training data, guessed sexual identity and sexual deepfakes are the 3 risks named for AI firms in Canada. Which practices does privacy law already bar? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "IMA SDK",
+      "url": "https://ppc.land/ima-sdk/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-06T08:59:19Z",
+      "summary": "IMA SDK is Google's Interactive Media Ads code kit that lets video players request, play and track VAST ads from Ad Manager and other servers on web and apps. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Meta sued over click-fraud patents as Coca-Cola faces a suit over texts",
+      "url": "https://ppc.land/meta-sued-over-click-fraud-patents-as-coca-cola-faces-a-suit-over-texts/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-06T07:20:23Z",
+      "summary": "A firm sued Meta over five click-fraud patents, Coca-Cola faced a class action over texts sent after opt-outs, and IAB Europe's consent team neared 900 cases. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Game: The television in connected TV is doing less work every year",
+      "url": "https://ppc.land/game-the-television-in-connected-tv-is-doing-less-work-every-year/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-06T04:13:07Z",
+      "summary": "Sixteen terms in four groups to open the week gently. One group comes from this week's coverage, and a few tiles look like they belong somewhere else. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "WPP Media wants retail media judged on four measures, not ROAS alone",
+      "url": "https://ppc.land/wpp-media-wants-retail-media-judged-on-four-measures-not-roas-alone/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-05T21:52:28Z",
+      "summary": "Shelf health, incrementality, acquisition and retention belong beside ROAS for retail media buyers, its commerce leads argue. Will retailers supply the data? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Pay to stay on the shelf: IAB Europe guide flags a retail media 'tax'",
+      "url": "https://ppc.land/pay-to-stay-on-the-shelf-iab-europe-guide-flags-a-retail-media-tax/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-05T21:50:58Z",
+      "summary": "Smaller suppliers may feel pushed to spend to protect shelf space, the 25-page 2026 edition says. Can three certified firms make dozens of networks comparable? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "IAB Europe's consent framework nears 900 enforcement cases in 2026",
+      "url": "https://ppc.land/iab-europes-consent-framework-nears-900-enforcement-cases-in-2026/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-05T21:49:34Z",
+      "summary": "More than 1,000 ad tech vendors now sit inside the framework, up from 953 at the end of 2025. The 2026 review also shows what the next chief executive inherits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "AdCP 3.3 lets AI agents buy TV spots and print alongside programmatic",
+      "url": "https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-05T21:48:21Z",
+      "summary": "269 changes, five new agent tools and 30-plus experimental features reach media buyers and sellers. It is the last planned 3.x minor, so what moved to 4.0? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "ProSiebenSat.1 sells Virtual Minds ad tech stack to a group born in June",
+      "url": "https://ppc.land/prosiebensat-1-sells-virtual-minds-ad-tech-stack-to-a-group-born-in-june/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-05T21:10:51Z",
+      "summary": "Agencies on Active Agent and publishers on Yieldlab get a new owner, price undisclosed. Closing is due at the turn of the year - so who is behind the buyer? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
       "title": "Amazon drops A&E from the publisher list for its streaming TV ads",
       "url": "https://ppc.land/amazon-drops-a-e-from-the-publisher-list-for-its-streaming-tv-ads/",
       "source": "PPC Land",
@@ -107,60 +188,6 @@
       "tier": 2,
       "published": "2026-12-04T21:10:38Z",
       "summary": "Buyers don't question walled garden inventory, The Trade Desk's Rob Hazan told IAB Tech Lab's New York event. Can paired standards help open CTV clear that bar? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Munchkin loses bid to end lactation cookie suit built on 176-mother trial",
-      "url": "https://ppc.land/munchkin-loses-bid-to-end-lactation-cookie-suit-built-on-176-mother-trial/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T19:19:59Z",
-      "summary": "Mothers who ate Famous Amos cookies gained 5.8 mL of milk an hour; Munchkin's group gained 5.5. A judge kept most claims alive - which state's law now applies? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Consent no longer unlocks health data under Ibero-American privacy model",
-      "url": "https://ppc.land/consent-no-longer-unlocks-health-data-under-ibero-american-privacy-model/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T19:11:07Z",
-      "summary": "Companies relying on legitimate interest face a 3-part test and an unconditional AI objection right. Which Ibero-American lawmakers will put it into their laws? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "IAB Australia: A$19.8bn ad market grew 14% as local media owners lagged",
-      "url": "https://ppc.land/iab-australia-a-19-8bn-ad-market-grew-14-as-local-media-owners-lagged/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T19:09:37Z",
-      "summary": "Social video jumped 29.5% to A$2.4bn and CTV took 60% of publisher video spend. Next up: AI agents trading ads and a decision on audience measurement past 2027. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "EU credit for privacy tech could be five years away, IAB Europe panel warns",
-      "url": "https://ppc.land/eu-credit-for-privacy-tech-could-be-five-years-away-iab-europe-panel-warns/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T18:45:59Z",
-      "summary": "Google, Criteo, FEDMA and Osborne Clarke speakers want privacy tech to lower fines and earn cookie consent exemptions. Will the Omnibus act, or order a report? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "39% of advertisers lose search query data as AI chat spreads, IAB finds",
-      "url": "https://ppc.land/39-of-advertisers-lose-search-query-data-as-ai-chat-spreads-iab-finds/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T18:43:55Z",
-      "summary": "Paid search ranks most at risk at 56% among 350 US measurement leads, while 19% see conversion data decline. Who gets credit when AI shapes the shopping trip? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Spain's data watchdog says a badge alone doesn't rule out fingerprint entry",
-      "url": "https://ppc.land/spains-data-watchdog-says-a-badge-alone-doesnt-rule-out-fingerprint-entry/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T18:26:46Z",
-      "summary": "Worker consent counts only with a real, penalty-free alternative, under a 35-page guide replacing one a court voided in June. An EU reform could rewrite it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Blis secures exclusive Vodafone partnership, taking exclusive UK telco reach to 52.8 million connections",
@@ -224,15 +251,6 @@
       "tier": 2,
       "published": "2026-12-04T05:01:00Z",
       "summary": "Retailers are continuing to push for control in the era of agentic search and shopping. Retailers like Target, Sephora and Instacart have spent the last few months launching in-app, conversational AI shopping assistants — now that ChatGPT, Gemini, AI Overviews have overhauled…"
-    },
-    {
-      "title": "Amazon's DVA+ skips its own ad review when publishers host the ad",
-      "url": "https://ppc.land/amazons-dva-skips-its-own-ad-review-when-publishers-host-the-ad/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-03T21:32:01Z",
-      "summary": "Buyers of publisher-hosted PG deals in DVA+ get impressions and clicks only, with no viewability or preview. Whose count fills those numbers is left unsaid. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Zeta Global’s Shopping Spree Continues With Tealium",
