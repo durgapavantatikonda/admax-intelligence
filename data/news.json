@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:37:52.769110Z",
+  "generated_at": "2026-12-07T11:49:54.043316Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 11,
+      "items": 8,
       "error": ""
     },
     {
@@ -90,6 +90,69 @@
     }
   ],
   "items": [
+    {
+      "title": "Digest: YouTube Considers Letting Outside Firms Buy Its Ads; ProSiebenSat.1 Sells Virtual Minds to MediaScale Capital",
+      "url": "https://www.exchangewire.com/blog/2026/12/07/digest-prosiebensat-1-sells-virtual-minds-to-mediascale-capital-meta-says-1-5m-teen-accounts-blocked-in-australia/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-07T10:04:52Z",
+      "summary": "In today’s ExchangeWire News Digest, we discuss ProSiebenSat.1 selling its ad tech arm Virtual Minds to MediaScale Capital, Meta blocking 1.5 million Australian teen accounts under the under-16 ban, and YouTube reportedly considering opening its ad buying to outside tech [...]…"
+    },
+    {
+      "title": "Assertive Yield’s Free CrUX Ad Metrics Check Shows Publishers How Their Ad Experience Compares",
+      "url": "https://www.exchangewire.com/blog/2026/12/07/assertive-yields-free-crux-ad-metrics-check-shows-publishers-how-their-ad-experience-compares/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-07T09:54:12Z",
+      "summary": "Assertive Yield, the publisher-side revenue intelligence and yield optimisation platform, has released a free CrUX Ad Metrics Check that allows any publisher to compare their site with AY publishers and the top 1,000 programmatic domains on Chrome’s four new experimental ad…"
+    },
+    {
+      "title": "Involuntary Adblocking: The Side Effect of Good Intentions",
+      "url": "https://www.exchangewire.com/blog/2026/12/07/involuntary-adblocking-the-side-effect-of-good-intentions/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-07T08:59:54Z",
+      "summary": "Ad-Shield's latest Dark Traffic Report is out, focussing on involuntary adblocking and what publishers can do about it. Co-founder and co-CEO Dustin Cha gives us the story behind the stats... The post Involuntary Adblocking: The Side Effect of Good Intentions appeared first on…"
+    },
+    {
+      "title": "Incrementality Testing Got Cheap. Why Are Marketers And Business Schools Still Ignoring It?",
+      "url": "https://www.adexchanger.com/data-driven-thinking/incrementality-testing-got-cheap-why-are-marketers-and-business-schools-still-ignoring-it/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-07T05:35:23Z",
+      "summary": "For the last year, I have given talks at business schools, such as Harvard, Berkeley, Nanyang and London Business School. I have visited companies and had them visit me, met leaders from six continents to talk through how to run and measure online ads. Two topics keep recurring…"
+    },
+    {
+      "title": "Are Third-Party DSPs Back On YouTube?; No Ads For Nonna This Christmas",
+      "url": "https://www.adexchanger.com/daily-news-roundup/monday-07122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-07T05:03:11Z",
+      "summary": "YouTube TV might soon offer direct ad sales; Italy’s ad accounts are in jeopardy; and sports sponsorships are tough to measure. The post Are Third-Party DSPs Back On YouTube?; No Ads For Nonna This Christmas appeared first on AdExchanger ."
+    },
+    {
+      "title": "‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit",
+      "url": "https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-07T05:01:00Z",
+      "summary": "Return on ad spend has been great for platforms like Google and Facebook, but it’s become a problem for programmatic marketers. Advertisers’ affinities for evaluating everything through the lens of directly attributable business results has burdened their CTV assessments, for…"
+    },
+    {
+      "title": "WPP: Strap In For ‘Radical Uncertainty’ And A Decline In Ad Revenue Growth",
+      "url": "https://www.adexchanger.com/agencies/wpp-strap-in-for-radical-uncertainty-and-a-decline-in-ad-revenue-growth/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-07T00:01:21Z",
+      "summary": "WPP’s end-of-year forecast, released on Monday, now projects that global advertising revenue will have grown 11% this year, up from the 8.9% the holdco expected in its earlier report. The post WPP: Strap In For ‘Radical Uncertainty’ And A Decline In Ad Revenue Growth appeared…"
+    },
     {
       "title": "Canada's privacy chief tells MPs AI's harms to women are a design choice",
       "url": "https://ppc.land/canadas-privacy-chief-tells-mps-ais-harms-to-women-are-a-design-choice/",
@@ -163,40 +226,13 @@
       "summary": "269 changes, five new agent tools and 30-plus experimental features reach media buyers and sellers. It is the last planned 3.x minor, so what moved to 4.0? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "ProSiebenSat.1 sells Virtual Minds ad tech stack to a group born in June",
-      "url": "https://ppc.land/prosiebensat-1-sells-virtual-minds-ad-tech-stack-to-a-group-born-in-june/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-05T21:10:51Z",
-      "summary": "Agencies on Active Agent and publishers on Yieldlab get a new owner, price undisclosed. Closing is due at the turn of the year - so who is behind the buyer? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon drops A&E from the publisher list for its streaming TV ads",
-      "url": "https://ppc.land/amazon-drops-a-e-from-the-publisher-list-for-its-streaming-tv-ads/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T21:57:43Z",
-      "summary": "Bell Media's Crave joins the 39-name list as the fourth Canadian broadcaster on it. Amazon gives no reason for the A&E exit. What does the list promise buyers? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "IAB Tech Lab drops 'I Want My CTV' as streaming outgrows the CTV label",
-      "url": "https://ppc.land/iab-tech-lab-drops-i-want-my-ctv-as-streaming-outgrows-the-ctv-label/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-04T21:10:38Z",
-      "summary": "Buyers don't question walled garden inventory, The Trade Desk's Rob Hazan told IAB Tech Lab's New York event. Can paired standards help open CTV clear that bar? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Blis secures exclusive Vodafone partnership, taking exclusive UK telco reach to 52.8 million connections",
+      "title": "Blis Secures Exclusive Vodafone Partnership, Taking Exclusive UK Telco Reach to 52.8m Connections",
       "url": "https://www.exchangewire.com/blog/2026/12/04/blis-secures-exclusive-vodafone-partnership-taking-exclusive-uk-telco-reach-to-52-8-million-connections/",
       "source": "ExchangeWire",
       "source_id": "exchangewire",
       "tier": 2,
       "published": "2026-12-04T17:30:49Z",
-      "summary": "Blis’s telco partnerships now span networks reaching 99% of the UK population London, 3rd December 2026 – Blis, T-Mobile’s omnichannel advertising platform, has secured exclusive access to anonymised Vodafone app usage data. This makes Blis the only UK Demand-Side Platform (DSP)…"
+      "summary": "Blis, T-Mobile’s omnichannel advertising platform, has secured exclusive access to anonymised Vodafone app usage data. This makes Blis the only UK Demand-Side Platform (DSP) able to offer brands and agencies anonymised insights from telco networks spanning 78 million UK mobile…"
     },
     {
       "title": "Former IAS DEI Head Sues, Alleging She Was Fired After Flagging Data on Black Employee Attrition",
@@ -289,7 +325,7 @@
       "summary": "Referral traffic to websites is dwindling as AI search takes hold. So publishers are looking for new ways to keep the audiences that still do come to their properties engaged. Genuin is one of the emerging startups helping publishers boost their engagement in the AI era. It does…"
     },
     {
-      "title": "Nexxen and DISH Media Partner, Expanding Access to Premium TV Inventory and Audiences",
+      "title": "Nexxen & DISH Media Partner, Expanding Access to Premium TV Inventory & Audiences",
       "url": "https://www.exchangewire.com/blog/2026/12/03/nexxen-and-dish-media-partner-expanding-access-to-premium-tv-inventory-and-audiences/",
       "source": "ExchangeWire",
       "source_id": "exchangewire",
@@ -343,15 +379,6 @@
       "summary": "Ciaran O'Kane picks up his pencil and takes a look at commerce media consolidation, focussing on travel media... The post MadTech Sketch: The Travel Media and Ad Tech Commercial Breakdown appeared first on ExchangeWire.com ."
     },
     {
-      "title": "Digest: Zeta Global to Acquire Tealium; Google Gives Publishers Global Access to AI Search Data",
-      "url": "https://www.exchangewire.com/blog/2026/12/03/digest-google-gives-publishers-global-access-to-ai-search-data-apple-strikes-publisher-deals-to-power-siri-ai-answers/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-03T09:00:00Z",
-      "summary": "In today’s ExchangeWire News Digest, we discuss Zeta Global's latest acquisition, Google opening AI search click data to publishers worldwide through Search Console, Apple striking news deals with AP, and BBC and others to power Siri’s AI answers... The post Digest: Zeta Global…"
-    },
-    {
       "title": "10 Predictions For 2027, Knowing AI Could Upend Them All",
       "url": "https://www.adexchanger.com/data-driven-thinking/10-predictions-for-2027-knowing-ai-could-upend-them-all/",
       "source": "AdExchanger",
@@ -359,15 +386,6 @@
       "tier": 2,
       "published": "2026-12-03T05:35:53Z",
       "summary": "It’s that time again. Industry insiders are predicting next year’s ad tech trends. But this time around, it feels particularly hard to predict the future. AI models are improving fast. Anthropic says that, in 2027, AI systems could be capable of tasks that take a person weeks.…"
-    },
-    {
-      "title": "A Slice Of Cake And Tealium; Siri Is Listening",
-      "url": "https://www.adexchanger.com/daily-news-roundup/thursday-03122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-03T05:03:22Z",
-      "summary": "Zeta announced that it’s buying Tealium for $725 million in cash and stock incentives. Plus: Siri Recap, records conversations in real time. The post A Slice Of Cake And Tealium; Siri Is Listening appeared first on AdExchanger ."
     },
     {
       "title": "For Geico, the ‘e’ in GEO stands for entertainment",
@@ -386,51 +404,6 @@
       "tier": 1,
       "published": "2026-12-02T18:24:45Z",
       "summary": "Tech Lab's Product Leaders explain how adopting and enforcing existing standards will combat CTV Fraud for buyers and sellers The post As CTV fraud continues enforcing existing standards should be a buying requirement appeared first on IAB Tech Lab ."
-    },
-    {
-      "title": "WebKit Is Switching To A Secret Vendor Blocklist In The Latest Version Of iOS 27",
-      "url": "https://www.adexchanger.com/platforms/webkit-is-switching-to-a-secret-vendor-blocklist-in-the-latest-version-of-ios-27/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-02T17:31:13Z",
-      "summary": "Hundreds of ad tech vendors may – or may not – be on Apple’s new secret blocklist. They can’t be sure, and Apple isn’t saying. On Tuesday, Apple released the public beta iOS 27.3, which, unlike previous versions, no longer relies on a hard-coded list of names. Instead of…"
-    },
-    {
-      "title": "PubMatic, inPowered AI & Bedrock Platform Tripled Paid Impressions on Curated Inventory Through Integrated Containerisation",
-      "url": "https://www.exchangewire.com/blog/2026/12/02/pubmatic-inpowered-ai-bedrock-platform-tripled-paid-impressions-on-curated-inventory-through-integrated-containerisation/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-02T14:30:00Z",
-      "summary": "PubMatic, inPowered AI and Bedrock Platform today (2nd December, 2026) announced a collaboration that brings sell-side targeting and decisioning together inside PubMatic’s platform to improve media efficiency for advertisers. Powered by PubMatic’s Decision Fabric, the…"
-    },
-    {
-      "title": "DAIVID Launches AI Tool Showing Advertisers Which Ads to Back & How to Fix the Rest",
-      "url": "https://www.exchangewire.com/blog/2026/12/02/daivid-launches-ai-tool-showing-advertisers-which-ads-to-back-how-to-fix-the-rest/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-02T14:21:19Z",
-      "summary": "DAIVID, the intelligence engine for creative and media, today (2nd December, 2026) launched a new AI tool that compares multiple ads and turns creative performance data into quick, practical recommendations to help brands improve the effectiveness of their video and [...] The…"
-    },
-    {
-      "title": "Disney And ESPN Are Kicking Off Super Bowl Advertising Early With An Upfront-Like Event",
-      "url": "https://www.adexchanger.com/tv/disney-and-espn-are-kicking-off-super-bowl-advertising-early-with-an-upfront-like-event/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-02T14:08:51Z",
-      "summary": "Disney and ESPN hosted a Super Bowl LXI Media Day in New York City on Tuesday to announce news and marketing features for February's game. The post Disney And ESPN Are Kicking Off Super Bowl Advertising Early With An Upfront-Like Event appeared first on AdExchanger ."
-    },
-    {
-      "title": "Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon",
-      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-02T05:01:00Z",
-      "summary": "This week’s Future of TV Briefing looks at the IAB’s decision to drop plans to issue measurement currency guidelines for brand-creator deals and instead focusing on defining a view. Creator economics FIFA’s shrinking World Cup bidder pool, TV’s olden age, ABC’s FCC license fight…"
     },
     {
       "title": "Prebid 11.55.0 Release",
