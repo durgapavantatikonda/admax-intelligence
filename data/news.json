@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:08:55.289375Z",
+  "generated_at": "2026-12-10T17:00:26.582439Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -22,7 +22,7 @@
       "id": "iab",
       "name": "IAB",
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "error": ""
     },
     {
@@ -36,7 +36,7 @@
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 6,
+      "items": 7,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 18,
+      "items": 6,
       "error": ""
     },
     {
@@ -90,6 +90,168 @@
     }
   ],
   "items": [
+    {
+      "title": "AI Shapes UK Shoppers’ Choices Before Brands See the Sale",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/ai-shapes-uk-shoppers-choices-before-brands-see-the-sale/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T15:16:03Z",
+      "summary": "Half of AI-active UK consumers (50%) began their last product search with an AI-generated response, according to research from impact.com. But the route from recommendation to sale is rarely straightforward: 60% of respondents completed their last AI-recommended purchase after…"
+    },
+    {
+      "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
+      "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-10T14:00:16Z",
+      "summary": "Coding agents are autonomously selecting software tools. Vendors need to understand why agents are – or aren’t – selecting their products. The post Profound Wants Software Companies To Market To Coding Agents, Not Just Humans appeared first on AdExchanger ."
+    },
+    {
+      "title": "Why The Old Rules Of Media Optimization No Longer Work",
+      "url": "https://www.adexchanger.com/content-studio/why-the-old-rules-of-media-optimization-no-longer-work/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-10T13:00:49Z",
+      "summary": "Performance marketers have traditionally relied on a familiar approach for allocating media spend: Calculate your returns on each channel, then move money from the low-return channels to those with the highest returns. But what happens if the channels with the strongest metrics…"
+    },
+    {
+      "title": "Adelaide & MediaScience Partner to Train AU on Lab-Grade Advertising Experiments",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/adelaide-mediascience-partner-to-train-au-on-lab-grade-advertising-experiments/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T13:00:00Z",
+      "summary": "Adelaide, the leader in attention-based media quality measurement, and MediaScience, a global pioneer in media and advertising innovation research, today (10th December, 2026) announced a partnership that connects MediaScience’s experimental research with the models behind AU…"
+    },
+    {
+      "title": "Happydemics Announces Brand Lift Partnership with WPP Media Across APAC Region",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/happydemics-announces-brand-lift-partnership-with-wpp-media-across-apac-region/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T12:28:41Z",
+      "summary": "Happydemics, the global real time brand lift and ad measurement company, has formally announced its partnership with WPP Media across Asia Pacific, scaling brand lift measurement for WPP Media clients throughout the region. Using Happydemics’ platform, WPP Media gives clients…"
+    },
+    {
+      "title": "AdPlayer.Pro, proveedor de tecnología de publicidad en vídeo SaaS, resume los resultados de 2026",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/adplayer-pro-proveedor-de-tecnologia-de-publicidad-en-video-saas-resume-los-resultados-de-2026/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T12:00:00Z",
+      "summary": "AdPlayer.Pro, proveedor global de soluciones tecnológicas SaaS de publicidad en vídeo digital, ha publicado los resultados de 2026, que resumen un año de lanzamientos de productos, mejoras de la plataforma y expansión en nuevos mercados. Además, 2026 coincidió con el [...] The…"
+    },
+    {
+      "title": "2027 Will Be Full Of Curveballs",
+      "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-10T10:00:28Z",
+      "summary": "Ad revenue could grow 8.5% next year. Or brands will spend time fending off cyberattacks, El Niño, digital blackouts and supply chain breakdowns. Welcome to the age of “radical uncertainty.” Plus: Stagwell buyers B2B publications as it plots a future where agencies not only buy…"
+    },
+    {
+      "title": "SureSignal Signs The GoodNet as Sustainability Signal Partner",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/suresignal-signs-the-goodnet-as-sustainability-signal-partner/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T10:00:00Z",
+      "summary": "SureSignal, the Super Signal Aggregator (SSA) incubated by FirstPartyCapital, today (10th December, 2026) announced The GoodNet as its sustainability signal partner. The GoodNet gives buyers an outcomes-focused sustainability signal they can activate and measure alongside the…"
+    },
+    {
+      "title": "Kadam Smart Mediation Launches to Help Publishers Maximise Revenue Across Ad Networks",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/kadam-smart-mediation-launches-to-help-publishers-maximise-revenue-across-ad-networks/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T09:41:40Z",
+      "summary": "Kadam has announced the launch of Kadam Smart Mediation, a technology that enables publishers to automatically optimise traffic distribution across multiple advertising networks based on the revenue each network generates for individual traffic segments. The solution addresses a…"
+    },
+    {
+      "title": "Predictions 2027: TV’s New Reality",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/predictions-2027-tvs-new-reality/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T09:30:00Z",
+      "summary": "What will shift in TV in 2027? Our expert panel weighs in on how TV's next episode will develop in the coming year... The post Predictions 2027: TV’s New Reality appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "Digest: UK Plans Strict Age Checks for Under-16 Social Media Ban; New York Times Sues xAI Over Grok",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/digest-uk-plans-strict-age-checks-for-under-16-social-media-ban-new-york-times-sues-xai-over-grok/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T09:00:00Z",
+      "summary": "In today’s ExchangeWire News Digest, we discuss the UK planning strict age checks to enforce an under-16 social media ban from next May, The New York Times suing Musk’s SpaceX AI unit over Grok for alleged copyright infringement, and Vevo [...] The post Digest: UK Plans Strict…"
+    },
+    {
+      "title": "AdPlayer.Pro SaaS Video Ad Tech Provider Summarises 2026 Results",
+      "url": "https://www.exchangewire.com/blog/2026/12/10/adplayer-pro-saas-video-ad-tech-provider-summarises-2026-results/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-10T09:00:00Z",
+      "summary": "AdPlayer.Pro, a global provider of SaaS digital video advertising tech solutions, has released its 2026 results, summing up a year of product launches, platform upgrades, and market expansion. The year also marked the company’s 10th anniversary since its founding in [...] The…"
+    },
+    {
+      "title": "The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets",
+      "url": "https://www.adexchanger.com/daily-news-roundup/thursday-10122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-10T05:03:04Z",
+      "summary": "Anthropic has a blog post touting Claude Code’s proficiency as a growth marketer. And: OpenAI wants brands to buy ChatGPT ads for the holidays. The post The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets appeared first on AdExchanger ."
+    },
+    {
+      "title": "Watch every session from the Digiday Programmatic Marketing Summit, December 2026",
+      "url": "https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-10T05:01:00Z",
+      "summary": "AI agents are taking over more of the work of buying ads, just as programmatic ad buyers are seizing control of the programmatic supply chain. That makes programmatic’s fundamentals more important. Brand and agency teams need strong foundational knowledge to oversee the agents…"
+    },
+    {
+      "title": "Creators are undervalued by $50 billion, but closing the gap with TV will take time",
+      "url": "https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-10T05:01:00Z",
+      "summary": "Last week, Comscore estimated that advertisers undervalued creator marketing by $50 billion in 2026, with creator CPMs averaging $7.50 to linear TV’s $30. It’s a big gap, and Comscore’s numbers for creators’ audience retention (77 percent on organic content versus 58 percent on…"
+    },
+    {
+      "title": "Prebid 11.56.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.56.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-12-09T20:06:12Z",
+      "summary": "In This Release 🏛 Core PRs Core: support reply callbacks on authenticated creative channels ( #16212 ) Core: Improve makeBidRequests performance ( #16408 ) 🚀 New Features Truvid Bid Adapter: initial release ( #16109 ) Melvad Bid Adapter: initial release ( #15967 ) LINA Bid…"
+    },
+    {
+      "title": "What agencies should look for when buying AVOD streaming",
+      "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-09T18:24:55Z",
+      "summary": "Cierra Prince, vp of ads measurement, Tubi Sometime during every agency’s next quarterly business review, a client will ask what the streaming budget actually delivered. Not the reach, not the impressions, but what it actually did for the business. The DSP report will say one…"
+    },
+    {
+      "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
+      "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-09T15:45:18Z",
+      "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who, last month, won a state senate race. Priestley is among a growing cohort of…"
+    },
     {
       "title": "Germany's data disputes get a referee: €250 to file, 90 days to rule",
       "url": "https://ppc.land/germanys-data-disputes-get-a-referee-eur250-to-file-90-days-to-rule/",
@@ -163,42 +325,6 @@
       "summary": "Marketers get a July 13 AI summit in New York and a San Antonio leadership meeting on February 1-3. Six events in all - so which 2026 dates moved or merged? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Programmatic Trends and Predictions for 2027",
-      "url": "https://www.exchangewire.com/blog/2026/12/09/programmatic-trends-and-predictions-for-2027/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-09T09:35:23Z",
-      "summary": "In his annual predictions round up, Amir Sharer, Founder and CEO of BRAVE, chats to 10 industry experts and finds out what they think will define the coming year in programmatic... The post Programmatic Trends and Predictions for 2027 appeared first on ExchangeWire.com ."
-    },
-    {
-      "title": "Broadsign, Lassoo, & QMS NZ Deliver First Guaranteed OOH Ad Campaign Booked Directly from a DSP in ANZ",
-      "url": "https://www.exchangewire.com/blog/2026/12/09/broadsign-lassoo-qms-nz-deliver-first-guaranteed-ooh-ad-campaign-booked-directly-from-a-dsp-in-anz/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-09T09:24:55Z",
-      "summary": "Out-of-home (OOH) ad tech developer Broadsign announced that Lassoo Media & PR agency has executed the first ad campaign in ANZ to leverage its automated, guaranteed buying capabilities through a demand side platform (DSP). Lassoo was able to utilise the [...] The post…"
-    },
-    {
-      "title": "Why More Demand Doesn’t Always Mean Better Publisher Revenue",
-      "url": "https://www.exchangewire.com/blog/2026/12/09/why-more-demand-doesnt-always-mean-better-publisher-revenue/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-09T09:12:14Z",
-      "summary": "Screencore, a global programmatic advertising technology company, is highlighting why increasing the number of demand partners does not necessarily lead to higher publisher revenue, emphasising the importance of demand quality, auction transparency, and effective yield…"
-    },
-    {
-      "title": "Digest: Google Prepares to Bring Advertising to Gemini; Singapore Leads Carousell’s Secondhand Market in 2026",
-      "url": "https://www.exchangewire.com/blog/2026/12/09/digest-google-prepares-to-bring-advertising-to-gemini-singapore-leads-carousells-secondhand-market-in-2026/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-09T09:05:05Z",
-      "summary": "In today’s ExchangeWire News Digest, we discuss a Google job listing revealing plans to bring ads to Gemini, targeted using chat data, Singapore leading Carousell’s secondhand transactions in 2026, and ITV partnering with Index Exchange to sell Roku’s UK ad [...] The post…"
-    },
-    {
       "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
       "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
       "source": "AdExchanger",
@@ -206,15 +332,6 @@
       "tier": 2,
       "published": "2026-12-09T07:00:11Z",
       "summary": "Based on brand context and historical performance, Bigged predicts how a video ad will perform on Meta before it runs. The post AI Startup Bigged Thinks Brands Need Better Creative On Meta appeared first on AdExchanger ."
-    },
-    {
-      "title": "UK sets limits on age checks as AWS and Azure become EU gatekeepers",
-      "url": "https://ppc.land/uk-sets-limits-on-age-checks-as-aws-and-azure-become-eu-gatekeepers/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-09T06:44:25Z",
-      "summary": "The ICO limited age checks for the UK's under-16 ban, the EU named AWS and Azure gatekeepers, Magnite agreed to buy Yospace and Google began a spam update. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Expect The TV Industry To Keep Hitching Its Wagon To New Advertising Channels In 2027",
@@ -262,132 +379,6 @@
       "summary": "Butler/Till’s agentic advertising tests have turned into something of a weather vane for the rest of the industry. Next year’s forecast points to a lot more of them. Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December.…"
     },
     {
-      "title": "Mediation adapter",
-      "url": "https://ppc.land/mediation-adapter/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-08T21:40:16Z",
-      "summary": "A mediation adapter is a small code library that lets an app's mediation SDK call a third-party ad network's SDK. How adapters work, are versioned and fail. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "LinkedIn Audience Network",
-      "url": "https://ppc.land/linkedin-audience-network/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-08T21:35:44Z",
-      "summary": "LinkedIn Audience Network extends LinkedIn Sponsored Content to third-party apps and sites, using LinkedIn targeting off the feed. Mechanics, history, limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Last-mile delivery",
-      "url": "https://ppc.land/last-mile-delivery/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-08T21:29:16Z",
-      "summary": "Last-mile delivery is the final leg of a parcel's trip, from local depot to buyer's door. Its cost, speed and labour model shape ecommerce and retail media. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Magnite Buys Yospace To Bring Better Programmatic Ads To Live Sports",
-      "url": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-08T21:15:18Z",
-      "summary": "Sell-side ad platform Magnite announced on Tuesday it’s acquiring Yospace, a UK-based server-side ad insertion company. Magnite expects to close the deal in January. Yospace specializes in dynamic ad insertion technology for streaming TV environments, including live events…"
-    },
-    {
-      "title": "Nickelodeon Cozy Adventures sends SpongeBob camping on PS5 in spring 2027",
-      "url": "https://ppc.land/nickelodeon-cozy-adventures-sends-spongebob-camping-on-ps5-in-spring-2027/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-08T21:05:51Z",
-      "summary": "Up to four players share one screen at Nick Camp, built by Fair Play Labs for a games publisher launched in June. What does the PlayStation post leave unsaid? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "IAB Tech Lab's Trusted Server is ready for publishers hit by Safari blocks",
-      "url": "https://ppc.land/iab-tech-labs-trusted-server-is-ready-for-publishers-hit-by-safari-blocks/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-08T19:33:20Z",
-      "summary": "Edge Cookie ships first, needing no Prebid.js or CMS changes, with server syncs for ID5 and LiveRamp, both blocked. Will Apple call that route circumvention? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Magnite to acquire Yospace, the ad stitcher behind 2,000 live channels",
-      "url": "https://ppc.land/magnite-to-acquire-yospace-the-ad-stitcher-behind-2-000-live-channels/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-08T19:17:31Z",
-      "summary": "RTL Deutschland sells the British firm for an undisclosed sum; ITV, FOX and DIRECTV run on its tech. Closing is due in early January. What changes for sellers? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Voodoo's ad network faces doubts over a 15% revenue lift claim",
-      "url": "https://ppc.land/voodoos-ad-network-faces-doubts-over-a-15-revenue-lift-claim/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-08T19:09:13Z",
-      "summary": "Helix's share of BoomBit's ad revenue was only 4%, its case study shows. Four mobile ad operators weigh whether publisher networks can squeeze AppLovin's cut. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Syncing Audiences, With Dentsu X’s Chief Experience Officer Maggie Summers",
-      "url": "https://www.adexchanger.com/adexchanger-talks/syncing-audiences-with-dentsu-xs-chief-experience-officer-maggie-summers/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-08T16:58:50Z",
-      "summary": "Every time cookies sync, about 30% of the audience is lost. Agency teams face a similar loss when they translate a client’s vision to reality. The audiences envisioned by a strategy team can lose fidelity as they move to the planning team and then to the activation team. That’s…"
-    },
-    {
-      "title": "Inside Stagwell’s Evolving Owned Media Strategy As AI Reshapes Agency-Media Relations",
-      "url": "https://www.adexchanger.com/agencies/inside-stagwells-evolving-owned-media-strategy-as-ai-reshapes-agency-media-relations/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-08T16:02:55Z",
-      "summary": "Following two major publisher-side acquisitions in the past three months, it’s safe to say Stagwell is getting serious about its owned media strategy. The ad agency holding company acquired the B2B portfolio of publishing conglomerate Future PLC last Thursday for $74 million.…"
-    },
-    {
-      "title": "Local Doesn’t Mean Small: Premion’s Jay Donovan on Winning Streaming TV in 2027",
-      "url": "https://www.adexchanger.com/inside-the-stack/premions-jay-donovan-on-winning-streaming-tv-in-2027/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-08T15:51:59Z",
-      "summary": "Premion’s VP of Digital Sales, Jay Donovan, on why 73% of advertisers are increasing streaming TV spend in 2027, why local targeting still depends on scale, and why AI optimization needs human strategy. If you hear “local TV” and picture small budgets, Premion’s Jay Donovan has…"
-    },
-    {
-      "title": "LoopMe & Advertible Unlock More Native-Compatible In-App Inventory for DSPs",
-      "url": "https://www.exchangewire.com/blog/2026/12/08/loopme-advertible-unlock-more-native-compatible-in-app-inventory-for-dsps/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-08T15:47:01Z",
-      "summary": "LoopMe, the global leader in brand performance, today (8th December, 2026) announced a partnership with Advertible, a provider of adaptive advertising infrastructure, to expand native advertising opportunities across its mobile app marketplace. The integration enables…"
-    },
-    {
-      "title": "Creator Ads Earn 30% More Attention Per Impression, but Brands Could be Getting More from It",
-      "url": "https://www.exchangewire.com/blog/2026/12/08/creator-ads-earn-30-more-attention-per-impression-but-brands-could-be-getting-more-from-it/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-08T15:18:53Z",
-      "summary": "A new study from attention intelligence firm xpln.ai reveals a significant opportunity for advertisers to make more of the attention generated by creator content. Drawing on approximately 3 billion impressions, the classification of 3,100 video ads from more than 320 brands…"
-    },
-    {
-      "title": "Matas Group Scales Retail Media Across Scandinavia with Kevel",
-      "url": "https://www.exchangewire.com/blog/2026/12/08/matas-group-scales-retail-media-across-scandinavia-with-kevel/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-08T14:00:00Z",
-      "summary": "Matas Group, the Nordic health and beauty retailer behind Matas and KICKS, has partnered with advertising technology provider, Kevel, to scale its retail media offering across Denmark, Sweden, Norway and Finland. The partnership gives Matas Group a single technology platform…"
-    },
-    {
       "title": "IAB Announces 2027 Events Calendar: Annual Leadership Meeting Makes Its San Antonio Debut With WIRED’s Katie Drummond and Creator Jordan Howlett",
       "url": "https://www.iab.com/news/iab-announces-2027-events/",
       "source": "IAB",
@@ -395,33 +386,6 @@
       "tier": 1,
       "published": "2026-12-08T13:00:37Z",
       "summary": "From NewFronts to CreatorFronts, IAB’s 2027 Events Span AI, Video, Creators, Commerce, Legal Compliance and Public Policy. NEW YORK – December 8, 2026 – The Interactive Advertising Bureau (IAB), the leading trade association for the digital advertising industry, today announced…"
-    },
-    {
-      "title": "Social, Video, and Commerce in One: Can China’s Converged Consumer Spread Across APAC?",
-      "url": "https://www.exchangewire.com/blog/2026/12/08/social-video-and-commerce-in-one-can-chinas-converged-consumer-spread-across-apac/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-08T13:00:00Z",
-      "summary": "Sumit Kohli, head of investment, dentsu APAC, explains why that market is so hard to categorise, and why Southeast Asia's flat forecast may hide where commerce budgets are going... The post Social, Video, and Commerce in One: Can China’s Converged Consumer Spread Across APAC?…"
-    },
-    {
-      "title": "Former DAX Leader Returns to Global to Lead Next Phase of the Media Owner’s Advanced Advertising Strategy",
-      "url": "https://www.exchangewire.com/blog/2026/12/08/former-dax-leader-returns-to-global-to-lead-next-phase-of-the-media-owners-advanced-advertising-strategy/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-08T11:34:36Z",
-      "summary": "Global, the media & entertainment group, today (8th December, 2026) announced the appointment of Ollie Deane as managing director, advanced advertising. Ollie first joined Global in 2011 and played a pivotal role in launching and building Global’s pioneering digital ad exchange…"
-    },
-    {
-      "title": "Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive",
-      "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-08122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-08T05:03:46Z",
-      "summary": "Google's plans to bring ads to Gemini; search engine Brave sues Google for damages; and Nielsen has a new, AI-focused structure. The post Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive appeared first on AdExchanger ."
     },
     {
       "title": "Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027",
@@ -440,60 +404,6 @@
       "tier": 2,
       "published": "2026-12-08T05:01:00Z",
       "summary": "Subscribe: Apple Podcasts • Spotify Finally, brands and publishers are getting direct insight into how they appear in ChatGPT. In November, OpenAI launched Business Hub — a dashboard for businesses to claim and verify their accounts. But brands and publishers are hesitant to…"
-    },
-    {
-      "title": "Microsoft's own freshness test puts its Web IQ API on top",
-      "url": "https://ppc.land/microsofts-own-freshness-test-puts-its-web-iq-api-on-top/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-07T22:41:36Z",
-      "summary": "Articles under 30 minutes old count 15 times more than day-old ones across 96 publisher feeds. Can a test built by the top scorer settle who is the freshest? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Sony is named in 95% of AI camera answers, but sony.com backs only 4%",
-      "url": "https://ppc.land/sony-is-named-in-95-of-ai-camera-answers-but-sony-com-backs-only-4/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-07T21:16:27Z",
-      "summary": "Publishers supply 49% of the sources behind AI shopping answers, brand sites 14%, a Prebid taskforce piece finds. Several already sell that position to brands. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Magnite enters S&P SmallCap 600 on December 21, where Trade Desk now sits",
-      "url": "https://ppc.land/magnite-enters-s-p-smallcap-600-on-december-21-where-trade-desk-now-sits/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-07T21:15:22Z",
-      "summary": "FMC makes way and S&P files the streaming ad seller under Communication Services, 20 days after DoubleVerify left. Which ad tech names remain in small caps? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Nielsen splits in four as DoubleVerify takes over its advertiser tools",
-      "url": "https://ppc.land/nielsen-splits-in-four-as-doubleverify-takes-over-its-advertiser-tools/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-07T21:13:48Z",
-      "summary": "Ad Intel, Nielsen ONE and Nielsen Sports move to Mark Zagorski's DV, which serves agencies and brands. A new AI unit, Jascent, will draw on data from all three. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit",
-      "url": "https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-07T05:01:00Z",
-      "summary": "Return on ad spend has been great for platforms like Google and Facebook, but it’s become a problem for programmatic marketers. Advertisers’ affinities for evaluating everything through the lens of directly attributable business results has burdened their CTV assessments, for…"
-    },
-    {
-      "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
-      "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-04T05:01:00Z",
-      "summary": "Retailers are continuing to push for control in the era of agentic search and shopping. Retailers like Target, Sephora and Instacart have spent the last few months launching in-app, conversational AI shopping assistants — now that ChatGPT, Gemini, AI Overviews have overhauled…"
     },
     {
       "title": "AI Is Disrupting the Path to Purchase: 39% of Advertisers Report Losing Search Query Data, the Largest Signal Loss, New IAB Research Finds",
@@ -620,15 +530,6 @@
       "tier": 1,
       "published": "2026-11-11T13:44:16Z",
       "summary": "Alexandra Balashoiu from OneTag explains why successful agentic advertising needs both innovation and a shared language from standards The post Agentic AI in advertising: why connectivity, standards, and control matter appeared first on IAB Tech Lab ."
-    },
-    {
-      "title": "IAB Launches Trusted Creator Brand Deal Initiative to Build the Infrastructure Behind the Creator Economy’s Next Phase of Growth",
-      "url": "https://www.iab.com/news/iab-launches-trusted-creator-brand-deal-initiative/",
-      "source": "IAB",
-      "source_id": "iab",
-      "tier": 1,
-      "published": "2026-11-10T13:30:50Z",
-      "summary": "New York, NY – November 10, 2026 – Creator media budgets are expected to reach $44 billion this year , but the systems for measuring, contracting, and paying creators have not kept pace. Today, the Interactive Advertising Bureau (IAB), the leading trade organization for the…"
     }
   ]
 }
