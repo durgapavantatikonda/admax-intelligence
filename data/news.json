@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:00:26.582439Z",
+  "generated_at": "2026-12-11T18:25:59.038182Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -36,7 +36,7 @@
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 7,
+      "items": 8,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 6,
+      "items": 5,
       "error": ""
     },
     {
@@ -90,6 +90,159 @@
     }
   ],
   "items": [
+    {
+      "title": "Eskimi Partners with VIOOH to Unlock Access to Programmatic DOOH in 50 Markets",
+      "url": "https://www.exchangewire.com/blog/2026/12/11/eskimi-partners-with-viooh-to-unlock-access-to-programmatic-dooh-in-50-markets/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-11T12:03:58Z",
+      "summary": "Eskimi, a global creative and media tech platform, announced a partnership with VIOOH, a leading premium global digital out-of-home (DOOH) supply-side platform. Combining VIOOH's programmatic supply-side capabilities with Eskimi's intelligent media buying technology, the…"
+    },
+    {
+      "title": "The Stack: AI’s Expanding Influence",
+      "url": "https://www.exchangewire.com/blog/2026/12/11/the-stack-ais-expanding-influence/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-11T10:26:16Z",
+      "summary": "This week’s stories reveal an industry being reshaped by AI, regulation and shifting media partnerships. In this week’s MadTech Daily, we discuss WPP Media raising its 2026 global ad growth forecast to 11%, Magnite acquiring Yospace to improve programmatic live [...] The post…"
+    },
+    {
+      "title": "SuiteDSP Expands Access to Premium Programmatic Inventory Across Global Markets",
+      "url": "https://www.exchangewire.com/blog/2026/12/11/suitedsp-expands-access-to-premium-programmatic-inventory-across-global-markets/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-11T10:07:49Z",
+      "summary": "SuiteDSP, a global omnichannel demand-side platform, is strengthening its focus on transparent programmatic media buying through an established supply network of more than 100 supply-side platforms (SSPs), providing advertisers and agencies with access to diverse advertising…"
+    },
+    {
+      "title": "Tappx Integrates with Google Ad Manager Open Bidding to Facilitate Publisher Monetisation",
+      "url": "https://www.exchangewire.com/blog/2026/12/11/tappx-integrates-with-google-ad-manager-open-bidding-to-facilitate-publisher-monetisation/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-11T09:05:47Z",
+      "summary": "Tappx, a leading ad tech company offering multi-platform digital advertising solutions, has announced its inclusion in Google Ad Manager Open Bidding. This integration means publishers who work with Google Ad Manager 360 (GAM 360) can add Tappx as a demand [...] The post Tappx…"
+    },
+    {
+      "title": "Creative Industries in 2027: Optimisers, Pirates and Protestors…",
+      "url": "https://www.exchangewire.com/blog/2026/12/11/creative-industries-in-2027-optimisers-pirates-and-protestors/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-11T08:00:00Z",
+      "summary": "Zoe McGee, strategy director at Butterfly Cannon, gives us her predictions for the creative sector in 2027, proposing three distinct paths for agencies in an AI world... The post Creative Industries in 2027: Optimisers, Pirates and Protestors… appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
+      "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-11T05:35:45Z",
+      "summary": "If you have a social feed, you’ve probably been noticing more AI-generated posts and video ads. Maybe you’ve even seen AI-generated streaming TV spots or placements on digital out-of-home (DOOH) screens. The reason why is that advertisers now have a multitude of cheap and easy…"
+    },
+    {
+      "title": "Comic: Agentic Shopping",
+      "url": "https://www.adexchanger.com/comic-strip/comic-agentic-shopping/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-11T05:15:15Z",
+      "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … The post Comic: Agentic Shopping appeared first on AdExchanger ."
+    },
+    {
+      "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
+      "url": "https://www.adexchanger.com/daily-news-roundup/friday-11122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-11T05:03:39Z",
+      "summary": "Why creator marketing is undervalued; CPG brands lean into agentic commerce; and Google is bringing UCP-powered checkout to YouTube ads. The post Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings appeared first on AdExchanger ."
+    },
+    {
+      "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-11T05:01:00Z",
+      "summary": "WPP’s buying agent is ready to start trading. The market it’s meant to trade with, on the other hand, still needs developing. Stephan Pretorius, WPP’s CTO puts what’s left down to the publishers, platforms and processes on the other side of the deal. “I think it’s more…"
+    },
+    {
+      "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+      "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-11T05:01:00Z",
+      "summary": "At the moment, the programmatic marketing power shift seems to be on the edge of a slippery slope. At the same time as brands and agencies are working to retake the reins of the programmatic marketplace from ad tech intermediaries, they are handing over work to AI agents. Are…"
+    },
+    {
+      "title": "Prebid 11.57.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.57.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-12-11T03:46:33Z",
+      "summary": "In This Release 🏛 Core PRs Multiple bid adapters: read the keywords and description meta tags from getPageDocument ( #16465 ) fpdUtils/pageInfo, pageInfosUtils: read the title and meta tags through the gated helpers ( #16464 ) gmossp, gumgum, my6sense, relaido, medianet: take…"
+    },
+    {
+      "title": "Streaming TV sellers that withhold data will lose out, IAS's Nick Welch says",
+      "url": "https://ppc.land/streaming-tv-sellers-that-withhold-data-will-lose-out-iass-nick-welch-says/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-10T22:40:49Z",
+      "summary": "Invalid traffic spikes higher on connected TV, IAS told IAB Europe's podcast, as buyers pay premium prices. Can a 16-metric framework win back their trust? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "VAB's TV measurement directory grows to 24 firms, two owned by Viant",
+      "url": "https://ppc.land/vabs-tv-measurement-directory-grows-to-24-firms-two-owned-by-viant/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-10T22:35:37Z",
+      "summary": "Cint, Comscore, IRIS.TV and Jamloop join a 42-page guide for TV ad buyers in which every profile is self-written. Who checks the claims, and who owns the firms? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Brazil's ANPD lets face scans count as age verification, with conditions",
+      "url": "https://ppc.land/brazils-anpd-lets-face-scans-count-as-age-verification-with-conditions/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-10T22:28:16Z",
+      "summary": "Platforms in Brazil face enforcement from March 18, 2027, and a CPF number on its own does not prove a user's age. Can app store age signals feed ad targeting? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Deals, not code, slow Europe's cross-media measurement, CIMM and WFA find",
+      "url": "https://ppc.land/deals-not-code-slow-europes-cross-media-measurement-cimm-and-wfa-find/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-10T22:24:00Z",
+      "summary": "Halo powers Origin in the UK and Aquila in the US, yet in much of Europe advertisers still stitch TV and social reach together. Will the deals arrive by 2030? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Google's verdict plan lets the $1.5bn newspaper jury stop at question one",
+      "url": "https://ppc.land/googles-verdict-plan-lets-the-1-5bn-newspaper-jury-stop-at-question-one/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-10T22:19:34Z",
+      "summary": "Jurors would also weigh advertiser effects and contract liability caps in the Daily Mail and USA Today case. Will Judge Castel accept it before October 2027? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "AI is not a strategy, but making good choices can be",
+      "url": "https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-10T17:12:31Z",
+      "summary": "Sarah Gavin, Chief Marketing Officer, The Trade Desk Everyone is calling 2027 the year of AI in advertising. Every vendor pitch opens with it. Every conference keynote builds to it. Every board meeting now includes some version of the question: “What’s our AI strategy?” As a…"
+    },
     {
       "title": "AI Shapes UK Shoppers’ Choices Before Brands See the Sale",
       "url": "https://www.exchangewire.com/blog/2026/12/10/ai-shapes-uk-shoppers-choices-before-brands-see-the-sale/",
@@ -163,42 +316,6 @@
       "summary": "SureSignal, the Super Signal Aggregator (SSA) incubated by FirstPartyCapital, today (10th December, 2026) announced The GoodNet as its sustainability signal partner. The GoodNet gives buyers an outcomes-focused sustainability signal they can activate and measure alongside the…"
     },
     {
-      "title": "Kadam Smart Mediation Launches to Help Publishers Maximise Revenue Across Ad Networks",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/kadam-smart-mediation-launches-to-help-publishers-maximise-revenue-across-ad-networks/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T09:41:40Z",
-      "summary": "Kadam has announced the launch of Kadam Smart Mediation, a technology that enables publishers to automatically optimise traffic distribution across multiple advertising networks based on the revenue each network generates for individual traffic segments. The solution addresses a…"
-    },
-    {
-      "title": "Predictions 2027: TV’s New Reality",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/predictions-2027-tvs-new-reality/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T09:30:00Z",
-      "summary": "What will shift in TV in 2027? Our expert panel weighs in on how TV's next episode will develop in the coming year... The post Predictions 2027: TV’s New Reality appeared first on ExchangeWire.com ."
-    },
-    {
-      "title": "Digest: UK Plans Strict Age Checks for Under-16 Social Media Ban; New York Times Sues xAI Over Grok",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/digest-uk-plans-strict-age-checks-for-under-16-social-media-ban-new-york-times-sues-xai-over-grok/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T09:00:00Z",
-      "summary": "In today’s ExchangeWire News Digest, we discuss the UK planning strict age checks to enforce an under-16 social media ban from next May, The New York Times suing Musk’s SpaceX AI unit over Grok for alleged copyright infringement, and Vevo [...] The post Digest: UK Plans Strict…"
-    },
-    {
-      "title": "AdPlayer.Pro SaaS Video Ad Tech Provider Summarises 2026 Results",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/adplayer-pro-saas-video-ad-tech-provider-summarises-2026-results/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T09:00:00Z",
-      "summary": "AdPlayer.Pro, a global provider of SaaS digital video advertising tech solutions, has released its 2026 results, summing up a year of product launches, platform upgrades, and market expansion. The year also marked the company’s 10th anniversary since its founding in [...] The…"
-    },
-    {
       "title": "The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets",
       "url": "https://www.adexchanger.com/daily-news-roundup/thursday-10122026/",
       "source": "AdExchanger",
@@ -253,33 +370,6 @@
       "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who, last month, won a state senate race. Priestley is among a growing cohort of…"
     },
     {
-      "title": "Germany's data disputes get a referee: €250 to file, 90 days to rule",
-      "url": "https://ppc.land/germanys-data-disputes-get-a-referee-eur250-to-file-90-days-to-rule/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-09T14:56:08Z",
-      "summary": "Decisions add €2,765 to €10,575 net for device makers, data users and cloud customers, and bind only by prior consent. Which disputes can the new body hear? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Meta loses EU court fight over 2023 ban on behavioural advertising data",
-      "url": "https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-09T13:57:40Z",
-      "summary": "Five judges rejected all of Meta's pleas: neither contract nor legitimate interest can justify ads built on Facebook and Instagram use. Consent is what remains. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Magnite wins Zee 5 ad mediation deal, six months after JioHotstar",
-      "url": "https://ppc.land/magnite-wins-zee-5-ad-mediation-deal-six-months-after-jiohotstar/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-09T13:52:28Z",
-      "summary": "Zee 5 will route live sports and entertainment ad demand in India through SpringServe. No fees, volumes or start date were given. What changes for ad buyers? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "Is Your Measurement Model Undervaluing Commerce Media?",
       "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
       "source": "AdExchanger",
@@ -289,42 +379,6 @@
       "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront in September – and it starts with standardization. As explored in a previous…"
     },
     {
-      "title": "Amazon builds a second front door for advertiser data",
-      "url": "https://ppc.land/amazon-builds-a-second-front-door-for-advertiser-data/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-09T11:05:11Z",
-      "summary": "Integrators in 18 countries get 17 beta API calls for datasets, audiences, S3 uploads and status checks. When will the old /adm/ route close? No date is set. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Ad Tech Containers Are My Glühwein in the Sun",
-      "url": "https://www.exchangewire.com/blog/2026/12/09/ad-tech-containers-are-my-gluhwein-in-the-sun/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-09T11:00:00Z",
-      "summary": "Containers, gluhwein and ad tech? Shirley Marschall is feeling festive... The post Ad Tech Containers Are My Glühwein in the Sun appeared first on ExchangeWire.com ."
-    },
-    {
-      "title": "Google gives Ad Manager publishers until March 2028 to move off its old API",
-      "url": "https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-09T10:25:10Z",
-      "summary": "New publisher integrations are locked out of the old API from February 1, 2027, and v202608 is its final version. What must change in code already running? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "IAB folds podcast and gaming into a two-day CreatorFronts for 2027",
-      "url": "https://ppc.land/iab-folds-podcast-and-gaming-into-a-two-day-creatorfronts-for-2027/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-09T10:03:32Z",
-      "summary": "Marketers get a July 13 AI summit in New York and a San Antonio leadership meeting on February 1-3. Six events in all - so which 2026 dates moved or merged? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
       "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
       "source": "AdExchanger",
@@ -332,33 +386,6 @@
       "tier": 2,
       "published": "2026-12-09T07:00:11Z",
       "summary": "Based on brand context and historical performance, Bigged predicts how a video ad will perform on Meta before it runs. The post AI Startup Bigged Thinks Brands Need Better Creative On Meta appeared first on AdExchanger ."
-    },
-    {
-      "title": "Expect The TV Industry To Keep Hitching Its Wagon To New Advertising Channels In 2027",
-      "url": "https://www.adexchanger.com/streamlined/expect-the-tv-industry-to-keep-hitching-its-wagon-to-new-advertising-channels-in-2027/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-09T06:00:12Z",
-      "summary": "WPP Media’s latest end of year forecast, which the agency released earlier this week, has some interesting tidbits of information for the TV advertising industry. The post Expect The TV Industry To Keep Hitching Its Wagon To New Advertising Channels In 2027 appeared first on…"
-    },
-    {
-      "title": "To Get The Most Out Of Agentic Shopping, Content Must Be Part Of Your Media Budget",
-      "url": "https://www.adexchanger.com/data-driven-thinking/to-get-the-most-out-of-agentic-shopping-content-must-be-part-of-your-media-budget/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-09T05:35:42Z",
-      "summary": "Most agentic commerce coverage is about the platforms and protocols, whether retail media will survive or how to get recommended and chosen in LLM results. Less of it asks who inside a brand should own and fund the content that agents read. When an agent does the research and…"
-    },
-    {
-      "title": "Google Wants To Reinvent The Search Ad Wheel; Amazon Is Losing The AI Shopping Race",
-      "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-09T05:03:19Z",
-      "summary": "Something New Under The Sun Bad news for advertisers with Privacy Sandbox PTSD: Google is experimenting with changes to its ad platform again. This time, it’s “reinventing the advertising experience” within Google Search, Nick Fox, Google’s SVP of knowledge and information…"
     },
     {
       "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
@@ -388,22 +415,13 @@
       "summary": "From NewFronts to CreatorFronts, IAB’s 2027 Events Span AI, Video, Creators, Commerce, Legal Compliance and Public Policy. NEW YORK – December 8, 2026 – The Interactive Advertising Bureau (IAB), the leading trade association for the digital advertising industry, today announced…"
     },
     {
-      "title": "Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027",
-      "url": "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-08T05:01:00Z",
-      "summary": "Nearly a decade after the digital advertising industry revised its definition of an ad impression, Amazon and Google are preparing to overhaul their impression-counting practices, with implications for how advertisers assess campaign performance and publishers value their…"
-    },
-    {
-      "title": "Brands, publishers see ChatGPT’s Business Hub as a first-party data win shrouded in uncertainty",
-      "url": "https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-08T05:01:00Z",
-      "summary": "Subscribe: Apple Podcasts • Spotify Finally, brands and publishers are getting direct insight into how they appear in ChatGPT. In November, OpenAI launched Business Hub — a dashboard for businesses to claim and verify their accounts. But brands and publishers are hesitant to…"
+      "title": "Content Taxonomy 3.2 and LLM-Ready Category Descriptions Are Open for Public Comment",
+      "url": "https://iabtechlab.com/content-taxonomy-3-2-and-llm-ready-category-descriptions-are-open-for-public-comment/",
+      "source": "IAB Tech Lab",
+      "source_id": "iab_tech_lab",
+      "tier": 1,
+      "published": "2026-12-07T18:57:46Z",
+      "summary": "IAB Tech Lab has released Content Taxonomy v3.2 with LLM-ready category descriptions donated by GumGum for public comment until Jan 8, 2027 The post Content Taxonomy 3.2 and LLM-Ready Category Descriptions Are Open for Public Comment appeared first on IAB Tech Lab ."
     },
     {
       "title": "AI Is Disrupting the Path to Purchase: 39% of Advertisers Report Losing Search Query Data, the Largest Signal Loss, New IAB Research Finds",
@@ -512,24 +530,6 @@
       "tier": 1,
       "published": "2026-11-12T13:30:00Z",
       "summary": "New York, NY – November 12, 2026 – The Interactive Advertising Bureau (IAB) , the leading trade organization for the digital advertising industry, today released the AI-Era Attribution Blueprint, a new framework that gives the industry a shared way to classify AI’s role in a…"
-    },
-    {
-      "title": "Prebid 11.49.0 Release",
-      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.49.0",
-      "source": "Prebid.js Releases",
-      "source_id": "prebid_releases",
-      "tier": 1,
-      "published": "2026-11-11T18:01:05Z",
-      "summary": "In This Release 🏛 Core PRs Types: declare configuration types for fpdModule, allowActivities, gppControl_usnat and sizeMappingV2 ( #16125 ) sharedIdSystem: update storage disclosure file ( #16156 ) Core: fix video impression tracking and share VAST tracker rendering ( #16101 )…"
-    },
-    {
-      "title": "Agentic AI in advertising: why connectivity, standards, and control matter",
-      "url": "https://iabtechlab.com/agentic-ai-in-advertising-why-connectivity-standards-and-control-matter/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-11-11T13:44:16Z",
-      "summary": "Alexandra Balashoiu from OneTag explains why successful agentic advertising needs both innovation and a shared language from standards The post Agentic AI in advertising: why connectivity, standards, and control matter appeared first on IAB Tech Lab ."
     }
   ]
 }
