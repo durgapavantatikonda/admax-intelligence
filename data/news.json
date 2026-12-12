@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:25:59.038182Z",
+  "generated_at": "2026-12-12T17:04:20.357978Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -22,7 +22,7 @@
       "id": "iab",
       "name": "IAB",
       "status": "ok",
-      "items": 3,
+      "items": 2,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 5,
+      "items": 10,
       "error": ""
     },
     {
@@ -90,6 +90,60 @@
     }
   ],
   "items": [
+    {
+      "title": "Amazon's German DVA+ bidding guide drops base bid and bid priority",
+      "url": "https://ppc.land/amazons-german-dva-bidding-guide-drops-base-bid-and-bid-priority/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-12T16:33:33Z",
+      "summary": "German-language DVA+ buyers lose the maximum average CPM text too, as Amazon now says DVA+ bids per impression to pace budget. Do the old bid controls remain? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Google pilots Search ads for people who are just looking, Nick Fox says",
+      "url": "https://ppc.land/google-pilots-search-ads-for-people-who-are-just-looking-nick-fox-says/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-12T10:21:56Z",
+      "summary": "Fox's December 7 remarks name no format, market or advertiser, and Google has not written a word on the test. What can Search advertisers buy at that stage? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Amazon's fee report guides now spell out Ads Agent and audience fees",
+      "url": "https://ppc.land/amazons-fee-report-guides-now-spell-out-ads-agent-and-audience-fees/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-12T10:14:16Z",
+      "summary": "Publishers who withhold consent appear as one \"Undisclosed\" row a day, and every ad account carries one billing profile. What else moved across 21 help pages? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Google's Demand Gen year in review: ten tools, no figures",
+      "url": "https://ppc.land/googles-demand-gen-year-in-review-ten-tools-no-figures/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-12T09:55:11Z",
+      "summary": "Shoppable CTV, channel priorities and Campaign Type Attribution top the December 10 list for Demand Gen buyers. Most were public months ago. What is missing? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Wall Street English fined €25,000 over emails its suppliers sent",
+      "url": "https://ppc.land/wall-street-english-fined-eur25-000-over-emails-its-suppliers-sent/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-11T21:18:51Z",
+      "summary": "Three firms in the same email chain were fined €95,000 more, and Italy's regulator ruled an IP log is no proof of consent. So who has to check a bought-in list? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
+      "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-11T19:06:10Z",
+      "summary": "When personal computers became a de facto part of people’s work lives, the metaphors of adoption were all about modern workaday experiences. You have a “desktop,” you do your work in an “office” and you check a “mail inbox.” But the agentic future, with its emphasis on…"
+    },
     {
       "title": "Eskimi Partners with VIOOH to Unlock Access to Programmatic DOOH in 50 Markets",
       "url": "https://www.exchangewire.com/blog/2026/12/11/eskimi-partners-with-viooh-to-unlock-access-to-programmatic-dooh-in-50-markets/",
@@ -379,15 +433,6 @@
       "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront in September – and it starts with standardization. As explored in a previous…"
     },
     {
-      "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
-      "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-09T07:00:11Z",
-      "summary": "Based on brand context and historical performance, Bigged predicts how a video ad will perform on Meta before it runs. The post AI Startup Bigged Thinks Brands Need Better Creative On Meta appeared first on AdExchanger ."
-    },
-    {
       "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
       "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday",
@@ -521,15 +566,6 @@
       "tier": 1,
       "published": "2026-11-13T00:25:35Z",
       "summary": "In This Release 🏛 Core PRs Analytics: opt-in sending of queued events when the page is hidden ( #16160 ) ESLint: suggest optional chaining over deepAccess ( #16077 ) New module: Track banner and native creative clicks; add click event to core ( #15891 ) 🚀 New Features Geniee…"
-    },
-    {
-      "title": "IAB Releases AI-Era Attribution Blueprint, Giving the Industry a Shared Way to Account for AI’s Role in Purchases",
-      "url": "https://www.iab.com/news/iab-releases-ai-era-attribution-blueprint/",
-      "source": "IAB",
-      "source_id": "iab",
-      "tier": 1,
-      "published": "2026-11-12T13:30:00Z",
-      "summary": "New York, NY – November 12, 2026 – The Interactive Advertising Bureau (IAB) , the leading trade organization for the digital advertising industry, today released the AI-Era Attribution Blueprint, a new framework that gives the industry a shared way to classify AI’s role in a…"
     }
   ]
 }
