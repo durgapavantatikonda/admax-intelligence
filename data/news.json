@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:04:20.357978Z",
+  "generated_at": "2026-12-13T16:17:24.722654Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -8,7 +8,7 @@
       "id": "prebid_releases",
       "name": "Prebid.js Releases",
       "status": "ok",
-      "items": 8,
+      "items": 7,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 10,
+      "items": 7,
       "error": ""
     },
     {
@@ -90,6 +90,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Forums no longer need public profile pages for Google's UGC data program",
+      "url": "https://ppc.land/forums-no-longer-need-public-profile-pages-for-googles-ugc-data-program/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-12T17:38:38Z",
+      "summary": "Q&A sites were written into the rules on December 11, with QAPage counts as schema. Creator attribution stays, so where does that leave fully anonymous boards? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Spring Financial faces Canadian probe over gift cards for positive reviews",
+      "url": "https://ppc.land/spring-financial-faces-canadian-probe-over-gift-cards-for-positive-reviews/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-12T17:34:01Z",
+      "summary": "Hundreds of complaints allege enrolment in credit-building products without consent and misleading sales calls. No wrongdoing found - what could charges cost? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
     {
       "title": "Amazon's German DVA+ bidding guide drops base bid and bid priority",
       "url": "https://ppc.land/amazons-german-dva-bidding-guide-drops-base-bid-and-bid-priority/",
@@ -242,51 +260,6 @@
       "tier": 1,
       "published": "2026-12-11T03:46:33Z",
       "summary": "In This Release 🏛 Core PRs Multiple bid adapters: read the keywords and description meta tags from getPageDocument ( #16465 ) fpdUtils/pageInfo, pageInfosUtils: read the title and meta tags through the gated helpers ( #16464 ) gmossp, gumgum, my6sense, relaido, medianet: take…"
-    },
-    {
-      "title": "Streaming TV sellers that withhold data will lose out, IAS's Nick Welch says",
-      "url": "https://ppc.land/streaming-tv-sellers-that-withhold-data-will-lose-out-iass-nick-welch-says/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-10T22:40:49Z",
-      "summary": "Invalid traffic spikes higher on connected TV, IAS told IAB Europe's podcast, as buyers pay premium prices. Can a 16-metric framework win back their trust? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "VAB's TV measurement directory grows to 24 firms, two owned by Viant",
-      "url": "https://ppc.land/vabs-tv-measurement-directory-grows-to-24-firms-two-owned-by-viant/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-10T22:35:37Z",
-      "summary": "Cint, Comscore, IRIS.TV and Jamloop join a 42-page guide for TV ad buyers in which every profile is self-written. Who checks the claims, and who owns the firms? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Brazil's ANPD lets face scans count as age verification, with conditions",
-      "url": "https://ppc.land/brazils-anpd-lets-face-scans-count-as-age-verification-with-conditions/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-10T22:28:16Z",
-      "summary": "Platforms in Brazil face enforcement from March 18, 2027, and a CPF number on its own does not prove a user's age. Can app store age signals feed ad targeting? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Deals, not code, slow Europe's cross-media measurement, CIMM and WFA find",
-      "url": "https://ppc.land/deals-not-code-slow-europes-cross-media-measurement-cimm-and-wfa-find/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-10T22:24:00Z",
-      "summary": "Halo powers Origin in the UK and Aquila in the US, yet in much of Europe advertisers still stitch TV and social reach together. Will the deals arrive by 2030? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Google's verdict plan lets the $1.5bn newspaper jury stop at question one",
-      "url": "https://ppc.land/googles-verdict-plan-lets-the-1-5bn-newspaper-jury-stop-at-question-one/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-10T22:19:34Z",
-      "summary": "Jurors would also weigh advertiser effects and contract liability caps in the Daily Mail and USA Today case. Will Judge Castel accept it before October 2027? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "AI is not a strategy, but making good choices can be",
@@ -557,15 +530,6 @@
       "tier": 1,
       "published": "2026-11-17T01:19:54Z",
       "summary": "In This Release 🏛 Core PRs Core: signal whether bidder-provided renderers will be used via bidRequest.rendererSupport ( #16138 ) safeRendering: initial release ( #15896 ) SharedId: read the pixel-set cookie on the next task in the getId callback ( #16190 ) Uid2: fix for 1 code…"
-    },
-    {
-      "title": "Prebid 11.50.0 Release",
-      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.50.0",
-      "source": "Prebid.js Releases",
-      "source_id": "prebid_releases",
-      "tier": 1,
-      "published": "2026-11-13T00:25:35Z",
-      "summary": "In This Release 🏛 Core PRs Analytics: opt-in sending of queued events when the page is hidden ( #16160 ) ESLint: suggest optional chaining over deepAccess ( #16077 ) New module: Track banner and native creative clicks; add click event to core ( #15891 ) 🚀 New Features Geniee…"
     }
   ]
 }
