@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:17:24.722654Z",
+  "generated_at": "2026-12-14T17:45:05.608688Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -36,7 +36,7 @@
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 8,
+      "items": 5,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 7,
+      "items": 11,
       "error": ""
     },
     {
@@ -91,67 +91,184 @@
   ],
   "items": [
     {
-      "title": "Forums no longer need public profile pages for Google's UGC data program",
-      "url": "https://ppc.land/forums-no-longer-need-public-profile-pages-for-googles-ugc-data-program/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "App Decompiler Ayoships Says Not Every App Is As Manipulative As Block Blast",
+      "url": "https://www.adexchanger.com/mobile/app-decompiler-ayoships-says-no-not-every-app-is-as-manipulative-as-block-blast/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-12T17:38:38Z",
-      "summary": "Q&A sites were written into the rules on December 11, with QAPage counts as schema. Creator attribution stays, so where does that leave fully anonymous boards? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-14T16:28:48Z",
+      "summary": "Using AI software tools, engineers and even tech laymen can now decompile app codebases to understand how their favorite mobile games and social apps keep them hooked and monetize their attention. To get a sense of how the decompiling trend is exposing mobile app marketing…"
     },
     {
-      "title": "Spring Financial faces Canadian probe over gift cards for positive reviews",
-      "url": "https://ppc.land/spring-financial-faces-canadian-probe-over-gift-cards-for-positive-reviews/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "Settling For Good-Enough Identity Is Holding Marketers Back",
+      "url": "https://www.adexchanger.com/content-studio/settling-for-good-enough-identity-is-holding-marketers-back/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-12T17:34:01Z",
-      "summary": "Hundreds of complaints allege enrolment in credit-building products without consent and misleading sales calls. No wrongdoing found - what could charges cost? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-14T13:00:40Z",
+      "summary": "With marketing supercharged by AI, every aspect of customer experience has been magnified: the number of touch points, the speed and volume of decision-making and the degree of personalization and scale at which it happens. There are a lot of variables at play. Which is why…"
     },
     {
-      "title": "Amazon's German DVA+ bidding guide drops base bid and bid priority",
-      "url": "https://ppc.land/amazons-german-dva-bidding-guide-drops-base-bid-and-bid-priority/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "AudioStack Powers Audio Ad Creative for Acast’s Advertising Platform",
+      "url": "https://www.exchangewire.com/blog/2026/12/14/audiostack-powers-audio-ad-creative-for-acasts-advertising-platform/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
       "tier": 2,
-      "published": "2026-12-12T16:33:33Z",
-      "summary": "German-language DVA+ buyers lose the maximum average CPM text too, as Amazon now says DVA+ bids per impression to pace budget. Do the old bid controls remain? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-14T11:23:43Z",
+      "summary": "AudioStack, the agentic audio production platform for media and advertising, announced that its agentic creative tool, integrated into Acast’s ad platform, the global authority on podcasting, has removed audio creative as a barrier for advertisers. Advertisers on the platform…"
     },
     {
-      "title": "Google pilots Search ads for people who are just looking, Nick Fox says",
-      "url": "https://ppc.land/google-pilots-search-ads-for-people-who-are-just-looking-nick-fox-says/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "2027 Predictions: Is this the Year of Unified Measurement?",
+      "url": "https://www.exchangewire.com/blog/2026/12/14/2027-predictions-is-this-the-year-of-unified-measurement/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
       "tier": 2,
-      "published": "2026-12-12T10:21:56Z",
-      "summary": "Fox's December 7 remarks name no format, market or advertiser, and Google has not written a word on the test. What can Search advertisers buy at that stage? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-14T09:15:00Z",
+      "summary": "Our latest 2027 predictions series sees a panel of experts look at unified measurement, and what it might change for the ad tech industry? The post 2027 Predictions: Is this the Year of Unified Measurement? appeared first on ExchangeWire.com ."
     },
     {
-      "title": "Amazon's fee report guides now spell out Ads Agent and audience fees",
-      "url": "https://ppc.land/amazons-fee-report-guides-now-spell-out-ads-agent-and-audience-fees/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "Digest: Immediate Trains Staff to Become Social Video Creators; Future Sells B2B Division to Stagwell for $74m",
+      "url": "https://www.exchangewire.com/blog/2026/12/14/digest-immediate-trains-staff-to-become-social-video-creators-future-sells-b2b-division-to-stagwell-for-74m/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
       "tier": 2,
-      "published": "2026-12-12T10:14:16Z",
-      "summary": "Publishers who withhold consent appear as one \"Undisclosed\" row a day, and every ad account carries one billing profile. What else moved across 21 help pages? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "In today’s ExchangeWire News Digest, we discuss Immediate training staff to become creators and hiring external talent for social-first video, and Future selling its B2B division to Stagwell for USD$74m (£55.9m) as declining search traffic hits results. The post Digest…"
     },
     {
-      "title": "Google's Demand Gen year in review: ten tools, no figures",
-      "url": "https://ppc.land/googles-demand-gen-year-in-review-ten-tools-no-figures/",
+      "title": "Brazil passes 5% levy on big tech ads as Woolworths hack halts retail media",
+      "url": "https://ppc.land/brazil-passes-5-levy-on-big-tech-ads-as-woolworths-hack-halts-retail-media/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-12T09:55:11Z",
-      "summary": "Shoppable CTV, channel priorities and Campaign Type Attribution top the December 10 list for Demand Gen buyers. Most were public months ago. What is missing? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-14T05:58:52Z",
+      "summary": "Brazil passed a 5% levy on big tech's ad revenue, a hack froze Woolworths' retail media, eight states began a privacy sweep and Amazon rewrote its ad rules. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Wall Street English fined €25,000 over emails its suppliers sent",
-      "url": "https://ppc.land/wall-street-english-fined-eur25-000-over-emails-its-suppliers-sent/",
+      "title": "The Ad Measurement Experiments Your CFO Will Love",
+      "url": "https://www.adexchanger.com/data-driven-thinking/the-ad-measurement-experiments-your-cfo-will-love/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-14T05:35:00Z",
+      "summary": "Marketing has a finance problem. But the problem isn’t about communication between departments; it’s about the evidence used to demonstrate marketing’s financial impact. The 2026 CMO Survey rated today’s CMO-CFO partnerships as only 4.5 out of 7 when it comes to jointly building…"
+    },
+    {
+      "title": "AI Agent Startups Face The Muse-ic; Can AI Finally Make Meta’s Message-Based Marketing Dreams Reality?",
+      "url": "https://www.adexchanger.com/daily-news-roundup/monday-14122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-14T05:03:45Z",
+      "summary": "Agentic startups already have lots of competition; Meta is all in on Muse; and Google’s PMax gets an update. The post AI Agent Startups Face The Muse-ic; Can AI Finally Make Meta’s Message-Based Marketing Dreams Reality? appeared first on AdExchanger ."
+    },
+    {
+      "title": "Madison & Wall cuts a partnership with Comvergence, puts media data on steroids",
+      "url": "https://digiday.com/media/madison-wall-cuts-a-partnership-with-comvergence-puts-media-data-on-steroids/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-14T05:01:00Z",
+      "summary": "If you read Digiday or any ad/media trade with any regularity, you’re familiar with media industry analyst Brian Wieser and Madison & Wall, the media advisory and consultancy firm he launched in 2023 following analyst stints at WPP Media and IPG’s Magna before it. Digiday has…"
+    },
+    {
+      "title": "Media Buying Briefing: Q4 ad activity is ending on a soft note, which doesn’t bode well for 2027",
+      "url": "https://digiday.com/media-buying/media-buying-briefing-q4-ad-activity-is-ending-on-a-soft-note-which-doesnt-bode-well-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-14T05:01:00Z",
+      "summary": "It’s safe to say the fourth-quarter general ad marketplace is ending on a bit of a whimper if you’re in the television business but quite a bang if you’re in social media or retail media. The tricky thing is, whichever business you’re in, there’s more than a little concern about…"
+    },
+    {
+      "title": "The price of saying no: Poland fines Netia PLN 16.1m over consent discounts",
+      "url": "https://ppc.land/the-price-of-saying-no-poland-fines-netia-pln-16-1m-over-consent-discounts/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-11T21:18:51Z",
-      "summary": "Three firms in the same email chain were fined €95,000 more, and Italy's regulator ruled an IP log is no proof of consent. So who has to check a bought-in list? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-13T20:43:46Z",
+      "summary": "Declining marketing consents and e-invoices added PLN 10 a month to Netia bills. Five rival operators, Orange and T-Mobile included, are still awaiting rulings. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Woolworths hack halts brands' digital ads before Christmas",
+      "url": "https://ppc.land/woolworths-hack-halts-brands-digital-ads-before-christmas/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T20:37:39Z",
+      "summary": "Cartology's onsite, offsite and Everyday Rewards ads are paused and its Ads Manager is offline. What happens to retail media when its loyalty data is breached? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "IAB Tech Lab proposes 47 new labels for the content ads run beside",
+      "url": "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T20:28:29Z",
+      "summary": "Crime, Law and Disasters get their first subcategories, and GumGum's rules tell AI models what not to tag. Comments close January 8, before a final version. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Analytics firm faces German top court ruling over cookies set without consent",
+      "url": "https://ppc.land/analytics-firm-faces-german-top-court-ruling-over-cookies-set-without-consent/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T20:26:52Z",
+      "summary": "Judges in Karlsruhe decide December 17 whether a €100 award and an injunction stand. For ad tech vendors: can a contract hand cookie consent to website owners? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Amazon's ad documents contradict themselves in 25 places",
+      "url": "https://ppc.land/amazons-ad-documents-contradict-themselves-in-25-places/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T19:33:39Z",
+      "summary": "One Amazon page names two successors to its DSP. Agencies and tool makers face 24 more splits, from beta labels to video defaults. Which wording is the rule? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Amazon gives all API developers control of DSP cross-campaign ad caps",
+      "url": "https://ppc.land/amazon-gives-all-api-developers-control-of-dsp-cross-campaign-ad-caps/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T19:22:09Z",
+      "summary": "Seven endpoints let agencies cap ads by the minute, hour or day and link up to 100 campaigns per call. An older DSP-only version runs on, with no end date set. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Amazon drops placeholder budgets for private deals in DSP bulk uploads",
+      "url": "https://ppc.land/amazon-drops-placeholder-budgets-for-private-deals-in-dsp-bulk-uploads/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T19:18:59Z",
+      "summary": "PMP deal lines can now be uploaded with no budget if both automation settings are on; guaranteed deals still need one. Does the console or API follow suit? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Indonesia's data rules start January 16. Their enforcer does not exist yet",
+      "url": "https://ppc.land/indonesias-data-rules-start-january-16-their-enforcer-does-not-exist-yet/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T19:05:16Z",
+      "summary": "Vendor contracts need 11 terms, sub-processors need written consent and public cameras may not identify anyone. Who hears complaints and disputes in January? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Australia forces consent for children's data in marketing from December 2027",
+      "url": "https://ppc.land/australia-forces-consent-for-childrens-data-in-marketing-from-december-2027/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T18:41:27Z",
+      "summary": "Under-15s need a parent's consent and erasure requests face a 30-day clock at about 1,600 firms. Left open: which services count as likely to reach children? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Clearview AI loses Alberta appeal: a photo online is not consent to scrape",
+      "url": "https://ppc.land/clearview-ai-loses-alberta-appeal-a-photo-online-is-not-consent-to-scrape/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-13T17:46:22Z",
+      "summary": "Three judges upheld a 2021 order to stop collecting and delete Albertans' face images. What does it mean for firms that scrape personal data labelled public? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
@@ -307,69 +424,6 @@
       "summary": "Adelaide, the leader in attention-based media quality measurement, and MediaScience, a global pioneer in media and advertising innovation research, today (10th December, 2026) announced a partnership that connects MediaScience’s experimental research with the models behind AU…"
     },
     {
-      "title": "Happydemics Announces Brand Lift Partnership with WPP Media Across APAC Region",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/happydemics-announces-brand-lift-partnership-with-wpp-media-across-apac-region/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T12:28:41Z",
-      "summary": "Happydemics, the global real time brand lift and ad measurement company, has formally announced its partnership with WPP Media across Asia Pacific, scaling brand lift measurement for WPP Media clients throughout the region. Using Happydemics’ platform, WPP Media gives clients…"
-    },
-    {
-      "title": "AdPlayer.Pro, proveedor de tecnología de publicidad en vídeo SaaS, resume los resultados de 2026",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/adplayer-pro-proveedor-de-tecnologia-de-publicidad-en-video-saas-resume-los-resultados-de-2026/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T12:00:00Z",
-      "summary": "AdPlayer.Pro, proveedor global de soluciones tecnológicas SaaS de publicidad en vídeo digital, ha publicado los resultados de 2026, que resumen un año de lanzamientos de productos, mejoras de la plataforma y expansión en nuevos mercados. Además, 2026 coincidió con el [...] The…"
-    },
-    {
-      "title": "2027 Will Be Full Of Curveballs",
-      "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-10T10:00:28Z",
-      "summary": "Ad revenue could grow 8.5% next year. Or brands will spend time fending off cyberattacks, El Niño, digital blackouts and supply chain breakdowns. Welcome to the age of “radical uncertainty.” Plus: Stagwell buyers B2B publications as it plots a future where agencies not only buy…"
-    },
-    {
-      "title": "SureSignal Signs The GoodNet as Sustainability Signal Partner",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/suresignal-signs-the-goodnet-as-sustainability-signal-partner/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T10:00:00Z",
-      "summary": "SureSignal, the Super Signal Aggregator (SSA) incubated by FirstPartyCapital, today (10th December, 2026) announced The GoodNet as its sustainability signal partner. The GoodNet gives buyers an outcomes-focused sustainability signal they can activate and measure alongside the…"
-    },
-    {
-      "title": "The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets",
-      "url": "https://www.adexchanger.com/daily-news-roundup/thursday-10122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-10T05:03:04Z",
-      "summary": "Anthropic has a blog post touting Claude Code’s proficiency as a growth marketer. And: OpenAI wants brands to buy ChatGPT ads for the holidays. The post The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets appeared first on AdExchanger ."
-    },
-    {
-      "title": "Watch every session from the Digiday Programmatic Marketing Summit, December 2026",
-      "url": "https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-10T05:01:00Z",
-      "summary": "AI agents are taking over more of the work of buying ads, just as programmatic ad buyers are seizing control of the programmatic supply chain. That makes programmatic’s fundamentals more important. Brand and agency teams need strong foundational knowledge to oversee the agents…"
-    },
-    {
-      "title": "Creators are undervalued by $50 billion, but closing the gap with TV will take time",
-      "url": "https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-10T05:01:00Z",
-      "summary": "Last week, Comscore estimated that advertisers undervalued creator marketing by $50 billion in 2026, with creator CPMs averaging $7.50 to linear TV’s $30. It’s a big gap, and Comscore’s numbers for creators’ audience retention (77 percent on organic content versus 58 percent on…"
-    },
-    {
       "title": "Prebid 11.56.0 Release",
       "url": "https://github.com/prebid/Prebid.js/releases/tag/11.56.0",
       "source": "Prebid.js Releases",
@@ -377,51 +431,6 @@
       "tier": 1,
       "published": "2026-12-09T20:06:12Z",
       "summary": "In This Release 🏛 Core PRs Core: support reply callbacks on authenticated creative channels ( #16212 ) Core: Improve makeBidRequests performance ( #16408 ) 🚀 New Features Truvid Bid Adapter: initial release ( #16109 ) Melvad Bid Adapter: initial release ( #15967 ) LINA Bid…"
-    },
-    {
-      "title": "What agencies should look for when buying AVOD streaming",
-      "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-09T18:24:55Z",
-      "summary": "Cierra Prince, vp of ads measurement, Tubi Sometime during every agency’s next quarterly business review, a client will ask what the streaming budget actually delivered. Not the reach, not the impressions, but what it actually did for the business. The DSP report will say one…"
-    },
-    {
-      "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
-      "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-09T15:45:18Z",
-      "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who, last month, won a state senate race. Priestley is among a growing cohort of…"
-    },
-    {
-      "title": "Is Your Measurement Model Undervaluing Commerce Media?",
-      "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-09T13:00:40Z",
-      "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront in September – and it starts with standardization. As explored in a previous…"
-    },
-    {
-      "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
-      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-09T05:01:00Z",
-      "summary": "This week’s Future of TV Briefing looks at why platforms like Google and Meta have dogged performance marketers’ evaluations of CTV. Disconnected TV YouTube’s third-party ad sales plans, Amazon’s Kai Cenat deal, Skydance’s chief cost-cutter and more Disconnected TV Here’s a…"
-    },
-    {
-      "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
-      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-09T05:01:00Z",
-      "summary": "Butler/Till’s agentic advertising tests have turned into something of a weather vane for the rest of the industry. Next year’s forecast points to a lot more of them. Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December.…"
     },
     {
       "title": "IAB Announces 2027 Events Calendar: Annual Leadership Meeting Makes Its San Antonio Debut With WIRED’s Katie Drummond and Creator Jordan Howlett",
