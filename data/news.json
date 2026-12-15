@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:45:05.608688Z",
+  "generated_at": "2026-12-15T21:54:13.693836Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -36,7 +36,7 @@
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 5,
+      "items": 8,
       "error": ""
     },
     {
@@ -50,14 +50,14 @@
       "id": "adweek",
       "name": "Adweek",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 11,
+      "items": 12,
       "error": ""
     },
     {
@@ -90,6 +90,186 @@
     }
   ],
   "items": [
+    {
+      "title": "Index Exchange's top publishers lose 10% of search traffic as CPMs rise",
+      "url": "https://ppc.land/index-exchanges-top-publishers-lose-10-of-search-traffic-as-cpms-rise/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-15T21:46:47Z",
+      "summary": "UK organic search traffic fell 13% across 18 top publisher domains, by Index's count. Its 2027 case leans on a 53% price gap. What sits behind that number? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Kochava's MCP in TikTok's Agentic Hub has 19 tools that let AI change data",
+      "url": "https://ppc.land/kochavas-mcp-in-tiktoks-agentic-hub-has-19-tools-that-let-ai-change-data/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-15T21:45:00Z",
+      "summary": "App advertisers can open a free account inside an AI chat, keeping 30 days of data. Agents can edit postbacks and attribution windows. Who approves the changes? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "AudioStack Launches “12 Days of Audio” to Show How Audio Pays Off for Publishers, Agencies & Platforms",
+      "url": "https://www.exchangewire.com/blog/2026/12/15/audiostack-launches-12-days-of-audio-to-show-how-audio-pays-off-for-publishers-agencies-platforms/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-15T16:27:46Z",
+      "summary": "AudioStack recently announced 12 Days of Audio, a series that shares one audio use case every working day from Thursday 10th December to Friday 25th December. It gives publishers, agencies, and ad platforms a clear, jargon-free look at what audio [...] The post AudioStack…"
+    },
+    {
+      "title": "I’m A Celebrity is 2026’s Most Read-About Reality TV Show with 11.7m Page Views",
+      "url": "https://www.exchangewire.com/blog/2026/12/15/im-a-celebrity-is-2026s-most-read-about-reality-tv-show-with-11-7m-page-views/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-15T16:18:19Z",
+      "summary": "The 26th series of I’m A Celebrity… Get Me Out Of Here!, which culminated with former England footballer Wayne Rooney being crowned king of the jungle, reached 11.7 million page views across Taboola’s network of UK publishers. The interest means I’m [...] The post I’m A…"
+    },
+    {
+      "title": "Dollar General Brings Ads to Screens Near Its Stores",
+      "url": "https://www.adweek.com/commerce/dollar-general-brings-ads-to-screens-near-its-stores/",
+      "source": "Adweek",
+      "source_id": "adweek",
+      "tier": 2,
+      "published": "2026-12-15T15:09:36Z",
+      "summary": "Dollar General Media Network has partnered with adtech company Big Happy to bring digital out-of-home campaigns with custom-made 3D graphics to screens near Dollar General’s 21,000-plus stores."
+    },
+    {
+      "title": "As CTV Investment Grows, The Stakes Are Getting Higher For Local Advertisers",
+      "url": "https://www.adexchanger.com/content-studio/as-ctv-investment-grows-the-stakes-are-getting-higher-for-local-advertisers/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-15T13:00:07Z",
+      "summary": "Streaming TV is heading into 2027 with more advertising dollars on the table and higher expectations for what those dollars need to deliver. Our new 2027 Streaming TV Advertiser Outlook, conducted by Advertiser Perceptions, finds that nearly three-quarters (73%) of advertisers…"
+    },
+    {
+      "title": "Last Names Are A Bad Way To Find Hispanic TV Viewers",
+      "url": "https://www.adexchanger.com/streamlined/last-names-are-a-bad-way-to-find-hispanic-tv-viewers/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-15T10:00:02Z",
+      "summary": "Going into 2027, more connected TV publishers, including TelevisaUnivision, are saying hello (or hola) to agentic advertising. The post Last Names Are A Bad Way To Find Hispanic TV Viewers appeared first on AdExchanger ."
+    },
+    {
+      "title": "CTV Out-of-Home Has an Image Problem",
+      "url": "https://www.exchangewire.com/blog/2026/12/15/ctv-out-of-home-has-an-image-problem/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-15T09:30:00Z",
+      "summary": "Brian Cullinane, Chief Commercial Officer, VideoElephant, look at the links between CTV and OOH… The post CTV Out-of-Home Has an Image Problem appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "Digest: WARC Raises 2026 Global Ad Spend Forecast to $1.35tn; BBC Shows Top UK TV Viewing Charts for 2026",
+      "url": "https://www.exchangewire.com/blog/2026/12/15/digest-warc-raises-2026-global-ad-spend-forecast-to-1-35tn-bbc-shows-top-uk-tv-viewing-charts-for-2026/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-15T09:15:14Z",
+      "summary": "In today’s ExchangeWire News Digest, we discuss WARC forecasting global ad spend to reach USD$1.35tn in 2026 before slowing to 7.9% growth in 2027, BBC programmes dominating the UK’s most-watched series of 2026 according to Barb data, and media owners [...] The post Digest: WARC…"
+    },
+    {
+      "title": "Meta opts to pay Australia's news levy as half of ChatGPT's advertisers leave",
+      "url": "https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-15T09:03:27Z",
+      "summary": "Meta chose Australia's 2.75% news levy over publisher deals, half of ChatGPT's advertisers left within a month and Google tightened shopping and health rules. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Picnic Joins Index Cloud, Bringing Impression-Level Decisioning to Programmatic Supply",
+      "url": "https://www.exchangewire.com/blog/2026/12/15/picnic-joins-index-cloud-bringing-impression-level-decisioning-to-programmatic-supply/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-15T09:00:00Z",
+      "summary": "Picnic, the leading inventory quality platform, has become an official Index Cloud partner, deploying decisioning technology inside Index Exchange's SSP infrastructure to shape supply at the impression level, in real time, giving buyers greater control over where their budgets…"
+    },
+    {
+      "title": "When Ads Enter The Chat",
+      "url": "https://www.adexchanger.com/adexchanger-talks/when-ads-enter-the-chat/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-15T06:00:59Z",
+      "summary": "Sam Cox was fixing a car when he realized the purchase funnel was dead. He’d gone to a chatbot to figure out what was wrong with the car. He wasn’t there to shop, just to troubleshoot his problem. After some back and forth, it became clear he couldn’t fix it, so he asked what…"
+    },
+    {
+      "title": "Shrinkflation Frustration Hits Google Search; An Ill-Timed Drop In The Bucket",
+      "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-15122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-15T05:03:08Z",
+      "summary": "Advertisers are getting fed up with Google; one bucket's journey to social media fame; and streaming subscriptions now earn more than pay TV. The post Shrinkflation Frustration Hits Google Search; An Ill-Timed Drop In The Bucket appeared first on AdExchanger ."
+    },
+    {
+      "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
+      "url": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-15T05:01:00Z",
+      "summary": "Despite years of efforts to streamline the programmatic advertising supply chain, nearly a third of the bid requests that ad exchanges send to demand-side platforms still fall short of the industry’s preferred standards. That’s the top-line observation in the December edition of…"
+    },
+    {
+      "title": "People Inc. is turning its publisher authority into an AI visibility business",
+      "url": "https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-15T05:01:00Z",
+      "summary": "People Inc. has been quietly scaling a business that sells brands its expertise in improving visibility across AI answer engines, using publisher-created editorial content to shape what those systems cite. The offering, called Imprint, has been in development since spring.…"
+    },
+    {
+      "title": "Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer’s market",
+      "url": "https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-15T05:01:00Z",
+      "summary": "Related Insights The Programmatic Marketer ‘We are looking more now’: The Trade Desk is eyeing the M&A aisle Read More Magnite’s agreement to acquire Yospace for an undisclosed sum offers a preview of the mergers-and-acquisitions activity ad tech executives anticipate in 2027…"
+    },
+    {
+      "title": "Nielsen starts counting how many people see ads on Bing, MSN and Outlook",
+      "url": "https://ppc.land/nielsen-starts-counting-how-many-people-see-ads-on-bing-msn-and-outlook/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-15T04:01:23Z",
+      "summary": "Edge and Microsoft Casual Games are covered too, with one deduplicated reach count across CTV, mobile and desktop. Missing: markets, prices and the role of DV. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Hidden Valley Ranch paid 27% less per streaming ad using Walmart data",
+      "url": "https://ppc.land/hidden-valley-ranch-paid-27-less-per-streaming-ad-using-walmart-data/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-15T03:53:46Z",
+      "summary": "Yahoo DSP buyers reach Walmart shoppers on VIZIO TVs via Magnite's ClearLine, which Magnite says cuts extra audience fees. Which DSPs and publishers are next? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "ChatGPT's advertisers keep arriving. Half of them don't stay",
+      "url": "https://ppc.land/chatgpts-advertisers-keep-arriving-half-of-them-dont-stay/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-15T03:40:28Z",
+      "summary": "Similarweb counts 181,040 advertiser names since March, but US weekly advertisers have sat near 12,500 since mid-September. What happens when newcomers slow? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "The case for independent buying as more ad platforms control media and measurement",
+      "url": "https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-14T18:22:41Z",
+      "summary": "Luca Filardo, Chief Revenue Officer, Adlook A platform cannot referee a game it is also playing in. The September 2026 ruling in Google’s ad tech antitrust case brought that into focus, with measures ordered to curb preferential treatment within Google’s advertising technology…"
+    },
     {
       "title": "App Decompiler Ayoships Says Not Every App Is As Manipulative As Block Blast",
       "url": "https://www.adexchanger.com/mobile/app-decompiler-ayoships-says-no-not-every-app-is-as-manipulative-as-block-blast/",
@@ -226,51 +406,6 @@
       "summary": "One Amazon page names two successors to its DSP. Agencies and tool makers face 24 more splits, from beta labels to video defaults. Which wording is the rule? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Amazon gives all API developers control of DSP cross-campaign ad caps",
-      "url": "https://ppc.land/amazon-gives-all-api-developers-control-of-dsp-cross-campaign-ad-caps/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-13T19:22:09Z",
-      "summary": "Seven endpoints let agencies cap ads by the minute, hour or day and link up to 100 campaigns per call. An older DSP-only version runs on, with no end date set. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon drops placeholder budgets for private deals in DSP bulk uploads",
-      "url": "https://ppc.land/amazon-drops-placeholder-budgets-for-private-deals-in-dsp-bulk-uploads/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-13T19:18:59Z",
-      "summary": "PMP deal lines can now be uploaded with no budget if both automation settings are on; guaranteed deals still need one. Does the console or API follow suit? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Indonesia's data rules start January 16. Their enforcer does not exist yet",
-      "url": "https://ppc.land/indonesias-data-rules-start-january-16-their-enforcer-does-not-exist-yet/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-13T19:05:16Z",
-      "summary": "Vendor contracts need 11 terms, sub-processors need written consent and public cameras may not identify anyone. Who hears complaints and disputes in January? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Australia forces consent for children's data in marketing from December 2027",
-      "url": "https://ppc.land/australia-forces-consent-for-childrens-data-in-marketing-from-december-2027/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-13T18:41:27Z",
-      "summary": "Under-15s need a parent's consent and erasure requests face a 30-day clock at about 1,600 firms. Left open: which services count as likely to reach children? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Clearview AI loses Alberta appeal: a photo online is not consent to scrape",
-      "url": "https://ppc.land/clearview-ai-loses-alberta-appeal-a-photo-online-is-not-consent-to-scrape/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-13T17:46:22Z",
-      "summary": "Three judges upheld a 2021 order to stop collecting and delete Albertans' face images. What does it mean for firms that scrape personal data labelled public? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
       "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
       "source": "AdExchanger",
@@ -298,33 +433,6 @@
       "summary": "This week’s stories reveal an industry being reshaped by AI, regulation and shifting media partnerships. In this week’s MadTech Daily, we discuss WPP Media raising its 2026 global ad growth forecast to 11%, Magnite acquiring Yospace to improve programmatic live [...] The post…"
     },
     {
-      "title": "SuiteDSP Expands Access to Premium Programmatic Inventory Across Global Markets",
-      "url": "https://www.exchangewire.com/blog/2026/12/11/suitedsp-expands-access-to-premium-programmatic-inventory-across-global-markets/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-11T10:07:49Z",
-      "summary": "SuiteDSP, a global omnichannel demand-side platform, is strengthening its focus on transparent programmatic media buying through an established supply network of more than 100 supply-side platforms (SSPs), providing advertisers and agencies with access to diverse advertising…"
-    },
-    {
-      "title": "Tappx Integrates with Google Ad Manager Open Bidding to Facilitate Publisher Monetisation",
-      "url": "https://www.exchangewire.com/blog/2026/12/11/tappx-integrates-with-google-ad-manager-open-bidding-to-facilitate-publisher-monetisation/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-11T09:05:47Z",
-      "summary": "Tappx, a leading ad tech company offering multi-platform digital advertising solutions, has announced its inclusion in Google Ad Manager Open Bidding. This integration means publishers who work with Google Ad Manager 360 (GAM 360) can add Tappx as a demand [...] The post Tappx…"
-    },
-    {
-      "title": "Creative Industries in 2027: Optimisers, Pirates and Protestors…",
-      "url": "https://www.exchangewire.com/blog/2026/12/11/creative-industries-in-2027-optimisers-pirates-and-protestors/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-11T08:00:00Z",
-      "summary": "Zoe McGee, strategy director at Butterfly Cannon, gives us her predictions for the creative sector in 2027, proposing three distinct paths for agencies in an AI world... The post Creative Industries in 2027: Optimisers, Pirates and Protestors… appeared first on ExchangeWire.com ."
-    },
-    {
       "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
       "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
       "source": "AdExchanger",
@@ -332,24 +440,6 @@
       "tier": 2,
       "published": "2026-12-11T05:35:45Z",
       "summary": "If you have a social feed, you’ve probably been noticing more AI-generated posts and video ads. Maybe you’ve even seen AI-generated streaming TV spots or placements on digital out-of-home (DOOH) screens. The reason why is that advertisers now have a multitude of cheap and easy…"
-    },
-    {
-      "title": "Comic: Agentic Shopping",
-      "url": "https://www.adexchanger.com/comic-strip/comic-agentic-shopping/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-11T05:15:15Z",
-      "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … The post Comic: Agentic Shopping appeared first on AdExchanger ."
-    },
-    {
-      "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
-      "url": "https://www.adexchanger.com/daily-news-roundup/friday-11122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-11T05:03:39Z",
-      "summary": "Why creator marketing is undervalued; CPG brands lean into agentic commerce; and Google is bringing UCP-powered checkout to YouTube ads. The post Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings appeared first on AdExchanger ."
     },
     {
       "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
@@ -377,51 +467,6 @@
       "tier": 1,
       "published": "2026-12-11T03:46:33Z",
       "summary": "In This Release 🏛 Core PRs Multiple bid adapters: read the keywords and description meta tags from getPageDocument ( #16465 ) fpdUtils/pageInfo, pageInfosUtils: read the title and meta tags through the gated helpers ( #16464 ) gmossp, gumgum, my6sense, relaido, medianet: take…"
-    },
-    {
-      "title": "AI is not a strategy, but making good choices can be",
-      "url": "https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-10T17:12:31Z",
-      "summary": "Sarah Gavin, Chief Marketing Officer, The Trade Desk Everyone is calling 2027 the year of AI in advertising. Every vendor pitch opens with it. Every conference keynote builds to it. Every board meeting now includes some version of the question: “What’s our AI strategy?” As a…"
-    },
-    {
-      "title": "AI Shapes UK Shoppers’ Choices Before Brands See the Sale",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/ai-shapes-uk-shoppers-choices-before-brands-see-the-sale/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T15:16:03Z",
-      "summary": "Half of AI-active UK consumers (50%) began their last product search with an AI-generated response, according to research from impact.com. But the route from recommendation to sale is rarely straightforward: 60% of respondents completed their last AI-recommended purchase after…"
-    },
-    {
-      "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
-      "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-10T14:00:16Z",
-      "summary": "Coding agents are autonomously selecting software tools. Vendors need to understand why agents are – or aren’t – selecting their products. The post Profound Wants Software Companies To Market To Coding Agents, Not Just Humans appeared first on AdExchanger ."
-    },
-    {
-      "title": "Why The Old Rules Of Media Optimization No Longer Work",
-      "url": "https://www.adexchanger.com/content-studio/why-the-old-rules-of-media-optimization-no-longer-work/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-10T13:00:49Z",
-      "summary": "Performance marketers have traditionally relied on a familiar approach for allocating media spend: Calculate your returns on each channel, then move money from the low-return channels to those with the highest returns. But what happens if the channels with the strongest metrics…"
-    },
-    {
-      "title": "Adelaide & MediaScience Partner to Train AU on Lab-Grade Advertising Experiments",
-      "url": "https://www.exchangewire.com/blog/2026/12/10/adelaide-mediascience-partner-to-train-au-on-lab-grade-advertising-experiments/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-10T13:00:00Z",
-      "summary": "Adelaide, the leader in attention-based media quality measurement, and MediaScience, a global pioneer in media and advertising innovation research, today (10th December, 2026) announced a partnership that connects MediaScience’s experimental research with the models behind AU…"
     },
     {
       "title": "Prebid 11.56.0 Release",
