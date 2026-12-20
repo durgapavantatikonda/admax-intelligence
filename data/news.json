@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:12:20.056069Z",
+  "generated_at": "2026-12-20T08:28:45.772685Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -15,7 +15,7 @@
       "id": "iab_tech_lab",
       "name": "IAB Tech Lab",
       "status": "ok",
-      "items": 7,
+      "items": 6,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 18,
+      "items": 10,
       "error": ""
     },
     {
@@ -90,6 +90,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Amazon ads with AI-made people need a California label from January 1",
+      "url": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-19T10:34:50Z",
+      "summary": "Advertisers uploading their own creative must now flag any AI-made person or voice; third-party ads need their own notice. What exactly will Amazon's label say? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "AT&T pays 43 states $59m over breaches that hit nearly every wireless user",
+      "url": "https://ppc.land/at-t-pays-43-states-59m-over-breaches-that-hit-nearly-every-wireless-user/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-19T10:31:40Z",
+      "summary": "New York gets $2.47m as a consent judgment binds AT&T to phishing-resistant MFA and vendor checks into 2034. What changes, and what did the states leave out? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Speechify blocks clones of 1,622 officials' voices after senator's inquiry",
+      "url": "https://ppc.land/speechify-blocks-clones-of-1-622-officials-voices-after-senators-inquiry/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-19T09:49:50Z",
+      "summary": "Cloning now needs a paid API plan and a spoken code that expires in five minutes, yet the consent check cannot tell a real speaker from a machine-made one. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Amazon's Alexa ad guide draws the Echo Show video line at 15 seconds",
+      "url": "https://ppc.land/amazons-alexa-ad-guide-draws-the-echo-show-video-line-at-15-seconds/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-19T09:27:31Z",
+      "summary": "No contextual targeting, limited IAS and DoubleVerify filters, private deals in 10 markets: what US and UK Echo Show advertisers get. What does the guide skip? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
     {
       "title": "Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature",
       "url": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/",
@@ -190,15 +226,6 @@
       "summary": "Frontloaded line items are now judged against a frontloaded schedule, not a flat line, and codeless ad units become Auto ads. Which campaigns now look behind? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "DoorDash faces lawmakers' January 5 deadline on Instacart ad fees",
-      "url": "https://ppc.land/doordash-faces-lawmakers-january-5-deadline-on-instacart-ad-fees/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T22:33:55Z",
-      "summary": "Instacart holds 58% of third-party grocery delivery, three Democrats tell DoorDash in 7 questions. Will it rule out prices and wages set from personal data? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "Prebid 11.60.0 Release",
       "url": "https://github.com/prebid/Prebid.js/releases/tag/11.60.0",
       "source": "Prebid.js Releases",
@@ -208,33 +235,6 @@
       "summary": "In This Release 🏛 Core PRs Libraries: percentInView measures elements under display: none as 0 ( #16563 ) User ID module: opt-in storage.serverSet to keep a server-set cookie when the ID is unchanged ( #16367 ) 🚀 New Features Azberry Bid Adapter: initial release ( #16410 ) Tunnl…"
     },
     {
-      "title": "EU-South Korea digital trade deal wins Parliament's consent, 473 to 85",
-      "url": "https://ppc.land/eu-south-korea-digital-trade-deal-wins-parliaments-consent-473-to-85/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T21:06:51Z",
-      "summary": "Software and cloud firms trading between Europe and Korea edge closer to a permanent ban on duties on electronic transmissions. Will it apply by spring 2027? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Only 28% of restaurants surveyed by the ACCC profit from delivery apps",
-      "url": "https://ppc.land/only-28-of-restaurants-surveyed-by-the-accc-profit-from-delivery-apps/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T21:00:38Z",
-      "summary": "Australian restaurants paid a mean A$346 a week for in-app ads, and 47% say they don't understand how apps rank them. Who pays when a delivery order goes wrong? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Firms holding data on 10,000 Delawareans face the state's privacy law Jan. 1",
-      "url": "https://ppc.land/firms-holding-data-on-10-000-delawareans-face-the-states-privacy-law-jan-1/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T20:52:54Z",
-      "summary": "Delaware's 2023 law set the bar at 35,000 residents and barred targeted ads to 13- to 17-year-olds without consent. From January, third parties come in too. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "AppLovin And Criteo Have A Deal, But Can They Make It Happen?",
       "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
       "source": "AdExchanger",
@@ -242,78 +242,6 @@
       "tier": 2,
       "published": "2026-12-17T20:52:23Z",
       "summary": "AppLovin gave a major end-of-year shake-up to the ecommerce advertising world yesterday when it announced it had a deal to acquire the French-founded ad tech company Criteo. The “contemplated acquisition,” as AppLovin is calling it, would value Criteo at about $1.5 billion. The…"
-    },
-    {
-      "title": "Omny Studio shows going video on Spotify lose Triton's ad platform there",
-      "url": "https://ppc.land/omny-studio-shows-going-video-on-spotify-lose-tritons-ad-platform-there/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T20:50:01Z",
-      "summary": "Spotify's Partner Program monetizes both audio and video for Omny shows that opt in. Their Spotify audience then counts as plays, not IAB-certified downloads. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon's clean room matches five outside IDs by column name, US only",
-      "url": "https://ppc.land/amazons-clean-room-matches-five-outside-ids-by-column-name-us-only/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T19:43:42Z",
-      "summary": "No AWS Entity Resolution workflow needed for RampID, Experian, TransUnion, MAID or Samba TV IDs in AMC. IP joins came too. What still needs transcoding first? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon DSP reports add 7 supply path fields that can't be tied to sales",
-      "url": "https://ppc.land/amazon-dsp-reports-add-7-supply-path-fields-that-cant-be-tied-to-sales/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T19:42:07Z",
-      "summary": "Seller IDs, seller types and publisher owners entered DSP buyers' API reports on November 6, traffic only. Legacy DSP reporting shuts after January 31, 2027. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon Marketing Cloud's memory stretches from 13 months to 5 years",
-      "url": "https://ppc.land/amazon-marketing-clouds-memory-stretches-from-13-months-to-5-years/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T19:34:59Z",
-      "summary": "Ad records back to June 2023 now sit in every advertiser's Marketing Cloud account, unrequested. Prime Video and Brand Store data still expire at 13 months. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon's DSP API now names the companies behind the apps, sites and streams",
-      "url": "https://ppc.land/amazons-dsp-api-now-names-the-companies-behind-the-apps-sites-and-streams/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T19:31:06Z",
-      "summary": "Open beta since October 30, one call returns up to 100 publisher owners per page for Amazon DSP API users. What does it reveal, and what does it leave out? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon gives AI coding tools a map from its old ad APIs to v1",
-      "url": "https://ppc.land/amazon-gives-ai-coding-tools-a-map-from-its-old-ad-apis-to-v1/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T19:27:10Z",
-      "summary": "Sponsored Products v3, Sponsored Brands and Amazon DSP campaign code come first, for developers using Claude Code or Kiro. When do the older endpoints close? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon Marketing Cloud picks up more than 80 new SQL functions",
-      "url": "https://ppc.land/amazon-marketing-cloud-picks-up-more-than-80-new-sql-functions/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T19:01:14Z",
-      "summary": "HyperLogLog counts, AES encryption and RIGHT JOIN reach advertisers' AMC queries, while SELECT * stays blocked. Which limits still shape clean room analysis? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon's ad buyers can now look up who owns the sellers they buy from",
-      "url": "https://ppc.land/amazons-ad-buyers-can-now-look-up-who-owns-the-sellers-they-buy-from/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T18:51:19Z",
-      "summary": "Seller-parent lookups, deletable deal proposals and 1,000-deal results queries reach Amazon DSP API users, but the old one-deal call still has no end date. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "2027 Predictions: Could it be the Year of OOH?",
@@ -611,15 +539,6 @@
       "tier": 1,
       "published": "2026-11-20T14:20:29Z",
       "summary": "In This Release 🏛 Core PRs Core: replaceExpiredBid auction config option ( #16105 ) Core: fix visibility and clipping in DOM viewability measurements ( #16278 ) Core: Improve generateUUID performance ( #16279 ) percentInView: treat detached elements as not in view and not…"
-    },
-    {
-      "title": "Updating the Supply Chain Object. Finally.",
-      "url": "https://iabtechlab.com/updating-the-supply-chain-object-finally/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-11-19T18:34:44Z",
-      "summary": "Supply Chain v1.1 is now live in OpenRTB after reviewing many public comments on the original release. Now the ecosystem starts adopting. The post Updating the Supply Chain Object. Finally. appeared first on IAB Tech Lab ."
     }
   ]
 }
