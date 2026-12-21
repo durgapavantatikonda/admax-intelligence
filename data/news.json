@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:28:45.772685Z",
+  "generated_at": "2026-12-21T09:16:49.739820Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -8,15 +8,15 @@
       "id": "prebid_releases",
       "name": "Prebid.js Releases",
       "status": "ok",
-      "items": 8,
+      "items": 7,
       "error": ""
     },
     {
       "id": "iab_tech_lab",
       "name": "IAB Tech Lab",
-      "status": "ok",
-      "items": 6,
-      "error": ""
+      "status": "error",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "iab",
@@ -36,7 +36,7 @@
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 10,
+      "items": 12,
       "error": ""
     },
     {
@@ -91,6 +91,141 @@
   ],
   "items": [
     {
+      "title": "Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk",
+      "url": "https://www.exchangewire.com/blog/2026/12/21/digest-tiktok-faces-e1-9bn-eu-fine-kokai-replaces-solimar-across-the-trade-desk/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-21T09:00:00Z",
+      "summary": "In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai. The post Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The…"
+    },
+    {
+      "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
+      "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-21T06:00:13Z",
+      "summary": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And…"
+    },
+    {
+      "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
+      "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-21T05:35:12Z",
+      "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But…"
+    },
+    {
+      "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
+      "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-21T05:03:16Z",
+      "summary": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger ."
+    },
+    {
+      "title": "The YouTube view count change is yet another reminder to ditch vanity metrics",
+      "url": "https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-21T05:01:00Z",
+      "summary": "This August, YouTube changed how it counts views , registering one as soon as a video starts to play. The change brought YouTube’s view-counting more in line with creator-centric platforms like TikTok and Instagram, but it drastically changed creators’ metrics. Marketers were…"
+    },
+    {
+      "title": "Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control",
+      "url": "https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-21T05:01:00Z",
+      "summary": "The buy side is retaking the reins of the programmatic marketplace. Not only are agencies’ supply path optimization efforts evolving into in-house curation practices, but the introduction of AI agents creates opportunities for brands and agencies to better manage programmatic ad…"
+    },
+    {
+      "title": "Ad-heavy sites drive 15% fewer sales, Jounce finds in Chrome data",
+      "url": "https://ppc.land/ad-heavy-sites-drive-15-fewer-sales-jounce-finds-in-chrome-data/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T22:36:06Z",
+      "summary": "At the 90th percentile of ad count and above, sales scores fall about 50% across 40,000 domains. Will buyers start pricing clutter into every programmatic bid? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "IAB Tech Lab's VAST 4.4.1 puts interactive ad code inside the video tag",
+      "url": "https://ppc.land/iab-tech-labs-vast-4-4-1-puts-interactive-ad-code-inside-the-video-tag/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T22:22:54Z",
+      "summary": "One optional HTMLResource element lets SIMID creatives ship inside the XML of Linear and NonLinear ads. Responses still read 4.4, so what must players change? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Index Exchange keeps Netric as its Nordic and Baltic seller until 2031",
+      "url": "https://ppc.land/index-exchange-keeps-netric-as-its-nordic-and-baltic-seller-until-2031/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T22:18:52Z",
+      "summary": "Four-year extension takes the 2023 tie-up to eight years, spanning display, streaming and CTV. What the local partner does, and what the release leaves out. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Cookie vendors can answer for missing consent, Germany's top court rules",
+      "url": "https://ppc.land/cookie-vendors-can-answer-for-missing-consent-germanys-top-court-rules/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T22:02:48Z",
+      "summary": "Frankfurt must now establish who controlled the cookies and whether the vendor could get consent itself. Contracts pushing consent onto publishers face a test. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Mozambique bill treats everyone under 18 as a child for data consent",
+      "url": "https://ppc.land/mozambique-bill-treats-everyone-under-18-as-a-child-for-data-consent/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T21:57:50Z",
+      "summary": "Every public and private body would need a privacy officer, and breaches go to the regulator in 72 hours. Parliament passed the bill in detail on December 18. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Google ties DV360 retailer audiences to the retailer's site from January 18",
+      "url": "https://ppc.land/google-ties-dv360-retailer-audiences-to-the-retailers-site-from-january-18/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T21:49:43Z",
+      "summary": "One retailer per line item, fees billed as a share of media cost, and no use in the EEA, UK or Switzerland. What does the new policy change for programmatic buyers? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "ExchangeWire's 2027 calls: OpenAI buys WPP, or OpenAI goes bust",
+      "url": "https://ppc.land/exchangewires-2027-calls-openai-buys-wpp-or-openai-goes-bust/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T21:27:41Z",
+      "summary": "AppLovin's grip on a $70-80bn app ad market and AI agents as shoppers round out four calls, as the team splits on how fast AI will rewire ad tech next year. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Beyond the 30-second spot: Kochava maps the CTV ad units buyers overlook",
+      "url": "https://ppc.land/beyond-the-30-second-spot-kochava-maps-the-ctv-ad-units-buyers-overlook/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T21:24:07Z",
+      "summary": "Home screen carousels, wedge units and screensaver billboards carry billions of impressions a month, Kochava says. Do they sell tickets, groceries or cars? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "IAB Tech Lab's OpenProposal 1.0 gives AI ad agents 43 fields to agree on",
+      "url": "https://ppc.land/iab-tech-labs-openproposal-1-0-gives-ai-ad-agents-43-fields-to-agree-on/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-20T21:18:52Z",
+      "summary": "Out-of-home is the only channel final at launch, while linear TV, print and five other profiles stay open. Version 1.1 is due early in 2027, schemas pending. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
       "title": "Amazon ads with AI-made people need a California label from January 1",
       "url": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/",
       "source": "PPC Land",
@@ -116,15 +251,6 @@
       "tier": 2,
       "published": "2026-12-19T09:49:50Z",
       "summary": "Cloning now needs a paid API plan and a spoken code that expires in five minutes, yet the consent check cannot tell a real speaker from a machine-made one. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Amazon's Alexa ad guide draws the Echo Show video line at 15 seconds",
-      "url": "https://ppc.land/amazons-alexa-ad-guide-draws-the-echo-show-video-line-at-15-seconds/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-19T09:27:31Z",
-      "summary": "No contextual targeting, limited IAS and DoubleVerify filters, private deals in 10 markets: what US and UK Echo Show advertisers get. What does the guide skip? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature",
@@ -170,60 +296,6 @@
       "tier": 2,
       "published": "2026-12-18T05:03:01Z",
       "summary": "How do AI companies keep getting away with copyright infringement? Plus: General Mills unifies its sales and marketing. The post The Hunt For Copyrighted Treasure; Sales And Marketing, Part Of A Balanced Breakfast appeared first on AdExchanger ."
-    },
-    {
-      "title": "Brussels counted cookie banner time twice, Parliament study says",
-      "url": "https://ppc.land/brussels-counted-cookie-banner-time-twice-parliament-study-says/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T23:35:06Z",
-      "summary": "€4.5bn of user time, then €500m more for the same clicks. Ad revenue effects on publishers were left out too. What will MEPs take into talks with governments? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Google Ad Manager gives codeless ad units AdSense's name: Auto ads",
-      "url": "https://ppc.land/google-ad-manager-gives-codeless-ad-units-adsenses-name-auto-ads/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T23:31:19Z",
-      "summary": "Publishers' interstitial, anchor and desktop side rail ads now sit on one Inventory page, geography capped at region. What carried over from the old toggle? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Google Ad Manager scores lookalike ads to help publishers block them",
-      "url": "https://ppc.land/google-ad-manager-scores-lookalike-ads-to-help-publishers-block-them/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T23:27:46Z",
-      "summary": "Publishers uploading an ad image to the Ad Review Center now see a \"Most visually similar\" score order the results. How much better is it? Google has not said. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Google Ad Manager's Audience menu returns to Inventory after a 60-day overlap",
-      "url": "https://ppc.land/google-ad-managers-audience-menu-returns-to-inventory-after-a-60-day-overlap/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T23:26:00Z",
-      "summary": "Publishers building Ad Manager 360 segments will find them under Inventory, then Audience. Google sets no start date, and its help pages disagree on the path. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Google Ad Manager reports now keep rows with a 0% click-through rate",
-      "url": "https://ppc.land/google-ad-manager-reports-now-keep-rows-with-a-0-click-through-rate/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T23:24:24Z",
-      "summary": "Rows with impressions but no clicks now count toward publishers' report totals, per the December 14 notes. Google has not said whether older reports change. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Google Ad Manager drops blackout days from campaign progress scores",
-      "url": "https://ppc.land/google-ad-manager-drops-blackout-days-from-campaign-progress-scores/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-17T23:04:30Z",
-      "summary": "Frontloaded line items are now judged against a frontloaded schedule, not a flat line, and codeless ad units become Auto ads. Which campaigns now look behind? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Prebid 11.60.0 Release",
@@ -278,15 +350,6 @@
       "tier": 2,
       "published": "2026-12-17T13:44:53Z",
       "summary": "Displayce, the global DOOH technology platform, today (17th December, 2026) opens its agentic DOOH suite, APIs, and platform to all ad tech platforms. CTV platforms, social networks, mobile and location players, retail media networks, and buying platforms can now sell [...] The…"
-    },
-    {
-      "title": "Finalized OpenProposal specification v1.0 brings structure to agents buying and selling media",
-      "url": "https://iabtechlab.com/openproposal-v1-brings-structure-to-agents-buying-and-selling-media/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-12-17T13:25:13Z",
-      "summary": "Matthew Jacobs explains how the finalized OpenProposal spec sets the industry up for success in agentic advertising adoption in 2027 The post Finalized OpenProposal specification v1.0 brings structure to agents buying and selling media appeared first on IAB Tech Lab ."
     },
     {
       "title": "What 2026 Taught Us About AI And CTV",
@@ -361,51 +424,6 @@
       "summary": "AppLovin owns a large chunk of the in-app space, but there's a huge market open for the rest of ad tech. Ciaran O'Kane picks up his pencil and sketches out the opportunity... The post The MadTech Sketch: The In-App Opportunity appeared first on ExchangeWire.com ."
     },
     {
-      "title": "Do You Know An fCMO?; Agencies Get Mixed Reviews",
-      "url": "https://www.adexchanger.com/daily-news-roundup/thursday-17122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-17T05:03:54Z",
-      "summary": "The fractional CMO role has become commonplace in recent years. Plus: Business leaders recognize the value of their \"primary agency.\" The post Do You Know An fCMO?; Agencies Get Mixed Reviews appeared first on AdExchanger ."
-    },
-    {
-      "title": "The Hidden Cost of New Revenue: WideOrbit on Agentic Media Workflows",
-      "url": "https://www.adexchanger.com/inside-the-stack/the-hidden-cost-of-new-revenue-wideorbit-on-agentic-media-workflows/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-16T21:30:41Z",
-      "summary": "WideOrbit’s Karl Moore and Brian Thoman on the hidden cost of new revenue and why AI agents in media workflows require system-level guardrails. The post The Hidden Cost of New Revenue: WideOrbit on Agentic Media Workflows appeared first on AdExchanger ."
-    },
-    {
-      "title": "In December We Do Embroidery, and Get Philosophical About Digital Advertising Standards",
-      "url": "https://iabtechlab.com/get-philosophical-about-digital-advertising-standards/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-12-16T19:13:33Z",
-      "summary": "IAB Tech Lab's VP of Product, Jill Wittkopp, looks back on 2026 and how Tech Lab navigated the changing tapestry of digital advertising The post In December We Do Embroidery, and Get Philosophical About Digital Advertising Standards appeared first on IAB Tech Lab ."
-    },
-    {
-      "title": "What Happens When Creator Marketing Goes Programmatic?",
-      "url": "https://www.adexchanger.com/marketers/what-happens-when-creator-marketing-goes-programmatic/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-16T16:01:00Z",
-      "summary": "Launchpoint, a programmatic creator marketing platform, wants to automate content review and the process of matching creators with brands. The post What Happens When Creator Marketing Goes Programmatic? appeared first on AdExchanger ."
-    },
-    {
-      "title": "From Strictly Scandals to Beckham Feuds: Britain’s Favourite Stories in 2026",
-      "url": "https://www.exchangewire.com/blog/2026/12/16/from-strictly-scandals-to-beckham-feuds-britains-favourite-stories-in-2026/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-16T15:12:23Z",
-      "summary": "From the Strictly Come Dancing ballroom to the Beckham family feud, entertainment dominated Britain’s reading habits in 2026, according to new data from Taboola. The research, which analysed readership across Taboola’s network of online publishers in the UK, including some of…"
-    },
-    {
       "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
       "url": "https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday",
@@ -431,15 +449,6 @@
       "tier": 1,
       "published": "2026-12-15T22:53:52Z",
       "summary": "In This Release 🏛 Core PRs Storage Control: recognize dynamic aliases ( #16562 ) Core: validate audio media type from the banner/video-validated ad unit ( #16526 ) Core: restrict the Referer for components denied transmitPageDetail ( #16501 ) Core: make urgent User ID auction…"
-    },
-    {
-      "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
-      "url": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-15T05:01:00Z",
-      "summary": "Despite years of efforts to streamline the programmatic advertising supply chain, nearly a third of the bid requests that ad exchanges send to demand-side platforms still fall short of the industry’s preferred standards. That’s the top-line observation in the December edition of…"
     },
     {
       "title": "Prebid 11.57.0 Release",
@@ -469,15 +478,6 @@
       "summary": "From NewFronts to CreatorFronts, IAB’s 2027 Events Span AI, Video, Creators, Commerce, Legal Compliance and Public Policy. NEW YORK – December 8, 2026 – The Interactive Advertising Bureau (IAB), the leading trade association for the digital advertising industry, today announced…"
     },
     {
-      "title": "Content Taxonomy 3.2 and LLM-Ready Category Descriptions Are Open for Public Comment",
-      "url": "https://iabtechlab.com/content-taxonomy-3-2-and-llm-ready-category-descriptions-are-open-for-public-comment/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-12-07T18:57:46Z",
-      "summary": "IAB Tech Lab has released Content Taxonomy v3.2 with LLM-ready category descriptions donated by GumGum for public comment until Jan 8, 2027 The post Content Taxonomy 3.2 and LLM-Ready Category Descriptions Are Open for Public Comment appeared first on IAB Tech Lab ."
-    },
-    {
       "title": "AI Is Disrupting the Path to Purchase: 39% of Advertisers Report Losing Search Query Data, the Largest Signal Loss, New IAB Research Finds",
       "url": "https://www.iab.com/news/iab-releases-ai-impact-on-attribution-study/",
       "source": "IAB",
@@ -485,15 +485,6 @@
       "tier": 1,
       "published": "2026-12-03T13:15:04Z",
       "summary": "New York, NY – December 3, 2026 – Shoppers are increasingly asking AI agents to compare products before they buy, and advertisers are losing the ability to understand what happens beyond the prompt. New research from IAB, conducted with Advertiser Perceptions, finds that 78% of…"
-    },
-    {
-      "title": "As CTV fraud continues enforcing existing standards should be a buying requirement",
-      "url": "https://iabtechlab.com/as-ctv-fraud-continues-enforcing-existing-standards-should-be-a-buying-requirement/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-12-02T18:24:45Z",
-      "summary": "Tech Lab's Product Leaders explain how adopting and enforcing existing standards will combat CTV Fraud for buyers and sellers The post As CTV fraud continues enforcing existing standards should be a buying requirement appeared first on IAB Tech Lab ."
     },
     {
       "title": "Prebid 11.55.0 Release",
@@ -505,15 +496,6 @@
       "summary": "In This Release 🏛 Core PRs Core: Optimize AuctionIndex performance ( #16393 ) Core: Simplify getConfig method to improve performance ( #16374 ) Core: don't settle a disabled consent handler's promise, and make gvlidRegistry prototype-safe ( #16372 ) Lotame Panorama ID System…"
     },
     {
-      "title": "Streaming Is Growing Up and becoming more than just CTV",
-      "url": "https://iabtechlab.com/streaming-is-growing-up-and-becoming-more-than-just-ctv/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-12-01T19:19:23Z",
-      "summary": "IAB Tech Lab's VP of Product Jill Wittkopp reviews a day of standards working together to create value at I Want my CTV 2026 The post Streaming Is Growing Up and becoming more than just CTV appeared first on IAB Tech Lab ."
-    },
-    {
       "title": "Prebid 11.54.0 Release",
       "url": "https://github.com/prebid/Prebid.js/releases/tag/11.54.0",
       "source": "Prebid.js Releases",
@@ -521,24 +503,6 @@
       "tier": 1,
       "published": "2026-11-30T15:47:50Z",
       "summary": "In This Release 🏛 Core PRs userId: re-evaluate storage access on every refresh instead of latching the first result ( #16326 ) Core: keep pending consent readers connected across resets ( #16330 ) Core: fix FPD keyword enrichment on Chrome 50 (NodeList.forEach) ( #16340 ) Bid…"
-    },
-    {
-      "title": "Agentic Advertising in practice at Tech Lab’s International Summit",
-      "url": "https://iabtechlab.com/agentic-advertising-in-practice-at-our-international-summit/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-11-20T21:54:12Z",
-      "summary": "On November 5 on London, there were fireworks at International Summit in London as we discussed agentic advertising. CTV, and taking ad tech server-side The post Agentic Advertising in practice at Tech Lab’s International Summit appeared first on IAB Tech Lab ."
-    },
-    {
-      "title": "Prebid 11.53.0 Release",
-      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.53.0",
-      "source": "Prebid.js Releases",
-      "source_id": "prebid_releases",
-      "tier": 1,
-      "published": "2026-11-20T14:20:29Z",
-      "summary": "In This Release 🏛 Core PRs Core: replaceExpiredBid auction config option ( #16105 ) Core: fix visibility and clipping in DOM viewability measurements ( #16278 ) Core: Improve generateUUID performance ( #16279 ) percentInView: treat detached elements as not in view and not…"
     }
   ]
 }
