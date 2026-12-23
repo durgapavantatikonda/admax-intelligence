@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:16:08.587694Z",
+  "generated_at": "2026-12-23T08:55:38.318625Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -8,7 +8,7 @@
       "id": "prebid_releases",
       "name": "Prebid.js Releases",
       "status": "ok",
-      "items": 7,
+      "items": 8,
       "error": ""
     },
     {
@@ -28,9 +28,9 @@
     {
       "id": "adexchanger",
       "name": "AdExchanger",
-      "status": "ok",
-      "items": 10,
-      "error": ""
+      "status": "error",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "id": "digiday",
@@ -50,14 +50,14 @@
       "id": "adweek",
       "name": "Adweek",
       "status": "ok",
-      "items": 1,
+      "items": 2,
       "error": ""
     },
     {
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 5,
+      "items": 14,
       "error": ""
     },
     {
@@ -91,6 +91,141 @@
   ],
   "items": [
     {
+      "title": "The fine print behind 'Accept all' must be fair, Germany's top court rules",
+      "url": "https://ppc.land/the-fine-print-behind-accept-all-must-be-fair-germanys-top-court-rules/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-23T08:40:04Z",
+      "summary": "Two Telekom cookie passages claimed a contract justified sending data abroad. Whether IP addresses could lawfully go to Google in the US returns to Cologne. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Vermont's data broker law reaches cookie IDs and ad segments on January 1",
+      "url": "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-23T08:35:35Z",
+      "summary": "Companies selling them may owe a $900 fee, a $20,000 bond and $200 a day if unregistered. Eight brokers have already paid $435,800. Who else now counts as one? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "2026 in Review: Our Columnists Look Back",
+      "url": "https://www.exchangewire.com/blog/2026/12/23/2026-in-review-our-columnists-look-back/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-23T08:30:00Z",
+      "summary": "ExchangeWire columnists Paul Evans and Shirley Marschall have spent 2026 looking at ad tech's challenges. Neither are afraid of offering constructive criticism... Here, they team up to review the year and look at what needs to be done better... The post 2026 in Review: Our…"
+    },
+    {
+      "title": "Prebid 11.61.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.61.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-12-22T21:14:25Z",
+      "summary": "In This Release 🏛 Core PRs Core: make bid params type optional when the bidder does not require any ( #16642 ) Core: validate banner bid sizes as numbers ( #16620 ) RTD Module: add auctionDelayScheduling for auctionDelay ( #16476 ) Core: track origin capacity per Prebid Server…"
+    },
+    {
+      "title": "A fake text took €44,000. Finland's top court sent the bill to the bank",
+      "url": "https://ppc.land/a-fake-text-took-eur44-000-finlands-top-court-sent-the-bill-to-the-bank/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T20:38:14Z",
+      "summary": "Typing payment codes into a fake bank site is not consent, judges held on December 16. The customer bears only €50. How careless must a victim be to lose all? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Opening a website is not consent to cookies, Germany's top court holds",
+      "url": "https://ppc.land/opening-a-website-is-not-consent-to-cookies-germanys-top-court-holds/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T14:03:39Z",
+      "summary": "Legitimate interest and anonymised data failed as stand-ins for a visitor's yes, and a browser setting is no defence. Does a banner click prove an informed one? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Germany's top court asks cookie vendors how they checked their customers",
+      "url": "https://ppc.land/germanys-top-court-asks-cookie-vendors-how-they-checked-their-customers/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T14:01:18Z",
+      "summary": "Knowing that customers regularly skip consent can widen a supplier's duty to check them, the court says. Who controlled the cookies is for Frankfurt to decide. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Germany's cookie ruling leaves advertisers one basis for tracking: consent",
+      "url": "https://ppc.land/germanys-cookie-ruling-leaves-advertisers-one-basis-for-tracking-consent/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T13:59:35Z",
+      "summary": "Frankfurt's order to stop tracking for targeted ads has been set aside. Whoever installs an ad platform's tag may be the party that a court finds in control. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Germany's cookie ruling gives ad platforms a legal reason to police consent",
+      "url": "https://ppc.land/germanys-cookie-ruling-gives-ad-platforms-a-legal-reason-to-police-consent/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T13:57:47Z",
+      "summary": "Google and Microsoft already cut features for sites that send no consent signal. Whether a signal is enough to protect the platform itself is left to Frankfurt. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Publishers may hold control over vendor cookies, Germany's top court says",
+      "url": "https://ppc.land/publishers-may-hold-control-over-vendor-cookies-germanys-top-court-says/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T13:56:31Z",
+      "summary": "Press freedom can count in the liability test, and a banner's design decides whether consent was informed. Whether audience counting needs consent stays open. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Cookies that only count visitors intrude on privacy, top German court finds",
+      "url": "https://ppc.land/cookies-that-only-count-visitors-intrude-on-privacy-top-german-court-finds/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T13:55:00Z",
+      "summary": "Legitimate interest cannot cover analytics data stored on a visitor's device, even an anonymised IP address. Can audience counting ever skip consent? Undecided. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Germany's cookie ruling reaches the marketing team that installed the tag",
+      "url": "https://ppc.land/germanys-cookie-ruling-reaches-the-marketing-team-that-installed-the-tag/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T13:13:45Z",
+      "summary": "Website operators may be the party in control when a vendor's cookie lands without consent, the judgment says. Vendors now have a legal reason to check them. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "2027 Predictions: Which Metric will Buyers Actually Trade On?",
+      "url": "https://www.exchangewire.com/blog/2026/12/22/2027-predictions-which-metric-will-buyers-actually-trade-on/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-22T13:00:00Z",
+      "summary": "Our predictions series continues, this time a panel of experts looks at attention, quality and the signals that will define how media is bought in 2027... The post 2027 Predictions: Which Metric will Buyers Actually Trade On? appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "Germany's top court spells out when cookie vendors pay for missing consent",
+      "url": "https://ppc.land/germanys-top-court-spells-out-when-cookie-vendors-pay-for-missing-consent/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T12:40:42Z",
+      "summary": "Analytics vendors lose the anonymised-IP and browser-settings defences in 52 pages naming IAB Europe's framework. Frankfurt now asks who controlled the cookies. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Magnite flexes its fee ad by ad, a practice it faulted Google for",
+      "url": "https://ppc.land/magnite-flexes-its-fee-ad-by-ad-a-practice-it-faulted-google-for/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-22T09:18:04Z",
+      "summary": "Bids that just miss a publisher's minimum price can now clear, lifting fill rate 25% in a test. How far the fee can move on any one ad is still not stated. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
       "title": "Digest: Meta’s Muse to be Used for Ad Targeting?",
       "url": "https://www.exchangewire.com/blog/2026/12/22/digest-metas-muse-to-be-used-for-ad-targeting/",
       "source": "ExchangeWire",
@@ -109,6 +244,15 @@
       "summary": "Identity-linked filings made up 46% of 2025 Bank Secrecy Act reports, worth $319bn, with fraud at $243bn. Where do 450 deepfake reports fit in that picture? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
+      "title": "The Atlantic Is Selling Advertisers AI Visibility, Even As It Blocks AI Crawlers",
+      "url": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/",
+      "source": "Adweek",
+      "source_id": "adweek",
+      "tier": 2,
+      "published": "2026-12-22T08:00:00Z",
+      "summary": "Through a partnership with ProRata, the publisher is optimizing its branded content to surface in answer engines."
+    },
+    {
       "title": "Amazon gives its old DSP campaign builder until the end of March",
       "url": "https://ppc.land/amazon-gives-its-old-dsp-campaign-builder-until-the-end-of-march/",
       "source": "PPC Land",
@@ -118,22 +262,13 @@
       "summary": "DVA+ opened to US advertisers on December 10 and its advanced version to 34 markets. Audio is in the sales pitch, but Amazon's own guide says it is coming soon. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Building The ‘Fully Realized’ Ad Stack",
-      "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
+      "title": "The 6 Retail Media Trends That Shaped 2026",
+      "url": "https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/",
+      "source": "Adweek",
+      "source_id": "adweek",
       "tier": 2,
-      "published": "2026-12-22T06:15:23Z",
-      "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob…"
-    },
-    {
-      "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
-      "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-22T05:03:55Z",
-      "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger ."
+      "published": "2026-12-22T06:00:00Z",
+      "summary": "From AI to streaming, retail media redefined itself this year."
     },
     {
       "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
@@ -181,42 +316,6 @@
       "summary": "In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai. The post Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The…"
     },
     {
-      "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
-      "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-21T06:00:13Z",
-      "summary": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And…"
-    },
-    {
-      "title": "Read All of ADWEEK’s Coverage on The Trade Desk This Year",
-      "url": "https://www.adweek.com/programmatic/read-all-of-adweeks-coverage-on-the-trade-desk-this-year/",
-      "source": "Adweek",
-      "source_id": "adweek",
-      "tier": 2,
-      "published": "2026-12-21T06:00:00Z",
-      "summary": "From holding companies walking back on OpenPath, an executive exodus to layoffs and a bet on AI agents, here's how the largest independent DSP's year unfolded."
-    },
-    {
-      "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
-      "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-21T05:35:12Z",
-      "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But…"
-    },
-    {
-      "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
-      "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-21T05:03:16Z",
-      "summary": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger ."
-    },
-    {
       "title": "The YouTube view count change is yet another reminder to ditch vanity metrics",
       "url": "https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday",
@@ -235,33 +334,6 @@
       "summary": "The buy side is retaking the reins of the programmatic marketplace. Not only are agencies’ supply path optimization efforts evolving into in-house curation practices, but the introduction of AI agents creates opportunities for brands and agencies to better manage programmatic ad…"
     },
     {
-      "title": "Ad-heavy sites drive 15% fewer sales, Jounce finds in Chrome data",
-      "url": "https://ppc.land/ad-heavy-sites-drive-15-fewer-sales-jounce-finds-in-chrome-data/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-20T22:36:06Z",
-      "summary": "At the 90th percentile of ad count and above, sales scores fall about 50% across 40,000 domains. Will buyers start pricing clutter into every programmatic bid? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "IAB Tech Lab's VAST 4.4.1 puts interactive ad code inside the video tag",
-      "url": "https://ppc.land/iab-tech-labs-vast-4-4-1-puts-interactive-ad-code-inside-the-video-tag/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-20T22:22:54Z",
-      "summary": "One optional HTMLResource element lets SIMID creatives ship inside the XML of Linear and NonLinear ads. Responses still read 4.4, so what must players change? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Index Exchange keeps Netric as its Nordic and Baltic seller until 2031",
-      "url": "https://ppc.land/index-exchange-keeps-netric-as-its-nordic-and-baltic-seller-until-2031/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-20T22:18:52Z",
-      "summary": "Four-year extension takes the 2023 tie-up to eight years, spanning display, streaming and CTV. What the local partner does, and what the release leaves out. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "2027 Predictions: What Does AI Mean for Creativity?",
       "url": "https://www.exchangewire.com/blog/2026/12/18/2027-predictions-what-does-ai-mean-for-creativity/",
       "source": "ExchangeWire",
@@ -269,33 +341,6 @@
       "tier": 2,
       "published": "2026-12-18T12:40:55Z",
       "summary": "Our predictions series continues, looking at creativity in the AI age. Let's see what our experts expect over the next 12 months... The post 2027 Predictions: What Does AI Mean for Creativity? appeared first on ExchangeWire.com ."
-    },
-    {
-      "title": "Brand Sponsors In My Microdrama? It’s More Likely Than You Think",
-      "url": "https://www.adexchanger.com/streamlined/brand-sponsors-in-my-microdrama-its-more-likely-than-you-think/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-18T06:00:24Z",
-      "summary": "Hollywood seems particularly enamored with microdramas and other forms of vertical content right now. But increasingly, so are brands and advertisers, who have started experimenting with their own content production as a way to promote themselves and their products on social…"
-    },
-    {
-      "title": "Comic: Santa Claude Is Coming To Town",
-      "url": "https://www.adexchanger.com/comic-strip/comic-santa-claude-is-coming-to-town/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-18T05:15:20Z",
-      "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … and happy holidays! The post Comic: Santa Claude Is Coming To Town appeared first on AdExchanger ."
-    },
-    {
-      "title": "The Hunt For Copyrighted Treasure; Sales And Marketing, Part Of A Balanced Breakfast",
-      "url": "https://www.adexchanger.com/daily-news-roundup/friday-18122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-18T05:03:01Z",
-      "summary": "How do AI companies keep getting away with copyright infringement? Plus: General Mills unifies its sales and marketing. The post The Hunt For Copyrighted Treasure; Sales And Marketing, Part Of A Balanced Breakfast appeared first on AdExchanger ."
     },
     {
       "title": "Prebid 11.60.0 Release",
@@ -307,15 +352,6 @@
       "summary": "In This Release 🏛 Core PRs Libraries: percentInView measures elements under display: none as 0 ( #16563 ) User ID module: opt-in storage.serverSet to keep a server-set cookie when the ID is unchanged ( #16367 ) 🚀 New Features Azberry Bid Adapter: initial release ( #16410 ) Tunnl…"
     },
     {
-      "title": "AppLovin And Criteo Have A Deal, But Can They Make It Happen?",
-      "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-17T20:52:23Z",
-      "summary": "AppLovin gave a major end-of-year shake-up to the ecommerce advertising world yesterday when it announced it had a deal to acquire the French-founded ad tech company Criteo. The “contemplated acquisition,” as AppLovin is calling it, would value Criteo at about $1.5 billion. The…"
-    },
-    {
       "title": "2027 Predictions: Could it be the Year of OOH?",
       "url": "https://www.exchangewire.com/blog/2026/12/17/2027-predictions-could-it-be-the-year-of-ooh/",
       "source": "ExchangeWire",
@@ -323,15 +359,6 @@
       "tier": 2,
       "published": "2026-12-17T16:36:46Z",
       "summary": "Out-of-home (OOH) has just had its biggest third quarter on record in the UK. We asked the ad tech industry where the channel goes in 2027. The post 2027 Predictions: Could it be the Year of OOH? appeared first on ExchangeWire.com ."
-    },
-    {
-      "title": "It’s Official: The Trade Desk Sunsets Solimar",
-      "url": "https://www.adexchanger.com/programmatic/its-official-the-trade-desk-sunsets-solimar/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-17T14:00:42Z",
-      "summary": "So long, Solimar! We hardly knew ye. The Trade Desk announced Thursday that it’s discontinuing Solimar, the user interface introduced to great fanfare in 2021. The DSP is now pushing all accounts over to its Kokai interface, which was launched in 2023 and was slower to be…"
     },
     {
       "title": "Stuart Flint Appointed Global’s Chief Commercial Officer",
@@ -377,24 +404,6 @@
       "tier": 1,
       "published": "2026-12-17T11:42:53Z",
       "summary": "In This Release 🏛 Core PRs Prebid Server Bid Adapter: honour Prebid Server's relaypreviousauctioninfo instruction ( #16275 ) User ID module: don't block filtered refreshes on superseded work; fix assertions in the auction delay tests ( #16199 ) Core: find the root domain from…"
-    },
-    {
-      "title": "SmartyAds Extends Pixalate Partnership to Fight Ad Fraud Across CTV, Mobile App & Web Traffic",
-      "url": "https://www.exchangewire.com/blog/2026/12/17/smartyads-extends-pixalate-partnership-to-fight-ad-fraud-across-ctv-mobile-app-web-traffic/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-17T10:00:00Z",
-      "summary": "SmartyAds, a full-stack programmatic advertising company, today (17th December, 2026) announced it has extended its partnership with Pixalate, a global platform for ad fraud prevention, privacy compliance, and supply chain data intelligence. SmartyAds began working with Pixalate…"
-    },
-    {
-      "title": "SuiteDSP Strengthens Campaign Performance Measurement & Attribution Insights",
-      "url": "https://www.exchangewire.com/blog/2026/12/17/suitedsp-strengthens-campaign-performance-measurement-attribution-insights/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-17T09:30:00Z",
-      "summary": "SuiteDSP, a global AI-powered demand-side platform, is reinforcing its focus on transparent campaign measurement and centralised performance reporting, providing advertisers and agencies with tools to evaluate campaign outcomes across connected TV, video, native, and display…"
     },
     {
       "title": "In December We Do Embroidery, and Get Philosophical About Digital Advertising Standards",
