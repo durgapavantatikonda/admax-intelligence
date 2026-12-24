@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:55:38.318625Z",
+  "generated_at": "2026-12-24T09:02:14.462910Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -28,15 +28,15 @@
     {
       "id": "adexchanger",
       "name": "AdExchanger",
-      "status": "error",
-      "items": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "status": "ok",
+      "items": 10,
+      "error": ""
     },
     {
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 5,
+      "items": 4,
       "error": ""
     },
     {
@@ -50,14 +50,14 @@
       "id": "adweek",
       "name": "Adweek",
       "status": "ok",
-      "items": 2,
+      "items": 0,
       "error": ""
     },
     {
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 14,
+      "items": 15,
       "error": ""
     },
     {
@@ -91,6 +91,96 @@
   ],
   "items": [
     {
+      "title": "All I Want for Christmas Is Parental Control Over Streaming Ads",
+      "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-24T05:35:11Z",
+      "summary": "For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement standards. A more unified approach to consumer privacy. While I would happily welcome…"
+    },
+    {
+      "title": "Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic",
+      "url": "https://www.adexchanger.com/daily-news-roundup/thursday-24122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-24T05:03:28Z",
+      "summary": "Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing. The post Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic appeared first on AdExchanger ."
+    },
+    {
+      "title": "Digiday’s guide to what’s in and out for publishers in 2027",
+      "url": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-24T05:01:00Z",
+      "summary": "2026 was the year Google Zero went from publisher bogeyman to planning assumption. Now publishers are building for a world where clicks are less dependable: investing in owned IP, getting choosier about which bots they let in, backing creator-led franchises and packaging their…"
+    },
+    {
+      "title": "A parent on TikTok can be anyone. A Texas judge says that breaks the law",
+      "url": "https://ppc.land/a-parent-on-tiktok-can-be-anyone-a-texas-judge-says-that-breaks-the-law/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-23T20:45:57Z",
+      "summary": "Texas proved at least one violation over Family Pairing, but no penalty is set. Whether hashed data sent to ad-measurement firms breaks the law is undecided. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Criteo is moving to America. A lawsuit wants Europe's data to stay",
+      "url": "https://ppc.land/criteo-is-moving-to-america-a-lawsuit-wants-europes-data-to-stay/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-23T11:12:08Z",
+      "summary": "Data on 370 million Europeans is at stake, a Dutch foundation says. Its Amsterdam hearing falls two weeks after the move. Can Frankfurt act before January 1? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "2027 Predictions: Creators and Media Converge?",
+      "url": "https://www.exchangewire.com/blog/2026/12/23/2027-predictions-creators-and-media-converge/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-23T11:00:00Z",
+      "summary": "In our final 2027 predictions feature, we look at the importance of creators on the media plan, and how that will shift over the next 12 months… The post 2027 Predictions: Creators and Media Converge? appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "What This Sports Media Startup Learned From Another’s Failure",
+      "url": "https://www.adexchanger.com/tv/what-this-sports-media-startup-learned-from-anothers-failure/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-23T10:00:20Z",
+      "summary": "Meet Hooligan Sports, an Austin-based sports entertainment startup and creator network that is expanding its soccer content footprint while keeping in mind a cautionary tale about succeeding in the field. The post What This Sports Media Startup Learned From Another’s Failure…"
+    },
+    {
+      "title": "The affiliate network Clint Eastwood never ran, and the $8.1m he did win",
+      "url": "https://ppc.land/the-affiliate-network-clint-eastwood-never-ran-and-the-8-1m-he-did-win/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-23T09:33:12Z",
+      "summary": "No record of \"Ewood Affiliates\" exists beyond a wry ad tech tribute on LinkedIn. Court files show what the late actor's name was really worth to marketers. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "2026 in Review: Our Columnists Look Back",
+      "url": "https://www.exchangewire.com/blog/2026/12/23/2026-in-review-our-columnists-look-back/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-23T09:22:00Z",
+      "summary": "ExchangeWire columnists Paul Evans and Shirley Marschall have spent 2026 looking at ad tech's challenges. Neither are afraid of offering constructive criticism... Here, they team up to review the year and look at what needs to be done better... The post 2026 in Review: Our…"
+    },
+    {
+      "title": "Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs",
+      "url": "https://www.exchangewire.com/blog/2026/12/23/digest-google-removes-blog-claiming-ai-leads-to-far-fewer-clickthroughs/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-23T09:21:34Z",
+      "summary": "In today’s Digest: Google rolls back claim on AI clickthroughs; Snapchat putting users in ads?; 2027 predictions… The post Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs appeared first on ExchangeWire.com ."
+    },
+    {
       "title": "The fine print behind 'Accept all' must be fair, Germany's top court rules",
       "url": "https://ppc.land/the-fine-print-behind-accept-all-must-be-fair-germanys-top-court-rules/",
       "source": "PPC Land",
@@ -109,13 +199,13 @@
       "summary": "Companies selling them may owe a $900 fee, a $20,000 bond and $200 a day if unregistered. Eight brokers have already paid $435,800. Who else now counts as one? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "2026 in Review: Our Columnists Look Back",
-      "url": "https://www.exchangewire.com/blog/2026/12/23/2026-in-review-our-columnists-look-back/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
+      "title": "OpenAI’s Ad Growth Stalls; Safari On The Global Privacy Control Bandwagon",
+      "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-23122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-23T08:30:00Z",
-      "summary": "ExchangeWire columnists Paul Evans and Shirley Marschall have spent 2026 looking at ad tech's challenges. Neither are afraid of offering constructive criticism... Here, they team up to review the year and look at what needs to be done better... The post 2026 in Review: Our…"
+      "published": "2026-12-23T05:03:04Z",
+      "summary": "Bigger ≠ Better Despite the pomp and circumstance surrounding ChatGPT Ads, OpenAI’s key new revenue line is still scrabbling. Since launching in March, ChatGPT Ads has grown from 602 advertisers to more than 185,000, per research from Similarweb. To be fair, that’s a lot of new…"
     },
     {
       "title": "Prebid 11.61.0 Release",
@@ -199,6 +289,15 @@
       "summary": "Website operators may be the party in control when a vendor's cookie lands without consent, the judgment says. Vendors now have a legal reason to check them. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
+      "title": "How The Business Of Streaming TV Will Transform In 2027",
+      "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-22T13:00:28Z",
+      "summary": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from improving monetization and advertising effectiveness to…"
+    },
+    {
       "title": "2027 Predictions: Which Metric will Buyers Actually Trade On?",
       "url": "https://www.exchangewire.com/blog/2026/12/22/2027-predictions-which-metric-will-buyers-actually-trade-on/",
       "source": "ExchangeWire",
@@ -235,40 +334,22 @@
       "summary": "In today's news: Meta's Muse ad strategy, plus a Hight Court loss; Stagwell moves towards AI-Agent Advertising... The post Digest: Meta’s Muse to be Used for Ad Targeting? appeared first on ExchangeWire.com ."
     },
     {
-      "title": "Account takeover reports up 425% in value since 2019, FinCEN finds",
-      "url": "https://ppc.land/account-takeover-reports-up-425-in-value-since-2019-fincen-finds/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "Building The ‘Fully Realized’ Ad Stack",
+      "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-22T08:29:47Z",
-      "summary": "Identity-linked filings made up 46% of 2025 Bank Secrecy Act reports, worth $319bn, with fraud at $243bn. Where do 450 deepfake reports fit in that picture? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-22T06:15:23Z",
+      "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob…"
     },
     {
-      "title": "The Atlantic Is Selling Advertisers AI Visibility, Even As It Blocks AI Crawlers",
-      "url": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/",
-      "source": "Adweek",
-      "source_id": "adweek",
+      "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
+      "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-22T08:00:00Z",
-      "summary": "Through a partnership with ProRata, the publisher is optimizing its branded content to surface in answer engines."
-    },
-    {
-      "title": "Amazon gives its old DSP campaign builder until the end of March",
-      "url": "https://ppc.land/amazon-gives-its-old-dsp-campaign-builder-until-the-end-of-march/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T07:48:13Z",
-      "summary": "DVA+ opened to US advertisers on December 10 and its advanced version to 34 markets. Audio is in the sales pitch, but Amazon's own guide says it is coming soon. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "The 6 Retail Media Trends That Shaped 2026",
-      "url": "https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/",
-      "source": "Adweek",
-      "source_id": "adweek",
-      "tier": 2,
-      "published": "2026-12-22T06:00:00Z",
-      "summary": "From AI to streaming, retail media redefined itself this year."
+      "published": "2026-12-22T05:03:55Z",
+      "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger ."
     },
     {
       "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
@@ -316,22 +397,31 @@
       "summary": "In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai. The post Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The…"
     },
     {
-      "title": "The YouTube view count change is yet another reminder to ditch vanity metrics",
-      "url": "https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
+      "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
+      "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-21T05:01:00Z",
-      "summary": "This August, YouTube changed how it counts views , registering one as soon as a video starts to play. The change brought YouTube’s view-counting more in line with creator-centric platforms like TikTok and Instagram, but it drastically changed creators’ metrics. Marketers were…"
+      "published": "2026-12-21T06:00:13Z",
+      "summary": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And…"
     },
     {
-      "title": "Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control",
-      "url": "https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
+      "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
+      "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-21T05:01:00Z",
-      "summary": "The buy side is retaking the reins of the programmatic marketplace. Not only are agencies’ supply path optimization efforts evolving into in-house curation practices, but the introduction of AI agents creates opportunities for brands and agencies to better manage programmatic ad…"
+      "published": "2026-12-21T05:35:12Z",
+      "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But…"
+    },
+    {
+      "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
+      "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-21T05:03:16Z",
+      "summary": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger ."
     },
     {
       "title": "2027 Predictions: What Does AI Mean for Creativity?",
@@ -370,15 +460,6 @@
       "summary": "Global, the Media and Entertainment group, today (17th December, 2026) announced the appointment of Stuart Flint as its new chief commercial officer. Stuart will join Global in February next year, succeeding Mike Gordon, who announced in September that he was stepping [...] The…"
     },
     {
-      "title": "DOOH Goes Native: Displayce Opens its Technology to Every Ad Tech Platform",
-      "url": "https://www.exchangewire.com/blog/2026/12/17/dooh-goes-native-displayce-opens-its-technology-to-every-ad-tech-platform/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-17T13:44:53Z",
-      "summary": "Displayce, the global DOOH technology platform, today (17th December, 2026) opens its agentic DOOH suite, APIs, and platform to all ad tech platforms. CTV platforms, social networks, mobile and location players, retail media networks, and buying platforms can now sell [...] The…"
-    },
-    {
       "title": "Finalized OpenProposal specification v1.0 brings structure to agents buying and selling media",
       "url": "https://iabtechlab.com/openproposal-v1-brings-structure-to-agents-buying-and-selling-media/",
       "source": "IAB Tech Lab",
@@ -386,15 +467,6 @@
       "tier": 1,
       "published": "2026-12-17T13:25:13Z",
       "summary": "Matthew Jacobs explains how the finalized OpenProposal spec sets the industry up for success in agentic advertising adoption in 2027 The post Finalized OpenProposal specification v1.0 brings structure to agents buying and selling media appeared first on IAB Tech Lab ."
-    },
-    {
-      "title": "Why Audience Data Needs a Bigger Job in 2027",
-      "url": "https://www.exchangewire.com/blog/2026/12/17/why-audience-data-needs-a-bigger-job-in-2027/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-17T13:00:00Z",
-      "summary": "Jessica Saunders, vice president, global partnerships & operations, at Eyeota, a Dun & Bradstreet company, looks at audience data, and the importance of vetting data partners… The post Why Audience Data Needs a Bigger Job in 2027 appeared first on ExchangeWire.com ."
     },
     {
       "title": "Prebid 11.59.0 Release",
