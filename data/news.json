@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:02:14.462910Z",
+  "generated_at": "2026-12-25T09:15:21.899484Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 15,
+      "items": 9,
       "error": ""
     },
     {
@@ -91,7 +91,34 @@
   ],
   "items": [
     {
-      "title": "All I Want for Christmas Is Parental Control Over Streaming Ads",
+      "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+      "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-25T05:01:00Z",
+      "summary": "In the battle for retail media ad dollars, Walmart was once seen as the David to Amazon’s Goliath, but year-over-year, the world’s largest retailer is getting one step closer to giving Amazon a run for its money. WARC announced as much in November, officially labeling Walmart as…"
+    },
+    {
+      "title": "South Korea wants parents to ask the kids before posting their photos",
+      "url": "https://ppc.land/south-korea-wants-parents-to-ask-the-kids-before-posting-their-photos/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-24T21:24:14Z",
+      "summary": "Apps would need a guardian's consent for under-14 data even under a contract, with third-party sharing off by default. Which rules come first, and which wait? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Meta needs websites alive. It would rather keep the visitors",
+      "url": "https://ppc.land/meta-needs-websites-alive-it-would-rather-keep-the-visitors/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-24T20:43:30Z",
+      "summary": "In one internal test, 0.24% of Meta AI answers cited an outside source, a publisher's lawsuit shows. Is every AI assistant built to keep the click? Not quite. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
       "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
       "source": "AdExchanger",
       "source_id": "adexchanger",
@@ -235,60 +262,6 @@
       "summary": "Legitimate interest and anonymised data failed as stand-ins for a visitor's yes, and a browser setting is no defence. Does a banner click prove an informed one? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Germany's top court asks cookie vendors how they checked their customers",
-      "url": "https://ppc.land/germanys-top-court-asks-cookie-vendors-how-they-checked-their-customers/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T14:01:18Z",
-      "summary": "Knowing that customers regularly skip consent can widen a supplier's duty to check them, the court says. Who controlled the cookies is for Frankfurt to decide. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Germany's cookie ruling leaves advertisers one basis for tracking: consent",
-      "url": "https://ppc.land/germanys-cookie-ruling-leaves-advertisers-one-basis-for-tracking-consent/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T13:59:35Z",
-      "summary": "Frankfurt's order to stop tracking for targeted ads has been set aside. Whoever installs an ad platform's tag may be the party that a court finds in control. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Germany's cookie ruling gives ad platforms a legal reason to police consent",
-      "url": "https://ppc.land/germanys-cookie-ruling-gives-ad-platforms-a-legal-reason-to-police-consent/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T13:57:47Z",
-      "summary": "Google and Microsoft already cut features for sites that send no consent signal. Whether a signal is enough to protect the platform itself is left to Frankfurt. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Publishers may hold control over vendor cookies, Germany's top court says",
-      "url": "https://ppc.land/publishers-may-hold-control-over-vendor-cookies-germanys-top-court-says/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T13:56:31Z",
-      "summary": "Press freedom can count in the liability test, and a banner's design decides whether consent was informed. Whether audience counting needs consent stays open. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Cookies that only count visitors intrude on privacy, top German court finds",
-      "url": "https://ppc.land/cookies-that-only-count-visitors-intrude-on-privacy-top-german-court-finds/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T13:55:00Z",
-      "summary": "Legitimate interest cannot cover analytics data stored on a visitor's device, even an anonymised IP address. Can audience counting ever skip consent? Undecided. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Germany's cookie ruling reaches the marketing team that installed the tag",
-      "url": "https://ppc.land/germanys-cookie-ruling-reaches-the-marketing-team-that-installed-the-tag/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T13:13:45Z",
-      "summary": "Website operators may be the party in control when a vendor's cookie lands without consent, the judgment says. Vendors now have a legal reason to check them. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "How The Business Of Streaming TV Will Transform In 2027",
       "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
       "source": "AdExchanger",
@@ -305,24 +278,6 @@
       "tier": 2,
       "published": "2026-12-22T13:00:00Z",
       "summary": "Our predictions series continues, this time a panel of experts looks at attention, quality and the signals that will define how media is bought in 2027... The post 2027 Predictions: Which Metric will Buyers Actually Trade On? appeared first on ExchangeWire.com ."
-    },
-    {
-      "title": "Germany's top court spells out when cookie vendors pay for missing consent",
-      "url": "https://ppc.land/germanys-top-court-spells-out-when-cookie-vendors-pay-for-missing-consent/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T12:40:42Z",
-      "summary": "Analytics vendors lose the anonymised-IP and browser-settings defences in 52 pages naming IAB Europe's framework. Frankfurt now asks who controlled the cookies. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Magnite flexes its fee ad by ad, a practice it faulted Google for",
-      "url": "https://ppc.land/magnite-flexes-its-fee-ad-by-ad-a-practice-it-faulted-google-for/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T09:18:04Z",
-      "summary": "Bids that just miss a publisher's minimum price can now clear, lifting fill rate 25% in a test. How far the fee can move on any one ad is still not stated. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Digest: Meta’s Muse to be Used for Ad Targeting?",
@@ -368,15 +323,6 @@
       "tier": 2,
       "published": "2026-12-22T05:01:00Z",
       "summary": "AppLovin’s offer to purchase Criteo for $1.5 billion raises questions over the future of several businesses the France-founded ad tech company acquired under former CEO Megan Clarken, particularly the programmatic infrastructure it inherited through its 2022 purchase of IPONWEB.…"
-    },
-    {
-      "title": "Advertisers are shifting from what consumers did to what households are likely to do next",
-      "url": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-21T18:51:02Z",
-      "summary": "Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market…"
     },
     {
       "title": "2027 Predictions: Publishing – A Changing Landscape",
