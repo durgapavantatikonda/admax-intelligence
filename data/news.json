@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:15:21.899484Z",
+  "generated_at": "2026-12-26T08:51:15.829768Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -91,6 +91,60 @@
   ],
   "items": [
     {
+      "title": "Ad name",
+      "url": "https://ppc.land/ad-name/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-25T21:18:10Z",
+      "summary": "Ad name is the Amazon Ads unified reporting field holding the editable label of an individual ad, replacing the former DSP \"Creative name\" column in reports. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Ad inventory seller ID",
+      "url": "https://ppc.land/ad-inventory-seller-id/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-25T21:12:21Z",
+      "summary": "Ad inventory seller ID is an Amazon Ads reporting dimension giving the account number an SSP assigned to the seller of an impression, resolved via sellers.json. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Ad group ID",
+      "url": "https://ppc.land/ad-group-id/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-25T21:06:37Z",
+      "summary": "Ad group ID is the Amazon Ads unified reporting field holding the fixed identifier of an ad group, the sponsored ads unit that also replaced the DSP line item. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Ad authorization",
+      "url": "https://ppc.land/ad-authorization/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-25T20:53:16Z",
+      "summary": "Ad authorization is the identity and location check that platforms such as Meta require before an advertiser can run political, election or social issue ads. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Yield group",
+      "url": "https://ppc.land/yield-group/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-25T10:38:24Z",
+      "summary": "A yield group is a Google Ad Manager setting that defines which rival exchanges and ad networks compete for a slice of inventory via Open Bidding or mediation. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Yield manager",
+      "url": "https://ppc.land/yield-manager/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-25T10:35:31Z",
+      "summary": "A yield manager is the publisher-side person or tool that sets floors, demand partners and priorities to earn the most from ad inventory without losing fill. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
       "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
       "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday",
@@ -154,15 +208,6 @@
       "summary": "Texas proved at least one violation over Family Pairing, but no penalty is set. Whether hashed data sent to ad-measurement firms breaks the law is undecided. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Criteo is moving to America. A lawsuit wants Europe's data to stay",
-      "url": "https://ppc.land/criteo-is-moving-to-america-a-lawsuit-wants-europes-data-to-stay/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-23T11:12:08Z",
-      "summary": "Data on 370 million Europeans is at stake, a Dutch foundation says. Its Amsterdam hearing falls two weeks after the move. Can Frankfurt act before January 1? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "2027 Predictions: Creators and Media Converge?",
       "url": "https://www.exchangewire.com/blog/2026/12/23/2027-predictions-creators-and-media-converge/",
       "source": "ExchangeWire",
@@ -179,15 +224,6 @@
       "tier": 2,
       "published": "2026-12-23T10:00:20Z",
       "summary": "Meet Hooligan Sports, an Austin-based sports entertainment startup and creator network that is expanding its soccer content footprint while keeping in mind a cautionary tale about succeeding in the field. The post What This Sports Media Startup Learned From Another’s Failure…"
-    },
-    {
-      "title": "The affiliate network Clint Eastwood never ran, and the $8.1m he did win",
-      "url": "https://ppc.land/the-affiliate-network-clint-eastwood-never-ran-and-the-8-1m-he-did-win/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-23T09:33:12Z",
-      "summary": "No record of \"Ewood Affiliates\" exists beyond a wry ad tech tribute on LinkedIn. Court files show what the late actor's name was really worth to marketers. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "2026 in Review: Our Columnists Look Back",
@@ -208,24 +244,6 @@
       "summary": "In today’s Digest: Google rolls back claim on AI clickthroughs; Snapchat putting users in ads?; 2027 predictions… The post Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs appeared first on ExchangeWire.com ."
     },
     {
-      "title": "The fine print behind 'Accept all' must be fair, Germany's top court rules",
-      "url": "https://ppc.land/the-fine-print-behind-accept-all-must-be-fair-germanys-top-court-rules/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-23T08:40:04Z",
-      "summary": "Two Telekom cookie passages claimed a contract justified sending data abroad. Whether IP addresses could lawfully go to Google in the US returns to Cologne. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Vermont's data broker law reaches cookie IDs and ad segments on January 1",
-      "url": "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-23T08:35:35Z",
-      "summary": "Companies selling them may owe a $900 fee, a $20,000 bond and $200 a day if unregistered. Eight brokers have already paid $435,800. Who else now counts as one? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "OpenAI’s Ad Growth Stalls; Safari On The Global Privacy Control Bandwagon",
       "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-23122026/",
       "source": "AdExchanger",
@@ -242,24 +260,6 @@
       "tier": 1,
       "published": "2026-12-22T21:14:25Z",
       "summary": "In This Release 🏛 Core PRs Core: make bid params type optional when the bidder does not require any ( #16642 ) Core: validate banner bid sizes as numbers ( #16620 ) RTD Module: add auctionDelayScheduling for auctionDelay ( #16476 ) Core: track origin capacity per Prebid Server…"
-    },
-    {
-      "title": "A fake text took €44,000. Finland's top court sent the bill to the bank",
-      "url": "https://ppc.land/a-fake-text-took-eur44-000-finlands-top-court-sent-the-bill-to-the-bank/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T20:38:14Z",
-      "summary": "Typing payment codes into a fake bank site is not consent, judges held on December 16. The customer bears only €50. How careless must a victim be to lose all? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Opening a website is not consent to cookies, Germany's top court holds",
-      "url": "https://ppc.land/opening-a-website-is-not-consent-to-cookies-germanys-top-court-holds/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-22T14:03:39Z",
-      "summary": "Legitimate interest and anonymised data failed as stand-ins for a visitor's yes, and a browser setting is no defence. Does a banner click prove an informed one? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "How The Business Of Streaming TV Will Transform In 2027",
