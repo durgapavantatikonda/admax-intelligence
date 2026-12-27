@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:51:15.829768Z",
+  "generated_at": "2026-12-27T09:03:24.704501Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 9,
+      "items": 7,
       "error": ""
     },
     {
@@ -90,6 +90,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Germany did the shopping. Ireland unwrapped $13.4bn in tax",
+      "url": "https://ppc.land/germany-did-the-shopping-ireland-unwrapped-13-4bn-in-tax/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-26T12:33:23Z",
+      "summary": "Eleven ad and tech groups booked 89% of their EU profit in Ireland, 2% in Germany. Santa turns out to be the advertiser, whose bill rises on January 1, 2027. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
     {
       "title": "Ad name",
       "url": "https://ppc.land/ad-name/",
@@ -154,24 +163,6 @@
       "summary": "In the battle for retail media ad dollars, Walmart was once seen as the David to Amazon’s Goliath, but year-over-year, the world’s largest retailer is getting one step closer to giving Amazon a run for its money. WARC announced as much in November, officially labeling Walmart as…"
     },
     {
-      "title": "South Korea wants parents to ask the kids before posting their photos",
-      "url": "https://ppc.land/south-korea-wants-parents-to-ask-the-kids-before-posting-their-photos/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-24T21:24:14Z",
-      "summary": "Apps would need a guardian's consent for under-14 data even under a contract, with third-party sharing off by default. Which rules come first, and which wait? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Meta needs websites alive. It would rather keep the visitors",
-      "url": "https://ppc.land/meta-needs-websites-alive-it-would-rather-keep-the-visitors/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-24T20:43:30Z",
-      "summary": "In one internal test, 0.24% of Meta AI answers cited an outside source, a publisher's lawsuit shows. Is every AI assistant built to keep the click? Not quite. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
       "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
       "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
       "source": "AdExchanger",
@@ -197,15 +188,6 @@
       "tier": 2,
       "published": "2026-12-24T05:01:00Z",
       "summary": "2026 was the year Google Zero went from publisher bogeyman to planning assumption. Now publishers are building for a world where clicks are less dependable: investing in owned IP, getting choosier about which bots they let in, backing creator-led franchises and packaging their…"
-    },
-    {
-      "title": "A parent on TikTok can be anyone. A Texas judge says that breaks the law",
-      "url": "https://ppc.land/a-parent-on-tiktok-can-be-anyone-a-texas-judge-says-that-breaks-the-law/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-23T20:45:57Z",
-      "summary": "Texas proved at least one violation over Family Pairing, but no penalty is set. Whether hashed data sent to ad-measurement firms breaks the law is undecided. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "2027 Predictions: Creators and Media Converge?",
