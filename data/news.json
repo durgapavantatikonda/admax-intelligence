@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:03:24.704501Z",
+  "generated_at": "2026-12-28T09:59:50.942992Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -8,7 +8,7 @@
       "id": "prebid_releases",
       "name": "Prebid.js Releases",
       "status": "ok",
-      "items": 8,
+      "items": 9,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 7,
+      "items": 8,
       "error": ""
     },
     {
@@ -91,67 +91,103 @@
   ],
   "items": [
     {
-      "title": "Germany did the shopping. Ireland unwrapped $13.4bn in tax",
-      "url": "https://ppc.land/germany-did-the-shopping-ireland-unwrapped-13-4bn-in-tax/",
+      "title": "Product catalog",
+      "url": "https://ppc.land/product-catalog/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-26T12:33:23Z",
-      "summary": "Eleven ad and tech groups booked 89% of their EU profit in Ireland, 2% in Germany. Santa turns out to be the advertiser, whose bill rises on January 1, 2027. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-28T09:58:51Z",
+      "summary": "A product catalog is the store of items that an ad platform keeps for an advertiser and builds ads from. What it holds, how it is filled and where it fails. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Ad name",
-      "url": "https://ppc.land/ad-name/",
+      "title": "Contract assignment",
+      "url": "https://ppc.land/contract-assignment/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-25T21:18:10Z",
-      "summary": "Ad name is the Amazon Ads unified reporting field holding the editable label of an individual ad, replacing the former DSP \"Creative name\" column in reports. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-28T06:07:06Z",
+      "summary": "Contract assignment is the transfer of one party's rights under a contract to somebody else. When consent is needed, and how the rules change in a bankruptcy. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Ad inventory seller ID",
-      "url": "https://ppc.land/ad-inventory-seller-id/",
+      "title": "NoSQL database",
+      "url": "https://ppc.land/nosql-database/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-25T21:12:21Z",
-      "summary": "Ad inventory seller ID is an Amazon Ads reporting dimension giving the account number an SSP assigned to the seller of an impression, resolved via sellers.json. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-28T05:55:23Z",
+      "summary": "A NoSQL database stores information without the fixed tables of a traditional database, so it can grow across many machines. Types, ad tech uses and limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Ad group ID",
-      "url": "https://ppc.land/ad-group-id/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "AdExchanger’s Top 10 Guest Columns Of 2026: The Year Of Agentic AI Hot Takes",
+      "url": "https://www.adexchanger.com/opinion/adexchangers-top-10-guest-columns-of-2026-the-year-of-agentic-ai-hot-takes/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-25T21:06:37Z",
-      "summary": "Ad group ID is the Amazon Ads unified reporting field holding the fixed identifier of an ad group, the sponsored ads unit that also replaced the DSP line item. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-28T05:45:09Z",
+      "summary": "Everybody wanted to talk about agentic advertising in 2026. It should come as no surprise, then, that agentic AI discussion dominated AdExchanger’s most popular guest opinion columns this year. But, as ever with AdExchanger’s audience, the industry experts who shared their…"
     },
     {
-      "title": "Ad authorization",
-      "url": "https://ppc.land/ad-authorization/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "Publicis investment vet John Muszynski finally goes on the record before stepping down",
+      "url": "https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
       "tier": 2,
-      "published": "2026-12-25T20:53:16Z",
-      "summary": "Ad authorization is the identity and location check that platforms such as Meta require before an advertiser can run political, election or social issue ads. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-28T05:01:00Z",
+      "summary": "His career has lasted some 40 years, and practically all of it has been spent inside Publicis, in various iterations. In other words, John Muszysnki , who is retiring from his position as as chairman of Publicis Media Exchange (PMX) U.S., has pretty much seen it all. The…"
     },
     {
-      "title": "Yield group",
-      "url": "https://ppc.land/yield-group/",
+      "title": "High-consideration purchase",
+      "url": "https://ppc.land/high-consideration-purchase/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-25T10:38:24Z",
-      "summary": "A yield group is a Google Ad Manager setting that defines which rival exchanges and ad networks compete for a slice of inventory via Open Bidding or mediation. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-27T22:28:55Z",
+      "summary": "A high-consideration purchase is one people research and compare before paying, because a mistake is costly. How it shapes ad formats, windows and measurement. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Yield manager",
-      "url": "https://ppc.land/yield-manager/",
+      "title": "Publisher restrictions",
+      "url": "https://ppc.land/publisher-restrictions/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-25T10:35:31Z",
-      "summary": "A yield manager is the publisher-side person or tool that sets floors, demand partners and priorities to earn the most from ad inventory without losing fill. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-27T22:20:05Z",
+      "summary": "Publisher restrictions are limits a site or app adds to its consent signal, barring an ad tech vendor from a data use or requiring consent for it under the TCF. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Selected account access",
+      "url": "https://ppc.land/selected-account-access/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-27T21:53:32Z",
+      "summary": "Selected account access lets an Amazon advertiser give outside ad software up to 100 chosen accounts instead of all. How the setting works and what it omits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "_fbp cookie",
+      "url": "https://ppc.land/fbp-cookie/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-27T21:47:20Z",
+      "summary": "_fbp cookie is the browser identifier that the Meta Pixel stores on a website. How its value is built, how long it lasts and why court papers keep naming it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Did the ads work? Amazon lets software order 14 kinds of study",
+      "url": "https://ppc.land/did-the-ads-work-amazon-lets-software-order-14-kinds-of-study/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-27T21:22:28Z",
+      "summary": "Brands and agencies can book, fund and cancel ad studies by code in 20 countries. Amazon says the older measurement API is replaced, but when does it go dark? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Prebid 11.62.0 Release",
+      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.62.0",
+      "source": "Prebid.js Releases",
+      "source_id": "prebid_releases",
+      "tier": 1,
+      "published": "2026-12-27T12:43:23Z",
+      "summary": "In This Release 🏛 Core PRs Adagio, BLIINK and Silverpush Bid Adapters: UTF-8 encode VAST before base64 ( #16666 ) Price Floors Module: accept bids placed at the converted floor ( #16665 ) Core: fix price buckets that are one increment too low ( #16667 ) Userid docs: typo (…"
     },
     {
       "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
@@ -298,15 +334,6 @@
       "summary": "Apple is building Global Privacy Control (GPC) straight into its Safari browser. With the latest update for Apple devices, the browsers get a setting that tells every site a user visits not to sell or share their personal data. Until now GPC lived mostly in privacy-focused…"
     },
     {
-      "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
-      "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-22T05:01:00Z",
-      "summary": "AppLovin’s offer to purchase Criteo for $1.5 billion raises questions over the future of several businesses the France-founded ad tech company acquired under former CEO Megan Clarken, particularly the programmatic infrastructure it inherited through its 2022 purchase of IPONWEB.…"
-    },
-    {
       "title": "2027 Predictions: Publishing – A Changing Landscape",
       "url": "https://www.exchangewire.com/blog/2026/12/21/2027-predictions-publishing-a-changing-landscape/",
       "source": "ExchangeWire",
@@ -341,15 +368,6 @@
       "tier": 2,
       "published": "2026-12-21T05:35:12Z",
       "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But…"
-    },
-    {
-      "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
-      "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-21T05:03:16Z",
-      "summary": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger ."
     },
     {
       "title": "2027 Predictions: What Does AI Mean for Creativity?",
