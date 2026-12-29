@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:59:50.942992Z",
+  "generated_at": "2026-12-29T09:47:03.762592Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -36,7 +36,7 @@
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 4,
+      "items": 5,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 8,
+      "items": 10,
       "error": ""
     },
     {
@@ -91,31 +91,130 @@
   ],
   "items": [
     {
-      "title": "Product catalog",
-      "url": "https://ppc.land/product-catalog/",
+      "title": "Cold start",
+      "url": "https://ppc.land/cold-start/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-28T09:58:51Z",
-      "summary": "A product catalog is the store of items that an ad platform keeps for an advertiser and builds ads from. What it holds, how it is filled and where it fails. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-29T08:48:34Z",
+      "summary": "Cold start is the launch of an app from scratch, with no process in memory. How it works, what Android and Apple measure, and why it matters for in-app ads. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Contract assignment",
-      "url": "https://ppc.land/contract-assignment/",
+      "title": "One sale, one ad: Amazon ranks which author campaign gets the credit",
+      "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-28T06:07:06Z",
-      "summary": "Contract assignment is the transfer of one party's rights under a contract to somebody else. When consent is needed, and how the rules change in a bankruptcy. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-29T08:13:33Z",
+      "summary": "Audible sales stay out, Kindle+ audiobooks count, and some publisher ads get no credit for other books. December clicks still matter. Which ad wins the sale? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "NoSQL database",
-      "url": "https://ppc.land/nosql-database/",
+      "title": "\"Once upon a time\" is not a payment date, Japan tells a children's publisher",
+      "url": "https://ppc.land/once-upon-a-time-is-not-a-payment-date-japan-tells-a-childrens-publisher/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-28T05:55:23Z",
-      "summary": "A NoSQL database stores information without the fixed tables of a traditional database, so it can grow across many machines. Types, ad tech uses and limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-29T07:29:48Z",
+      "summary": "Poplar, home of the Zorori books, set no pay date for 133 freelancers. One payment took 188 days. Why does Japan keep catching its publishers on the same page? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Clean room analytics",
+      "url": "https://ppc.land/clean-room-analytics/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T07:10:36Z",
+      "summary": "Clean room analytics is the querying of ad and customer data held by separate companies, where only group totals come out and the smallest groups are left out. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Non-branded keywords",
+      "url": "https://ppc.land/non-branded-keywords/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T07:06:35Z",
+      "summary": "Non-branded keywords are search terms that name a product or a need but not the advertiser. How they are sorted, what they cost and why the line keeps moving. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Backlist",
+      "url": "https://ppc.land/backlist/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T07:01:47Z",
+      "summary": "Backlist is a publisher's older books still on sale, usually more than a year past publication. How it earns, how it is advertised and why it leads book sales. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "2026 Was Ad Tech’s ‘Everything Must Go’ Year For Deals",
+      "url": "https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-29T06:00:49Z",
+      "summary": "If you were hoping 2026 would be the year independent ad tech got its swagger back, sorry. Yes, there were a lot of splashy headlines: Publicis bought LiveRamp for $2.2 billion, Fox bought Roku for $22 billion, Nielsen bought DoubleVerify for $2.15 billion and, just a few weeks…"
+    },
+    {
+      "title": "Here are the biggest moments in AI for publishers across 2026",
+      "url": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-29T05:01:00Z",
+      "summary": "This year, publishers went from fighting to protect their businesses from AI to building businesses around it. From selling their influence in AI search to serving ads to AI agents, publishers found new ways to make money from the technology threatening their traditional…"
+    },
+    {
+      "title": "With tech as an equalizer, how will independent agencies compete with holdcos in 2027?",
+      "url": "https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
+      "tier": 2,
+      "published": "2026-12-29T05:01:00Z",
+      "summary": "We just witnessed a year in which agency holding companies separated themselves into two strata: the Big Three of Omnicom, Publicis and WPP, followed by Dentsu and Havas, which hover just above the biggest of the independents (looking at you, Horizon Media). Then there’s…"
+    },
+    {
+      "title": "Contextual matching",
+      "url": "https://ppc.land/contextual-matching/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-28T22:54:39Z",
+      "summary": "Contextual matching pairs a Google ad with both a search and the AI answer to it. How it works, which keywords it excludes and why advertisers cannot track it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Abuse of dominance",
+      "url": "https://ppc.land/abuse-of-dominance/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-28T22:47:50Z",
+      "summary": "Abuse of dominance is when a company with strong market power shuts out rivals or exploits customers. How the EU, UK and US test it, and the ad tech cases. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Third-party risk",
+      "url": "https://ppc.land/third-party-risk/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-28T22:14:19Z",
+      "summary": "Third-party risk is the chance that a supplier, agency or software vendor harms the company that uses it. How firms manage it, and where the checks fall short. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Preventive notice",
+      "url": "https://ppc.land/preventive-notice/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-28T22:01:27Z",
+      "summary": "A preventive notice is a letter telling an advertiser or influencer that an ad may break the rules before any case opens. How Brazil's CONAR sends thousands. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Inaccurate Identity Data: Who Pays The Price",
+      "url": "https://www.adexchanger.com/content-studio/inaccurate-identity-data-who-pays-the-price/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-28T13:00:29Z",
+      "summary": "The advertising industry has invested heavily in identity resolution and addressability. But as advertisers rely on identity data to inform their programmatic media investments, two questions go largely unasked: What is the extent of the financial exposure and who ultimately…"
     },
     {
       "title": "AdExchanger’s Top 10 Guest Columns Of 2026: The Year Of Agentic AI Hot Takes",
@@ -134,51 +233,6 @@
       "tier": 2,
       "published": "2026-12-28T05:01:00Z",
       "summary": "His career has lasted some 40 years, and practically all of it has been spent inside Publicis, in various iterations. In other words, John Muszysnki , who is retiring from his position as as chairman of Publicis Media Exchange (PMX) U.S., has pretty much seen it all. The…"
-    },
-    {
-      "title": "High-consideration purchase",
-      "url": "https://ppc.land/high-consideration-purchase/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-27T22:28:55Z",
-      "summary": "A high-consideration purchase is one people research and compare before paying, because a mistake is costly. How it shapes ad formats, windows and measurement. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Publisher restrictions",
-      "url": "https://ppc.land/publisher-restrictions/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-27T22:20:05Z",
-      "summary": "Publisher restrictions are limits a site or app adds to its consent signal, barring an ad tech vendor from a data use or requiring consent for it under the TCF. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Selected account access",
-      "url": "https://ppc.land/selected-account-access/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-27T21:53:32Z",
-      "summary": "Selected account access lets an Amazon advertiser give outside ad software up to 100 chosen accounts instead of all. How the setting works and what it omits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "_fbp cookie",
-      "url": "https://ppc.land/fbp-cookie/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-27T21:47:20Z",
-      "summary": "_fbp cookie is the browser identifier that the Meta Pixel stores on a website. How its value is built, how long it lasts and why court papers keep naming it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Did the ads work? Amazon lets software order 14 kinds of study",
-      "url": "https://ppc.land/did-the-ads-work-amazon-lets-software-order-14-kinds-of-study/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-27T21:22:28Z",
-      "summary": "Brands and agencies can book, fund and cancel ad studies by code in 20 countries. Amazon says the older measurement API is replaced, but when does it go dark? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Prebid 11.62.0 Release",
@@ -325,15 +379,6 @@
       "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger ."
     },
     {
-      "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
-      "url": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-      "source": "Digiday",
-      "source_id": "digiday",
-      "tier": 2,
-      "published": "2026-12-22T05:01:00Z",
-      "summary": "Apple is building Global Privacy Control (GPC) straight into its Safari browser. With the latest update for Apple devices, the browsers get a setting that tells every site a user visits not to sell or share their personal data. Until now GPC lived mostly in privacy-focused…"
-    },
-    {
       "title": "2027 Predictions: Publishing – A Changing Landscape",
       "url": "https://www.exchangewire.com/blog/2026/12/21/2027-predictions-publishing-a-changing-landscape/",
       "source": "ExchangeWire",
@@ -350,24 +395,6 @@
       "tier": 2,
       "published": "2026-12-21T09:00:00Z",
       "summary": "In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai. The post Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The…"
-    },
-    {
-      "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
-      "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-21T06:00:13Z",
-      "summary": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And…"
-    },
-    {
-      "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
-      "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-21T05:35:12Z",
-      "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But…"
     },
     {
       "title": "2027 Predictions: What Does AI Mean for Creativity?",
