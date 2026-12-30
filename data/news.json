@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:47:03.762592Z",
+  "generated_at": "2026-12-30T09:37:51.815403Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 10,
+      "items": 13,
       "error": ""
     },
     {
@@ -91,58 +91,139 @@
   ],
   "items": [
     {
-      "title": "Cold start",
-      "url": "https://ppc.land/cold-start/",
+      "title": "Late payment",
+      "url": "https://ppc.land/late-payment/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-29T08:48:34Z",
-      "summary": "Cold start is the launch of an app from scratch, with no process in memory. How it works, what Android and Apple measure, and why it matters for in-app ads. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T09:12:02Z",
+      "summary": "Late payment is money that arrives after its due date, set by contract or law. How the clock starts, what interest it costs and how delays spread in ad tech. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "One sale, one ad: Amazon ranks which author campaign gets the credit",
-      "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
+      "title": "Florida Security of Communications Act",
+      "url": "https://ppc.land/florida-security-of-communications-act/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-29T08:13:33Z",
-      "summary": "Audible sales stay out, Kindle+ audiobooks count, and some publisher ads get no credit for other books. December clicks still matter. Which ad wins the sale? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T08:51:26Z",
+      "summary": "The Florida Security of Communications Act is the 1969 state wiretap law that needs everyone's consent. How it reached pixels, chat tools and small claims. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "\"Once upon a time\" is not a payment date, Japan tells a children's publisher",
-      "url": "https://ppc.land/once-upon-a-time-is-not-a-payment-date-japan-tells-a-childrens-publisher/",
+      "title": "Net working capital",
+      "url": "https://ppc.land/net-working-capital/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-29T07:29:48Z",
-      "summary": "Poplar, home of the Zorori books, set no pay date for 133 freelancers. One payment took 188 days. Why does Japan keep catching its publishers on the same page? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T08:49:08Z",
+      "summary": "Net working capital is what a company owns in the short term minus what it owes in the short term. How it works in ad tech, ad agencies and in media takeovers. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Clean room analytics",
-      "url": "https://ppc.land/clean-room-analytics/",
+      "title": "Crime-tort exception",
+      "url": "https://ppc.land/crime-tort-exception/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-29T07:10:36Z",
-      "summary": "Clean room analytics is the querying of ad and customer data held by separate companies, where only group totals come out and the smallest groups are left out. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T08:35:51Z",
+      "summary": "The crime-tort exception makes a recording illegal, even with one party's consent, if its purpose is a crime or civil wrong. Why web tracking cases rest on it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Non-branded keywords",
-      "url": "https://ppc.land/non-branded-keywords/",
+      "title": "Search a Delta flight and Meta hears about it, lawsuit says. Does the fare?",
+      "url": "https://ppc.land/search-a-delta-flight-and-meta-hears-about-it-lawsuit-says-does-the-fare/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-29T07:06:35Z",
-      "summary": "Non-branded keywords are search terms that name a product or a need but not the advertiser. How they are sorted, what they cost and why the line keeps moving. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T08:31:39Z",
+      "summary": "One test sent the route, date and passenger count to Meta before any cookie click. The claim that searches also raise fares comes with no figures attached. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Backlist",
-      "url": "https://ppc.land/backlist/",
+      "title": "Húmido, Raw or Reheated? 2027’s Ad Tech Cake",
+      "url": "https://www.exchangewire.com/blog/2026/12/30/humido-raw-or-reheated-2027s-ad-tech-cake/",
+      "source": "ExchangeWire",
+      "source_id": "exchangewire",
+      "tier": 2,
+      "published": "2026-12-30T06:56:50Z",
+      "summary": "Chocolate sponge and ad tech? Shirley Marschall sees out the year… The post Húmido, Raw or Reheated? 2027’s Ad Tech Cake appeared first on ExchangeWire.com ."
+    },
+    {
+      "title": "Classic Episode: AdExchanger Talks #500 With AdTech Therapy’s Jana Meron And Scott Messer",
+      "url": "https://www.adexchanger.com/adexchanger-talks/classic-episode-adexchanger-talks-500-with-adtech-therapys-jana-meron-and-scott-messer/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
+      "tier": 2,
+      "published": "2026-12-30T05:45:44Z",
+      "summary": "The holidays offer a much-needed break from the stress of working in ad tech and publisher ad ops. Know what’s another great way to destress? By making an appointment for a little AdTech Therapy. The AdTech Therapy podcast’s Jana Meron and Scott Messer joined AdExchanger Talks…"
+    },
+    {
+      "title": "Attention-adjusted CPM",
+      "url": "https://ppc.land/attention-adjusted-cpm/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-29T07:01:47Z",
-      "summary": "Backlist is a publisher's older books still on sale, usually more than a year past publication. How it earns, how it is advertised and why it leads book sales. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T03:33:10Z",
+      "summary": "Attention-adjusted CPM is the cost of 1,000 ad impressions corrected for how much people actually watch, so cheap and expensive media can be compared fairly. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Conversion event",
+      "url": "https://ppc.land/conversion-event/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T03:32:17Z",
+      "summary": "A conversion event is a customer action, such as a purchase or sign-up, that an advertiser reports to an ad platform as a result. How it works and its limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Video Privacy Protection Act",
+      "url": "https://ppc.land/video-privacy-protection-act/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T03:18:38Z",
+      "summary": "The Video Privacy Protection Act is a 1988 US law that bars video providers from sharing who watched what without consent. Why it now drives pixel lawsuits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Measurement study",
+      "url": "https://ppc.land/measurement-study/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T21:20:38Z",
+      "summary": "A measurement study is a planned test of what an ad campaign changed, usually by comparing people who saw it with people who did not. Types, costs and limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "In-room presence",
+      "url": "https://ppc.land/in-room-presence/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T19:32:58Z",
+      "summary": "In-room presence is a TV measurement that records whether anyone is in the room while an ad plays. How sensors detect it, what it misses and who disputes it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Payment terms",
+      "url": "https://ppc.land/payment-terms/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T19:17:36Z",
+      "summary": "Payment terms set how many days an advertiser, an agency or an ad tech firm has to pay an invoice, from net 30 to net 120, and who carries the cost of the wait. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Ad inspector",
+      "url": "https://ppc.land/ad-inspector/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T18:43:17Z",
+      "summary": "Ad inspector is Google's in-app overlay that shows, on a test device, which ad sources an app called, which one filled the slot and why other sources failed. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Criteo has 114 data partners. A Dutch foundation would leave it 18",
+      "url": "https://ppc.land/criteo-has-114-data-partners-a-dutch-foundation-would-leave-it-18/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-29T18:38:19Z",
+      "summary": "Penalties could reach €150 million if a judge in Amsterdam agrees. By the January 15 hearing, one of the three companies summoned may have ceased to exist. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "2026 Was Ad Tech’s ‘Everything Must Go’ Year For Deals",
@@ -170,42 +251,6 @@
       "tier": 2,
       "published": "2026-12-29T05:01:00Z",
       "summary": "We just witnessed a year in which agency holding companies separated themselves into two strata: the Big Three of Omnicom, Publicis and WPP, followed by Dentsu and Havas, which hover just above the biggest of the independents (looking at you, Horizon Media). Then there’s…"
-    },
-    {
-      "title": "Contextual matching",
-      "url": "https://ppc.land/contextual-matching/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-28T22:54:39Z",
-      "summary": "Contextual matching pairs a Google ad with both a search and the AI answer to it. How it works, which keywords it excludes and why advertisers cannot track it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Abuse of dominance",
-      "url": "https://ppc.land/abuse-of-dominance/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-28T22:47:50Z",
-      "summary": "Abuse of dominance is when a company with strong market power shuts out rivals or exploits customers. How the EU, UK and US test it, and the ad tech cases. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Third-party risk",
-      "url": "https://ppc.land/third-party-risk/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-28T22:14:19Z",
-      "summary": "Third-party risk is the chance that a supplier, agency or software vendor harms the company that uses it. How firms manage it, and where the checks fall short. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Preventive notice",
-      "url": "https://ppc.land/preventive-notice/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-28T22:01:27Z",
-      "summary": "A preventive notice is a letter telling an advertiser or influencer that an ad may break the rules before any case opens. How Brazil's CONAR sends thousands. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Inaccurate Identity Data: Who Pays The Price",
@@ -367,16 +412,7 @@
       "source_id": "adexchanger",
       "tier": 2,
       "published": "2026-12-22T06:15:23Z",
-      "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob…"
-    },
-    {
-      "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
-      "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-22T05:03:55Z",
-      "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger ."
+      "summary": "Advertisers shouldn’t need a patchwork of vendors to find out whether their ads worked, says Rob Emrich, founder and executive chairman of Infillion. His answer is to own all of the pieces under one roof. The post Building The ‘Fully Realized’ Ad Stack appeared first on…"
     },
     {
       "title": "2027 Predictions: Publishing – A Changing Landscape",
@@ -422,15 +458,6 @@
       "tier": 2,
       "published": "2026-12-17T16:36:46Z",
       "summary": "Out-of-home (OOH) has just had its biggest third quarter on record in the UK. We asked the ad tech industry where the channel goes in 2027. The post 2027 Predictions: Could it be the Year of OOH? appeared first on ExchangeWire.com ."
-    },
-    {
-      "title": "Stuart Flint Appointed Global’s Chief Commercial Officer",
-      "url": "https://www.exchangewire.com/blog/2026/12/17/stuart-flint-appointed-globals-chief-commercial-officer/",
-      "source": "ExchangeWire",
-      "source_id": "exchangewire",
-      "tier": 2,
-      "published": "2026-12-17T13:54:01Z",
-      "summary": "Global, the Media and Entertainment group, today (17th December, 2026) announced the appointment of Stuart Flint as its new chief commercial officer. Stuart will join Global in February next year, succeeding Mike Gordon, who announced in September that he was stepping [...] The…"
     },
     {
       "title": "Finalized OpenProposal specification v1.0 brings structure to agents buying and selling media",
