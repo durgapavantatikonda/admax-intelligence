@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:37:51.815403Z",
+  "generated_at": "2026-12-31T09:38:48.136121Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -8,7 +8,7 @@
       "id": "prebid_releases",
       "name": "Prebid.js Releases",
       "status": "ok",
-      "items": 9,
+      "items": 8,
       "error": ""
     },
     {
@@ -36,7 +36,7 @@
       "id": "digiday",
       "name": "Digiday",
       "status": "ok",
-      "items": 5,
+      "items": 6,
       "error": ""
     },
     {
@@ -50,14 +50,14 @@
       "id": "adweek",
       "name": "Adweek",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": ""
     },
     {
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 13,
+      "items": 10,
       "error": ""
     },
     {
@@ -91,49 +91,121 @@
   ],
   "items": [
     {
-      "title": "Late payment",
-      "url": "https://ppc.land/late-payment/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "AdExchanger’s Top 10 Comics Of 2026",
+      "url": "https://www.adexchanger.com/comic-strip/adexchangers-top-10-comics-of-2026/",
+      "source": "AdExchanger",
+      "source_id": "adexchanger",
       "tier": 2,
-      "published": "2026-12-30T09:12:02Z",
-      "summary": "Late payment is money that arrives after its due date, set by contract or law. How the clock starts, what interest it costs and how delays spread in ad tech. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-31T06:00:56Z",
+      "summary": "You’ll sense a theme among many of AdExchanger’s comics over the past year. You guessed it: AI. Over the course of 2026, AI worked its way into nearly every corner of advertising. Ad tech companies continued slapping “agentic” on everything. Marketers swapped SEO for GEO and…"
     },
     {
-      "title": "Florida Security of Communications Act",
-      "url": "https://ppc.land/florida-security-of-communications-act/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
+      "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+      "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "source_id": "digiday",
       "tier": 2,
-      "published": "2026-12-30T08:51:26Z",
-      "summary": "The Florida Security of Communications Act is the 1969 state wiretap law that needs everyone's consent. How it reached pixels, chat tools and small claims. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-31T05:01:00Z",
+      "summary": "While hardly an overnight success, there’s a school of thought that 2027 will be the year AppLovin — a company whose management concedes that its name sounds like a “goofy, cheap domain name” — underlines its credentials as a major player in the media industry. Few companies in…"
     },
     {
-      "title": "Net working capital",
-      "url": "https://ppc.land/net-working-capital/",
+      "title": "In-app purchase",
+      "url": "https://ppc.land/in-app-purchase/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-30T08:49:08Z",
-      "summary": "Net working capital is what a company owns in the short term minus what it owes in the short term. How it works in ad tech, ad agencies and in media takeovers. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T22:29:30Z",
+      "summary": "In-app purchase explained: a payment for digital content or features made inside a mobile app. How it works, what Apple and Google take, and why it is disputed. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Crime-tort exception",
-      "url": "https://ppc.land/crime-tort-exception/",
+      "title": "Programmatic SEO",
+      "url": "https://ppc.land/programmatic-seo/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-30T08:35:51Z",
-      "summary": "The crime-tort exception makes a recording illegal, even with one party's consent, if its purpose is a crime or civil wrong. Why web tracking cases rest on it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T22:13:50Z",
+      "summary": "Programmatic SEO is the practice of generating many search landing pages from one template and a dataset. How it works, its origins and when it becomes spam. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
-      "title": "Search a Delta flight and Meta hears about it, lawsuit says. Does the fare?",
-      "url": "https://ppc.land/search-a-delta-flight-and-meta-hears-about-it-lawsuit-says-does-the-fare/",
+      "title": "Minimum guarantee",
+      "url": "https://ppc.land/minimum-guarantee/",
       "source": "PPC Land",
       "source_id": "ppc_land",
       "tier": 2,
-      "published": "2026-12-30T08:31:39Z",
-      "summary": "One test sent the route, date and passenger count to Meta before any cookie click. The claim that searches also raise fares comes with no figures attached. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+      "published": "2026-12-30T20:57:33Z",
+      "summary": "A minimum guarantee is the least a buyer, distributor or ad platform agrees to pay a rights owner or publisher, whatever revenue the deal goes on to generate. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "POPIA",
+      "url": "https://ppc.land/popia/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T20:55:44Z",
+      "summary": "POPIA is South Africa's data protection law. It sets eight conditions for using personal information and lets marketers ask a stranger for consent only once. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Behavioral advertising",
+      "url": "https://ppc.land/behavioral-advertising/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T20:28:15Z",
+      "summary": "Behavioral advertising picks ads from a record of what a person does online over time. How profiles are built, what they earn and why regulators want consent. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Streaming TV app targeting",
+      "url": "https://ppc.land/streaming-tv-app-targeting/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T16:53:39Z",
+      "summary": "Streaming TV app targeting is the setting that decides which television apps may carry an advertiser's ads, by including or excluding them by name or by ID. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Identity verification",
+      "url": "https://ppc.land/identity-verification/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T16:39:37Z",
+      "summary": "Identity verification confirms a person is who they claim to be, using documents and face matching. How the steps work, who asks for them and where they fail. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+      "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+      "source": "Adweek",
+      "source_id": "adweek",
+      "tier": 2,
+      "published": "2026-12-30T12:04:52Z",
+      "summary": "Trade dollars are now media dollars and more insights."
+    },
+    {
+      "title": "Tacit consent",
+      "url": "https://ppc.land/tacit-consent/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T11:44:15Z",
+      "summary": "Tacit consent is agreement read from silence: a person is told of something, does not object and is taken to have said yes. Where the law allows or bars it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Agentic payments",
+      "url": "https://ppc.land/agentic-payments/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T11:39:27Z",
+      "summary": "Agentic payments are transactions that AI software starts and completes for a person or a company, using tokens, spending limits and signed proof of consent. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Streaming TV ads rose 2% in price. The ones that can be checked rose 20%",
+      "url": "https://ppc.land/streaming-tv-ads-rose-2-in-price-the-ones-that-can-be-checked-rose-20/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2026-12-30T11:38:15Z",
+      "summary": "Nearly a quarter of connected TV money in an ANA study bought ads that could not be measured for viewability. Fees rose too. How much is left for proven ads? Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Húmido, Raw or Reheated? 2027’s Ad Tech Cake",
@@ -152,78 +224,6 @@
       "tier": 2,
       "published": "2026-12-30T05:45:44Z",
       "summary": "The holidays offer a much-needed break from the stress of working in ad tech and publisher ad ops. Know what’s another great way to destress? By making an appointment for a little AdTech Therapy. The AdTech Therapy podcast’s Jana Meron and Scott Messer joined AdExchanger Talks…"
-    },
-    {
-      "title": "Attention-adjusted CPM",
-      "url": "https://ppc.land/attention-adjusted-cpm/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-30T03:33:10Z",
-      "summary": "Attention-adjusted CPM is the cost of 1,000 ad impressions corrected for how much people actually watch, so cheap and expensive media can be compared fairly. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Conversion event",
-      "url": "https://ppc.land/conversion-event/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-30T03:32:17Z",
-      "summary": "A conversion event is a customer action, such as a purchase or sign-up, that an advertiser reports to an ad platform as a result. How it works and its limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Video Privacy Protection Act",
-      "url": "https://ppc.land/video-privacy-protection-act/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-30T03:18:38Z",
-      "summary": "The Video Privacy Protection Act is a 1988 US law that bars video providers from sharing who watched what without consent. Why it now drives pixel lawsuits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Measurement study",
-      "url": "https://ppc.land/measurement-study/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-29T21:20:38Z",
-      "summary": "A measurement study is a planned test of what an ad campaign changed, usually by comparing people who saw it with people who did not. Types, costs and limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "In-room presence",
-      "url": "https://ppc.land/in-room-presence/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-29T19:32:58Z",
-      "summary": "In-room presence is a TV measurement that records whether anyone is in the room while an ad plays. How sensors detect it, what it misses and who disputes it. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Payment terms",
-      "url": "https://ppc.land/payment-terms/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-29T19:17:36Z",
-      "summary": "Payment terms set how many days an advertiser, an agency or an ad tech firm has to pay an invoice, from net 30 to net 120, and who carries the cost of the wait. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Ad inspector",
-      "url": "https://ppc.land/ad-inspector/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-29T18:43:17Z",
-      "summary": "Ad inspector is Google's in-app overlay that shows, on a test device, which ad sources an app called, which one filled the slot and why other sources failed. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Criteo has 114 data partners. A Dutch foundation would leave it 18",
-      "url": "https://ppc.land/criteo-has-114-data-partners-a-dutch-foundation-would-leave-it-18/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-29T18:38:19Z",
-      "summary": "Penalties could reach €150 million if a judge in Amsterdam agrees. By the January 15 hearing, one of the three companies summoned may have ceased to exist. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "2026 Was Ad Tech’s ‘Everything Must Go’ Year For Deals",
@@ -406,15 +406,6 @@
       "summary": "In today's news: Meta's Muse ad strategy, plus a Hight Court loss; Stagwell moves towards AI-Agent Advertising... The post Digest: Meta’s Muse to be Used for Ad Targeting? appeared first on ExchangeWire.com ."
     },
     {
-      "title": "Building The ‘Fully Realized’ Ad Stack",
-      "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
-      "source": "AdExchanger",
-      "source_id": "adexchanger",
-      "tier": 2,
-      "published": "2026-12-22T06:15:23Z",
-      "summary": "Advertisers shouldn’t need a patchwork of vendors to find out whether their ads worked, says Rob Emrich, founder and executive chairman of Infillion. His answer is to own all of the pieces under one roof. The post Building The ‘Fully Realized’ Ad Stack appeared first on…"
-    },
-    {
       "title": "2027 Predictions: Publishing – A Changing Landscape",
       "url": "https://www.exchangewire.com/blog/2026/12/21/2027-predictions-publishing-a-changing-landscape/",
       "source": "ExchangeWire",
@@ -566,15 +557,6 @@
       "tier": 1,
       "published": "2026-12-01T19:19:23Z",
       "summary": "IAB Tech Lab's VP of Product Jill Wittkopp reviews a day of standards working together to create value at I Want my CTV 2026 The post Streaming Is Growing Up and becoming more than just CTV appeared first on IAB Tech Lab ."
-    },
-    {
-      "title": "Prebid 11.54.0 Release",
-      "url": "https://github.com/prebid/Prebid.js/releases/tag/11.54.0",
-      "source": "Prebid.js Releases",
-      "source_id": "prebid_releases",
-      "tier": 1,
-      "published": "2026-11-30T15:47:50Z",
-      "summary": "In This Release 🏛 Core PRs userId: re-evaluate storage access on every refresh instead of latching the first result ( #16326 ) Core: keep pending consent readers connected across resets ( #16330 ) Core: fix FPD keyword enrichment on Chrome 50 (NodeList.forEach) ( #16340 ) Bid…"
     }
   ]
 }
