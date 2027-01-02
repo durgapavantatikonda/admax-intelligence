@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:56:59.976400Z",
+  "generated_at": "2027-01-02T09:23:57.450703Z",
   "window_days": 30,
   "status": "ok",
   "message": "",
@@ -15,7 +15,7 @@
       "id": "iab_tech_lab",
       "name": "IAB Tech Lab",
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "error": ""
     },
     {
@@ -57,7 +57,7 @@
       "id": "ppc_land",
       "name": "PPC Land",
       "status": "ok",
-      "items": 3,
+      "items": 17,
       "error": ""
     },
     {
@@ -91,6 +91,159 @@
   ],
   "items": [
     {
+      "title": "Global Privacy Platform",
+      "url": "https://ppc.land/global-privacy-platform/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-02T08:31:31Z",
+      "summary": "Global Privacy Platform is an IAB Tech Lab protocol that packs consent and opt-out choices from many privacy laws into one string sent with each ad request. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Session replay",
+      "url": "https://ppc.land/session-replay/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-02T08:29:59Z",
+      "summary": "Session replay is software that records clicks, scrolls and typing on a website or app and rebuilds each visit for viewing. French rules now require consent. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Transparency and Consent Framework",
+      "url": "https://ppc.land/transparency-and-consent-framework/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-02T05:27:29Z",
+      "summary": "Transparency and Consent Framework is IAB Europe's rulebook for asking, recording and passing on consent to use personal data in online advertising in Europe. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "First-party cookie",
+      "url": "https://ppc.land/first-party-cookie/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-02T05:08:26Z",
+      "summary": "A first-party cookie is a small record set by the site in the address bar, used for logins, carts and analytics, and now the main browser identifier for ads. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Attribution",
+      "url": "https://ppc.land/attribution/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-02T04:45:37Z",
+      "summary": "Attribution: the practice of deciding which ad or channel gets credit for a sale or other result. The rules behind it, who sets them and why platforms disagree. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Push notification",
+      "url": "https://ppc.land/push-notification/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-02T04:39:47Z",
+      "summary": "Push notification is a short message an app or website sends to a device through Apple or Google, shown even when closed. How delivery, consent and limits work. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Tortious interference",
+      "url": "https://ppc.land/tortious-interference/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-02T04:37:14Z",
+      "summary": "Tortious interference is a legal claim that an outsider wrongly damaged someone's contract or business relationship. How it works in ad tech and platform suits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "CIPA Section 631",
+      "url": "https://ppc.land/cipa-section-631/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:41:08Z",
+      "summary": "CIPA Section 631 is California's wiretapping clause, which bars reading a message in transit without everyone's consent. How it came to cover pixels and chats. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Federal Wiretap Act",
+      "url": "https://ppc.land/federal-wiretap-act/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:40:00Z",
+      "summary": "The Federal Wiretap Act is the 1968 US law that bans intercepting calls, emails and web traffic. What counts as interception, and why ad tech firms are sued. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "HTTPS",
+      "url": "https://ppc.land/https/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:38:01Z",
+      "summary": "HTTPS is the encrypted version of the protocol that carries web pages, proving a site's identity and hiding what passes between it and the visitor's browser. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Advertising profile",
+      "url": "https://ppc.land/advertising-profile/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:25:01Z",
+      "summary": "An advertising profile is an advertiser's account in one marketplace, as software sees it through the Amazon Ads API. How profile IDs work and why some vanish. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "In-app advertising",
+      "url": "https://ppc.land/in-app-advertising/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:20:06Z",
+      "summary": "In-app advertising is the sale of ad space inside mobile apps, loaded by code built into the app and traded through ad networks, mediation and live auctions. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Reject button",
+      "url": "https://ppc.land/reject-button/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:17:37Z",
+      "summary": "A reject button is the control on a cookie banner that refuses optional tracking in one click, and its presence, position and effect are contested in court. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Search profiles",
+      "url": "https://ppc.land/search-profiles/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:15:01Z",
+      "summary": "Search profiles are pages hosted by Google that gather the articles, videos and posts of a publisher or creator. Who can claim one, what it does and its limits. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Order (Amazon DSP)",
+      "url": "https://ppc.land/order-amazon-dsp/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:14:08Z",
+      "summary": "An order in Amazon DSP is the container that holds a campaign's goal, total budget and flight dates, with line items beneath it. Amazon now calls it a campaign. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Median advertiser",
+      "url": "https://ppc.land/median-advertiser/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T20:05:30Z",
+      "summary": "The median advertiser is the one in the middle when a benchmark ranks its sample from lowest to highest. What the figure shows, and what a total would hide. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
+      "title": "Session cookie",
+      "url": "https://ppc.land/session-cookie/",
+      "source": "PPC Land",
+      "source_id": "ppc_land",
+      "tier": 2,
+      "published": "2027-01-01T19:56:04Z",
+      "summary": "A session cookie is a small browser file with no expiry date, erased when the browser closes, that keeps a visitor logged in or a basket full during a visit. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
+    },
+    {
       "title": "Why indie agencies are handing over their operation to AI agents",
       "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday",
@@ -98,15 +251,6 @@
       "tier": 2,
       "published": "2027-01-01T05:01:00Z",
       "summary": "Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Butler/Till, for example, expects to manage 20% of its clients’ media dollars through media buying agents next year. Marketing services companies across…"
-    },
-    {
-      "title": "TrueCPM",
-      "url": "https://ppc.land/truecpm/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-31T11:36:52Z",
-      "summary": "TrueCPM is the cost of 1,000 ad impressions that pass quality checks for fraud and viewability, showing what programmatic advertisers really pay for usable ads. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "AdExchanger’s Top 10 Comics Of 2026",
@@ -125,24 +269,6 @@
       "tier": 2,
       "published": "2026-12-31T05:01:00Z",
       "summary": "While hardly an overnight success, there’s a school of thought that 2027 will be the year AppLovin — a company whose management concedes that its name sounds like a “goofy, cheap domain name” — underlines its credentials as a major player in the media industry. Few companies in…"
-    },
-    {
-      "title": "In-app purchase",
-      "url": "https://ppc.land/in-app-purchase/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-30T22:29:30Z",
-      "summary": "In-app purchase explained: a payment for digital content or features made inside a mobile app. How it works, what Apple and Google take, and why it is disputed. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
-    },
-    {
-      "title": "Programmatic SEO",
-      "url": "https://ppc.land/programmatic-seo/",
-      "source": "PPC Land",
-      "source_id": "ppc_land",
-      "tier": 2,
-      "published": "2026-12-30T22:13:50Z",
-      "summary": "Programmatic SEO is the practice of generating many search landing pages from one template and a dataset. How it works, its origins and when it becomes spam. Continue reading this article on ppc.land . Sign up the PPC Land newsletter to get the latest marketing news."
     },
     {
       "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
@@ -476,15 +602,6 @@
       "tier": 1,
       "published": "2026-12-03T13:15:04Z",
       "summary": "New York, NY – December 3, 2026 – Shoppers are increasingly asking AI agents to compare products before they buy, and advertisers are losing the ability to understand what happens beyond the prompt. New research from IAB, conducted with Advertiser Perceptions, finds that 78% of…"
-    },
-    {
-      "title": "As CTV fraud continues enforcing existing standards should be a buying requirement",
-      "url": "https://iabtechlab.com/as-ctv-fraud-continues-enforcing-existing-standards-should-be-a-buying-requirement/",
-      "source": "IAB Tech Lab",
-      "source_id": "iab_tech_lab",
-      "tier": 1,
-      "published": "2026-12-02T18:24:45Z",
-      "summary": "Tech Lab's Product Leaders explain how adopting and enforcing existing standards will combat CTV Fraud for buyers and sellers The post As CTV fraud continues enforcing existing standards should be a buying requirement appeared first on IAB Tech Lab ."
     }
   ]
 }
